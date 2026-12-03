@@ -13,7 +13,7 @@ Diese Anleitung ist für alle, die Linux zum ersten Mal installieren und Windows
 
 Die Screenshots stammen aus einer virtuellen Maschine: Windows 11, eine 100-GB-Platte, 50 GB davon für Linux. Auf einem echten PC sehen die Bildschirme genauso aus, nur das BIOS und die Plattennamen unterscheiden sich.
 
-> **Zeit:** etwa eine Stunde, davon 10–15 Minuten reines Warten auf Downloads.
+> **Zeit:** etwa eine Stunde, davon 10-15 Minuten reines Warten auf Downloads.
 > **Du brauchst:** einen USB-Stick ab 8 GB (er wird gelöscht), Internet (am besten per Kabel: Der CachyOS-Installer lädt Pakete aus dem Netz) und mindestens 50 GB freien Platz auf der Windows-Platte.
 
 > **Warum CachyOS?** Das ist Arch Linux mit grafischem Installer: Alles geht per Mausklick, und Hyprland ist eine fertige Desktop-Option. Das System ist dasselbe wie in unserer Arch-Anleitung, nur schneller installiert. Andere Wege: [Arch über archinstall](/de/install/arch/) und [EndeavourOS](/de/install/endeavouros/).
@@ -225,7 +225,7 @@ Lies die Zusammenfassung noch einmal. Unter Partitions sollten nur „Create new
 
 ![Summary](img/28-summary.png)
 
-**Install** → **Install Now**. Die Installation dauert je nach Internet 5–15 Minuten.
+**Install** → **Install Now**. Die Installation dauert je nach Internet 5-15 Minuten.
 
 ![Installation läuft](img/29-installing.png)
 
@@ -321,7 +321,7 @@ pentad setup
 
 Pentad zeigt genau, was es ändern wird:
 
-- **Found: noctalia (pid …) holds: notifications, wallpaper, panels and overlays** — es hat die Noctalia-Shell gefunden;
+- **Found: noctalia (pid …) holds: notifications, wallpaper, panels and overlays**: es hat die Noctalia-Shell gefunden;
 - in `~/.config/hypr/config/autostart.lua` kommentiert es die Zeile `hl.exec_cmd("noctalia")` aus, damit Noctalia nicht mehr startet;
 - es legt `~/.config/hypr/pentad.lua` an und fügt in `~/.config/hypr/hyprland.lua` eine Zeile hinzu, die sie lädt.
 
@@ -407,7 +407,7 @@ Neu starten (`reboot`), anmelden, und Pentad startet von selbst: eine Leiste, au
 
 Was du zuerst ausprobieren solltest:
 
-- **Super**: Spotlight — Apps, Dateien, Emoji und Websuche. Einfach lostippen.
+- **Super**: Spotlight - Apps, Dateien, Emoji und Websuche. Einfach lostippen.
 
   ![Spotlight](img/51-spotlight.png)
 

@@ -19,6 +19,8 @@ export default defineConfig({
       i18n: { defaultLocale: "en", locales: { en: "en", uk: "uk", de: "de" } },
     }),
   ],
+  // Smartypants would turn "--install" in headings into an en dash; the texts already use real quotes.
+  markdown: { smartypants: false },
   image: { responsiveStyles: true },
   prefetch: { prefetchAll: false, defaultStrategy: "hover" },
   vite: { plugins: [tailwindcss()] },

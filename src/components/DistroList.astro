@@ -1,0 +1,38 @@
+---
+// One row per distribution: what it is like, how long the video is, and the way in. Rows, not cards.
+import { Picture } from "astro:assets";
+import Icon from "./Icon.astro";
+import { DISTROS, href, useT, type Lang } from "../i18n/ui";
+import { GUIDE_META } from "../data/guides";
+interface Props { lang: Lang; except?: string }
+const { lang, except } = Astro.props;
+const t = useT(lang);
+const list = DISTROS.filter((d) => d !== except);
+---
+<ul class="border-t border-[var(--line)]">
+  {list.map((d) => {
+    const m = GUIDE_META[d];
+    return (
+      <li class="reveal border-b border-[var(--line)]">
+        <a href={href(lang, `/install/${d}/`)} class="row group grid gap-6 md:gap-10 py-8 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] items-center">
+          <div class="relative overflow-hidden rounded-[var(--radius)] border border-[var(--line)] bg-[var(--bg-2)] aspect-[16/9]">
+            <Picture src={m.thumb} formats={["avif", "webp"]} widths={[480, 720, 960]} sizes="(min-width: 768px) 460px, 94vw" alt=""
+              loading="lazy" decoding="async" class="w-full h-full object-cover object-top transition-transform duration-700 ease-[var(--ease-out-soft)] group-hover:scale-[1.03]" />
+            <span class="absolute left-3 bottom-3 inline-flex items-center gap-1.5 rounded-full bg-[rgb(10_13_11/0.78)] text-[#f2f4f1] text-xs font-medium px-2.5 py-1 backdrop-blur">
+              <Icon name="play" weight="fill" class="w-3 h-3" /> {m.minutes}
+            </span>
+          </div>
+          <div>
+            <h3 class="text-[clamp(1.6rem,2.6vw,2.2rem)] font-semibold tracking-[-0.03em]">{t(`d.${d}.name`)}</h3>
+            <p class="mt-1 text-[var(--accent)] font-medium">{t(`d.${d}.tag`)}</p>
+            <p class="mt-3 text-[1.02rem] leading-relaxed text-[var(--text-2)] max-w-[46ch]">{t(`d.${d}.b`)}</p>
+            <p class="mt-5 inline-flex items-center gap-2 font-medium">
+              {t("install.cta")}
+              <Icon name="arrow-right" class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+            </p>
+          </div>
+        </a>
+      </li>
+    );
+  })}
+</ul>

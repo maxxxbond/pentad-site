@@ -13,7 +13,7 @@ Diese Anleitung ist für alle, die Linux zum ersten Mal installieren und Windows
 
 Die Screenshots stammen aus einer virtuellen Maschine: Windows 11, eine 100-GB-Platte, 50 GB davon für Linux. Auf einem echten PC sehen die Bildschirme genauso aus, nur das BIOS und die Plattennamen unterscheiden sich.
 
-> **Zeit:** etwa eine Stunde, davon 10–15 Minuten reines Warten auf Downloads.
+> **Zeit:** etwa eine Stunde, davon 10-15 Minuten reines Warten auf Downloads.
 > **Du brauchst:** einen USB-Stick ab 8 GB (er wird gelöscht), Internet (am besten per Kabel: Der EndeavourOS-Installer lädt Pakete aus dem Netz) und mindestens 50 GB freien Platz auf der Windows-Platte.
 
 > **Warum EndeavourOS?** Das ist Arch Linux mit grafischem Installer und einer freundlichen Community. Hyprland gehört nicht zu den fertigen Desktops des Installers, also installieren wir das System ohne Desktop und fügen Hyprland nach der ersten Anmeldung mit einem Befehl hinzu. Andere Wege: [Arch über archinstall](/de/install/arch/) und [CachyOS](/de/install/cachyos/).
@@ -203,7 +203,7 @@ Lies die Zusammenfassung noch einmal. Unter Partitions sollten nur drei Zeilen s
 
 ![Summary](img/23-summary.png)
 
-**Install** → **Install Now**. Die Installation dauert je nach Internet 5–15 Minuten (uns reichten vier).
+**Install** → **Install Now**. Die Installation dauert je nach Internet 5-15 Minuten (uns reichten vier).
 
 ---
 
@@ -254,9 +254,9 @@ sudo pacman -S --needed hyprland kitty sddm
 
 Was wir installieren und warum:
 
-- **hyprland** — der Fenstermanager, auf dem Pentad läuft;
-- **kitty** — ein Terminal. Die Startkonfiguration von Hyprland öffnet genau dieses mit Super+Q;
-- **sddm** — ein grafischer Anmeldebildschirm, damit du dich nicht nach jedem Einschalten im Textmodus anmeldest.
+- **hyprland**: der Fenstermanager, auf dem Pentad läuft;
+- **kitty**: ein Terminal. Die Startkonfiguration von Hyprland öffnet genau dieses mit Super+Q;
+- **sddm**: ein grafischer Anmeldebildschirm, damit du dich nicht nach jedem Einschalten im Textmodus anmeldest.
 
 sudo fragt nach deinem Passwort, dann **Proceed with installation? [Y/n]** → Enter. Das sind 26 Pakete, etwa 77 MB.
 
@@ -408,7 +408,7 @@ Neu starten (`reboot`), am Anmeldebildschirm das Passwort eingeben, und Pentad s
 
 Was du zuerst ausprobieren solltest:
 
-- **Super** (drücken und loslassen): Spotlight — Apps, Dateien, Emoji und Websuche.
+- **Super** (drücken und loslassen): Spotlight - Apps, Dateien, Emoji und Websuche.
 
   ![Spotlight](img/51-spotlight.png)
 

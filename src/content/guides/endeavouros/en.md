@@ -14,7 +14,7 @@ This guide is for people installing Linux for the first time who do not want to 
 
 The screenshots come from a virtual machine: Windows 11, a 100 GB disk, 50 GB given to Linux. On a real PC the screens are the same; only the BIOS and the disk names differ.
 
-> **Time:** about an hour, 10–15 minutes of which is just waiting for downloads.
+> **Time:** about an hour, 10-15 minutes of which is just waiting for downloads.
 > **You need:** a USB stick of 8 GB or more (it will be wiped), internet (a cable is best: the EndeavourOS installer downloads packages), and at least 50 GB of free space on the Windows disk.
 
 > **Why EndeavourOS?** It is Arch Linux with a graphical installer and a friendly community. Hyprland is not among the installer’s ready desktops, so we install the system without a desktop and add Hyprland with one command after the first login. Other routes: [Arch via archinstall](/install/arch/) and [CachyOS](/install/cachyos/).
@@ -205,7 +205,7 @@ Read the summary once more. Under Partitions there should be only three lines: �
 
 ![Summary](img/23-summary.png)
 
-**Install** → **Install Now**. The install takes 5–15 minutes, depending on your internet speed (four were enough for us).
+**Install** → **Install Now**. The install takes 5-15 minutes, depending on your internet speed (four were enough for us).
 
 ---
 
@@ -256,9 +256,9 @@ sudo pacman -S --needed hyprland kitty sddm
 
 What we install and why:
 
-- **hyprland** — the window manager Pentad runs on;
-- **kitty** — a terminal. Hyprland’s starter config opens exactly this one with Super+Q;
-- **sddm** — a graphical login screen, so you do not log in in text mode after every power-on.
+- **hyprland**: the window manager Pentad runs on;
+- **kitty**: a terminal. Hyprland’s starter config opens exactly this one with Super+Q;
+- **sddm**: a graphical login screen, so you do not log in in text mode after every power-on.
 
 sudo asks for your password, then **Proceed with installation? [Y/n]** → Enter. That is 26 packages, about 77 MB.
 
@@ -410,7 +410,7 @@ Reboot (`reboot`), enter your password at the login screen, and Pentad starts by
 
 Things to try first:
 
-- **Super** (press and release): Spotlight — apps, files, emoji and web search.
+- **Super** (press and release): Spotlight - apps, files, emoji and web search.
 
   ![Spotlight](img/51-spotlight.png)
 

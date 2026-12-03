@@ -28,6 +28,9 @@
   --accent: #58c98b;
   --accent-ink: #062b1a;
   --glow: rgb(88 201 139 / 0.18);
+  --accent-soft: rgb(88 201 139 / 0.12);
+  /* One radius system: surfaces 16px, interactive elements are pills. */
+  --radius: 16px;
 }
 @media (prefers-color-scheme: light) {
   :root {
@@ -39,9 +42,10 @@
     --text: #171717;
     --text-2: #39443e;
     --muted: #66726b;
-    --accent: #1c8656;
+    --accent: #157249;
     --accent-ink: #ffffff;
     --glow: rgb(28 134 86 / 0.14);
+    --accent-soft: rgb(28 134 86 / 0.1);
   }
 }
 
@@ -70,13 +74,14 @@ html[data-tier="rich"] .lite-only { display: none !important; }
 .h-display { font-weight: 640; letter-spacing: -0.035em; line-height: 1.02; text-wrap: balance; }
 .h-section { font-weight: 620; letter-spacing: -0.03em; line-height: 1.08; text-wrap: balance; }
 .lead { color: var(--text-2); line-height: 1.6; text-wrap: pretty; }
-.card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
 .btn { display: inline-flex; align-items: center; gap: 0.6rem; height: 3rem; padding: 0 1.4rem; border-radius: 999px; font-weight: 560; transition: transform 0.2s var(--ease-out-soft), background-color 0.2s, border-color 0.2s; }
 .btn:hover { transform: translateY(-1px); }
 .btn-primary { background: var(--accent); color: var(--accent-ink); }
 .btn-ghost { border: 1px solid var(--line); background: var(--surface); }
 .btn-ghost:hover { border-color: color-mix(in oklab, var(--accent) 50%, var(--line)); }
-.shot { border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 30px 80px -20px rgb(0 0 0 / 0.6); }
+.shot { border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 30px 80px -20px rgb(4 20 12 / 0.55); }
+.btn:active { transform: scale(0.98); }
 
 /* Reveal on scroll: sections fade up once. Without JS everything is simply visible. */
 html.js .reveal { opacity: 0; translate: 0 24px; transition: opacity 0.8s var(--ease-out-soft), translate 0.8s var(--ease-out-soft); }
@@ -95,12 +100,12 @@ html.js .reveal.in { opacity: 1; translate: 0 0; }
 .prose li + li { margin-top: 0.4em; }
 .prose li::marker { color: var(--muted); }
 .prose code { font-family: var(--font-mono); font-size: 0.88em; background: var(--surface-2); border: 1px solid var(--line); border-radius: 6px; padding: 0.1em 0.38em; color: var(--text); }
-.prose pre { background: var(--bg-2); border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.2rem; overflow-x: auto; line-height: 1.6; }
+.prose pre { background: var(--bg-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.2rem; overflow-x: auto; line-height: 1.6; }
 .prose pre code { background: none; border: 0; padding: 0; font-size: 0.9rem; overflow-wrap: normal; }
 .prose :not(pre) > code { overflow-wrap: anywhere; }
-.prose blockquote { border-left: 3px solid var(--accent); background: var(--surface); border-radius: 0 14px 14px 0; padding: 0.9rem 1.1rem; }
+.prose blockquote { border-left: 3px solid var(--accent); background: var(--surface); border-radius: 0 var(--radius) var(--radius) 0; padding: 0.9rem 1.1rem; }
 .prose blockquote > * + * { margin-top: 0.6em; }
-.prose img { border-radius: 12px; border: 1px solid var(--line); margin-inline: auto; height: auto; }
+.prose img { border-radius: var(--radius); border: 1px solid var(--line); margin-inline: auto; height: auto; }
 .prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; display: block; overflow-x: auto; }
 .prose th, .prose td { text-align: left; padding: 0.6rem 0.8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
 .prose th { color: var(--text); font-weight: 600; }

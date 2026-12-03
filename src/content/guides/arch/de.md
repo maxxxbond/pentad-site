@@ -13,7 +13,7 @@ Diese Anleitung ist für alle, die Linux zum ersten Mal installieren und Windows
 
 Die Screenshots stammen aus einer virtuellen Maschine: Windows 11, eine 100-GB-Platte, 50 GB davon für Linux. Auf einem echten PC sehen die Bildschirme genauso aus, nur das BIOS und die Plattennamen unterscheiden sich.
 
-> **Zeit:** 1–1,5 Stunden, davon etwa 20 Minuten reines Warten auf Downloads.
+> **Zeit:** 1-1,5 Stunden, davon etwa 20 Minuten reines Warten auf Downloads.
 > **Du brauchst:** einen USB-Stick ab 4 GB (er wird gelöscht), Internet (am einfachsten per Kabel) und mindestens 50 GB freien Platz auf der Windows-Platte.
 
 > **Weniger Schritte gewünscht?** Es gibt zwei einfachere Wege: [CachyOS](/de/install/cachyos/) (grafischer Installer, Hyprland inklusive) und [EndeavourOS](/de/install/endeavouros/). Für jeden gibt es ein eigenes Video und einen Artikel. Arch über archinstall ergibt das sauberste System, auf dem nur ist, was du ausgewählt hast.
@@ -135,7 +135,7 @@ lsblk -o NAME,SIZE,FSTYPE,LABEL,PARTLABEL
 
 ![ping und lsblk im Live-System](img/10-live-ping-lsblk.png)
 
-Finde die Windows-Platte: Sie hat eine `ntfs`-Partition so groß wie dein C: und eine kleine `vfat` mit 100–300 MB. Das ist die EFI-Partition, von der beide Systeme starten. Hier ist es `sda`, auf NVMe-Laufwerken heißt sie etwa `nvme0n1`.
+Finde die Windows-Platte: Sie hat eine `ntfs`-Partition so groß wie dein C: und eine kleine `vfat` mit 100-300 MB. Das ist die EFI-Partition, von der beide Systeme starten. Hier ist es `sda`, auf NVMe-Laufwerken heißt sie etwa `nvme0n1`.
 
 ---
 
@@ -288,7 +288,7 @@ Geh auf **Install** und prüfe rechts noch einmal die Zusammenfassung: Grub, Man
 
 ![Ready to install](img/26-ready-to-install.png)
 
-Enter → archinstall zeigt die Konfiguration als JSON (prüfe `"removable": false`, `"uki": false`) → **Yes**. Die Installation dauert je nach Internet 3–15 Minuten.
+Enter → archinstall zeigt die Konfiguration als JSON (prüfe `"removable": false`, `"uki": false`) → **Yes**. Die Installation dauert je nach Internet 3-15 Minuten.
 
 ![Installation completed](img/27-installation-completed.png)
 
@@ -444,7 +444,7 @@ Neu starten (`reboot`), anmelden, und Pentad startet von selbst.
 
 Was du zuerst ausprobieren solltest:
 
-- **Super**: Spotlight — Apps, Dateien, Emoji und Websuche. Einfach lostippen.
+- **Super**: Spotlight - Apps, Dateien, Emoji und Websuche. Einfach lostippen.
 
   ![Spotlight](img/43-spotlight.png)
 

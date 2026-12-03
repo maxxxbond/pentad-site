@@ -14,7 +14,7 @@ This guide is for people installing Linux for the first time who do not want to 
 
 The screenshots come from a virtual machine: Windows 11, a 100 GB disk, 50 GB given to Linux. On a real PC the screens are the same; only the BIOS and the disk names differ.
 
-> **Time:** about an hour, 10–15 minutes of which is just waiting for downloads.
+> **Time:** about an hour, 10-15 minutes of which is just waiting for downloads.
 > **You need:** a USB stick of 8 GB or more (it will be wiped), internet (a cable is best: the CachyOS installer downloads packages), and at least 50 GB of free space on the Windows disk.
 
 > **Why CachyOS?** It is Arch Linux with a graphical installer: everything is point-and-click, and Hyprland is a ready desktop option. The system is the same as in our Arch guide, just faster to install. Other routes: [Arch via archinstall](/install/arch/) and [EndeavourOS](/install/endeavouros/).
@@ -227,7 +227,7 @@ Read the summary once more. Under Partitions there should only be “Create new 
 
 ![Summary](img/28-summary.png)
 
-**Install** → **Install Now**. The install takes 5–15 minutes, depending on your internet speed.
+**Install** → **Install Now**. The install takes 5-15 minutes, depending on your internet speed.
 
 ![Installing](img/29-installing.png)
 
@@ -323,7 +323,7 @@ pentad setup
 
 Pentad shows exactly what it will change:
 
-- **Found: noctalia (pid …) holds: notifications, wallpaper, panels and overlays** — it found the Noctalia shell;
+- **Found: noctalia (pid …) holds: notifications, wallpaper, panels and overlays**: it found the Noctalia shell;
 - in `~/.config/hypr/config/autostart.lua` it comments out the line `hl.exec_cmd("noctalia")`, so Noctalia no longer starts;
 - it creates `~/.config/hypr/pentad.lua` and adds a line to `~/.config/hypr/hyprland.lua` that loads it.
 
@@ -409,7 +409,7 @@ Reboot (`reboot`), log in, and Pentad starts by itself: one panel, and Pentad ha
 
 Things to try first:
 
-- **Super**: Spotlight — apps, files, emoji and web search. Just start typing.
+- **Super**: Spotlight - apps, files, emoji and web search. Just start typing.
 
   ![Spotlight](img/51-spotlight.png)
 

@@ -14,7 +14,7 @@ This guide is for people installing Linux for the first time who do not want to 
 
 The screenshots come from a virtual machine: Windows 11, a 100 GB disk, 50 GB given to Linux. On a real PC the screens are the same; only the BIOS and the disk names differ.
 
-> **Time:** 1–1.5 hours, about 20 minutes of which is just waiting for downloads.
+> **Time:** 1-1.5 hours, about 20 minutes of which is just waiting for downloads.
 > **You need:** a USB stick of 4 GB or more (it will be wiped), internet (a cable is easiest), and at least 50 GB of free space on the Windows disk.
 
 > **Want fewer steps?** There are two easier routes: [CachyOS](/install/cachyos/) (graphical installer, Hyprland included) and [EndeavourOS](/install/endeavouros/). Each has its own video and article. Arch via archinstall gives the cleanest system, with only what you chose.
@@ -137,7 +137,7 @@ lsblk -o NAME,SIZE,FSTYPE,LABEL,PARTLABEL
 
 ![ping and lsblk in the live system](img/10-live-ping-lsblk.png)
 
-Find the Windows disk: it has an `ntfs` partition the size of your C: and a small `vfat` of 100–300 MB. That is the EFI partition both systems boot from. Here it is `sda`; on NVMe drives the name looks like `nvme0n1`.
+Find the Windows disk: it has an `ntfs` partition the size of your C: and a small `vfat` of 100-300 MB. That is the EFI partition both systems boot from. Here it is `sda`; on NVMe drives the name looks like `nvme0n1`.
 
 ---
 
@@ -290,7 +290,7 @@ Move to **Install** and check the summary on the right once more: Grub, Manual l
 
 ![Ready to install](img/26-ready-to-install.png)
 
-Enter → archinstall shows the config as JSON (check `"removable": false`, `"uki": false`) → **Yes**. The install takes 3–15 minutes, depending on your internet speed.
+Enter → archinstall shows the config as JSON (check `"removable": false`, `"uki": false`) → **Yes**. The install takes 3-15 minutes, depending on your internet speed.
 
 ![Installation completed](img/27-installation-completed.png)
 
@@ -446,7 +446,7 @@ Reboot (`reboot`), log in, and Pentad starts by itself.
 
 Things to try first:
 
-- **Super**: Spotlight — apps, files, emoji and web search. Just start typing.
+- **Super**: Spotlight - apps, files, emoji and web search. Just start typing.
 
   ![Spotlight](img/43-spotlight.png)
 

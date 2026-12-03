@@ -1,0 +1,13 @@
+---
+// Phosphor icons (one family for the whole site), inlined as SVG so they cost no request.
+const regular = import.meta.glob("/node_modules/@phosphor-icons/core/assets/regular/*.svg", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
+const fill = import.meta.glob("/node_modules/@phosphor-icons/core/assets/fill/*-fill.svg", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
+interface Props { name: string; weight?: "regular" | "fill"; class?: string; label?: string }
+const { name, weight = "regular", class: cls = "w-5 h-5", label } = Astro.props;
+const src = weight === "fill"
+  ? fill[`/node_modules/@phosphor-icons/core/assets/fill/${name}-fill.svg`]
+  : regular[`/node_modules/@phosphor-icons/core/assets/regular/${name}.svg`];
+if (!src) throw new Error(`Unknown icon ${name}`);
+const svg = src.replace("<svg ", `<svg class="${cls}" ${label ? `role="img" aria-label="${label}"` : 'aria-hidden="true"'} `);
+---
+<Fragment set:html={svg} />

@@ -16,7 +16,7 @@ export type Distro = (typeof DISTROS)[number];
 type Dict = Record<string, string>;
 
 const en = {
-  "meta.title": "Pentad — the Hyprland shell that gives you time back",
+  "meta.title": "Pentad: the Hyprland shell that gives you time back",
   "meta.description":
     "A complete desktop shell for Hyprland: bar, launcher, control center, notifications, screenshot editor and content tools in one consistent design. Free and open source.",
   "nav.features": "Features",
@@ -46,6 +46,7 @@ const en = {
     "The five sections: the left menu with content tools, statistics on the left of the bar, statuses and the shelf in the centre, quick screen tools on the right and the control center in the right menu",
 
   "principles.kicker": "Five principles",
+  "principles.title": "What every decision comes back to.",
   "p1.t": "Time back, not taken.",
   "p1.b": "Nothing calls for you while you work. When you reach for the shell, every action is a keystroke or a drag away.",
   "p2.t": "You choose the pieces.",
@@ -134,7 +135,7 @@ const en = {
 type Key = keyof typeof en;
 
 const uk: Record<Key, string> = {
-  "meta.title": "Pentad — шелл для Hyprland, що повертає вам час",
+  "meta.title": "Pentad: шелл для Hyprland, що повертає вам час",
   "meta.description":
     "Повноцінний робочий стіл для Hyprland: панель, пошук, центр керування, сповіщення, редактор скриншотів і інструменти для файлів в одному дизайні. Безкоштовно і з відкритим кодом.",
   "nav.features": "Можливості",
@@ -159,20 +160,21 @@ const uk: Record<Key, string> = {
   "sections.kicker": "Чому «Pentad»",
   "sections.title": "П'ять частин. Один шелл.",
   "sections.lead":
-    "Кожен віджет живе в одній із п'яти частин, і логотип розрізаний так само: п'ять шматків навколо ядра. Ядро — це ваша робота.",
+    "Кожен віджет живе в одній із п'яти частин, і логотип розрізаний так само: п'ять шматків навколо ядра. А ядро і є ваша робота.",
   "sections.alt":
     "П'ять частин: ліве меню з інструментами, статистика ліворуч на панелі, статуси й полиця в центрі, швидкі інструменти для екрана праворуч і центр керування в правому меню",
 
   "principles.kicker": "П'ять принципів",
+  "principles.title": "До чого зводиться кожне рішення.",
   "p1.t": "Повертати час, а не забирати.",
-  "p1.b": "Ніщо не кличе вас, поки ви працюєте. А коли потрібен шелл, кожна дія — одна клавіша або одне перетягування.",
+  "p1.b": "Ніщо не кличе вас, поки ви працюєте. А коли потрібен шелл, кожна дія займає одну клавішу або одне перетягування.",
   "p2.t": "Частини обираєте ви.",
   "p2.b": "Ви вирішуєте, які віджети й кнопки потрібні і де вони стоять. Pentad стежить, щоб усе пасувало одне до одного.",
   "p3.t": "Додати своє може кожен.",
   "p3.b": "Ваші віджети мають той самий маніфест, що й вбудовані, як і переклад інтерфейсу вашою мовою.",
   "p4.t": "Автоматизувати й налаштувати все.",
   "p4.b": "Стільки автоматизації й налаштувань, скільки ми можемо дати, щоб шелл підлаштовувався під вас.",
-  "p5.t": "Спершу — приємно.",
+  "p5.t": "Спершу приємно.",
   "p5.b": "Одна форма для одного типу речей, рух, що пояснює, і нічого прикрученого збоку.",
 
   "flow.kicker": "Захопити, змінити, передати",
@@ -195,7 +197,7 @@ const uk: Record<Key, string> = {
   "f.cc.t": "Центр керування",
   "f.cc.b": "Швидкі налаштування, мікшер, календар і сповіщення.",
   "f.board.t": "Board",
-  "f.board.b": "Super+Tab показує ваші робочі простори, а ігри — окремою колонкою.",
+  "f.board.b": "Super+Tab показує ваші робочі простори, а ігри показує окремою колонкою.",
   "f.switcher.t": "Alt+Tab",
   "f.switcher.b": "Вікна як прев'ю у своїх пропорціях.",
   "f.settings.t": "Налаштування",
@@ -206,7 +208,7 @@ const uk: Record<Key, string> = {
   "more.title": "І все, чого бракує голому Hyprland",
   "more.1": "Сповіщення з діями, відповіддю і режимом «не турбувати»",
   "more.2": "Запити пароля адміністратора в тому самому стилі",
-  "more.3": "Монітори, клавіатура, миша й тачпад — застосовуються одразу",
+  "more.3": "Монітори, клавіатура, миша й тачпад застосовуються одразу",
   "more.4": "Ігровий режим, що сам відходить убік",
   "more.5": "Сесії фокусу й екранний час, що лишаються на вашому ПК",
   "more.6": "Stash для файлів, посилань, зображень і нотаток",
@@ -241,7 +243,7 @@ const uk: Record<Key, string> = {
   "guide.updated": "Оновлено",
 
   "footer.tagline": "Шелл для Hyprland, що повертає вам час.",
-  "footer.license": "Безкоштовно і з відкритим кодом під GPL-3.0. Назва й логотип Pentad — торгові марки.",
+  "footer.license": "Безкоштовно і з відкритим кодом під GPL-3.0. Назва й логотип Pentad є торговими марками.",
   "footer.by": "Автор",
   "footer.issues": "Повідомити про проблему",
   "footer.top": "Нагору",
@@ -250,7 +252,7 @@ const uk: Record<Key, string> = {
 };
 
 const de: Record<Key, string> = {
-  "meta.title": "Pentad — die Hyprland-Shell, die dir Zeit zurückgibt",
+  "meta.title": "Pentad: die Hyprland-Shell, die dir Zeit zurückgibt",
   "meta.description":
     "Eine vollständige Desktop-Shell für Hyprland: Leiste, Launcher, Kontrollzentrum, Benachrichtigungen, Screenshot-Editor und Werkzeuge für Dateien in einem stimmigen Design. Kostenlos und quelloffen.",
   "nav.features": "Funktionen",
@@ -280,6 +282,7 @@ const de: Record<Key, string> = {
     "Die fünf Bereiche: das linke Menü mit Werkzeugen, Statistiken links in der Leiste, Status und Ablage in der Mitte, schnelle Bildschirmwerkzeuge rechts und das Kontrollzentrum im rechten Menü",
 
   "principles.kicker": "Fünf Prinzipien",
+  "principles.title": "Worauf jede Entscheidung zurückgeht.",
   "p1.t": "Zeit zurückgeben, nicht nehmen.",
   "p1.b": "Nichts ruft nach dir, während du arbeitest. Wenn du die Shell brauchst, ist jede Aktion einen Tastendruck oder ein Ziehen entfernt.",
   "p2.t": "Du wählst die Teile.",
