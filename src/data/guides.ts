@@ -11,7 +11,7 @@ export const GUIDE_META: Record<Distro, { thumb: ImageMetadata; minutes: string;
 };
 
 /** Video languages that exist; others fall back to English until their render lands. */
-export const VIDEO_LANGS: Lang[] = ["en", "uk"];
+export const VIDEO_LANGS: Lang[] = ["en", "uk", "de"];
 export const videoLang = (lang: Lang): Lang => (VIDEO_LANGS.includes(lang) ? lang : "en");
 
 /**

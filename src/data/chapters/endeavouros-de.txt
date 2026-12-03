@@ -1,0 +1,15 @@
+0:00 Was du bekommst
+0:08 01. Windows vorbereiten
+0:33 02. Platz für Linux
+1:01 03. USB-Stick und BIOS
+1:21 04. Das Live-System
+1:44 05. Der Installer: Grundlagen
+2:18 06. Die Platte aufteilen
+2:53 07. Installation
+3:12 08. Erster Start
+3:53 09. Pentad installieren
+4:30 10. Pentad einschalten
+4:40 11. Erste Einrichtung
+5:09 12. Zusatzfunktionen
+5:33 13. Ein kurzer Rundgang
+6:05 Fertig

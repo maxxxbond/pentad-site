@@ -1,0 +1,18 @@
+0:00 Was du bekommst
+0:08 01. Windows vorbereiten
+0:33 02. Platz für Linux
+1:01 03. USB-Stick und BIOS
+1:21 04. Das Live-System
+1:47 05. archinstall: die Grundlagen
+2:20 06. Die Platte aufteilen
+3:10 07. Der Bootloader GRUB
+3:27 08. Benutzer und Desktop
+4:45 09. Netzwerk und Pakete
+5:46 10. Installation
+6:14 11. Erster Start
+6:45 12. Pentad installieren
+7:20 13. Pentad einschalten
+7:36 14. Erste Einrichtung
+8:00 15. Zusatzfunktionen
+8:37 16. Ein kurzer Rundgang
+9:12 Fertig
