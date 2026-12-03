@@ -1,0 +1,13 @@
+{
+  // Static site on Cloudflare Workers (assets only, no server code).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pentad-site",
+  "compatibility_date": "2026-11-01",
+  // mbxnd.com has to be a zone in the same Cloudflare account; wrangler then creates the DNS record.
+  "routes": [{ "pattern": "pentad.mbxnd.com", "custom_domain": true }],
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "force-trailing-slash"
+  }
+}

@@ -1,0 +1,18 @@
+---
+import Base from "../layouts/Base.astro";
+import DistroCards from "./DistroCards.astro";
+import { useT, type Lang } from "../i18n/ui";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useT(lang);
+---
+<Base lang={lang} title={`${t("install.title")} · Pentad`} description={t("install.lead")}>
+  <section class="wrap pt-[clamp(48px,7vw,96px)] pb-24">
+    <div class="text-center">
+      <p class="kicker">{t("install.kicker")}</p>
+      <h1 class="h-display mt-4 text-[clamp(2.2rem,5vw,4rem)] max-w-[20ch] mx-auto">{t("install.title")}</h1>
+      <p class="lead mt-6 max-w-[44rem] mx-auto text-[1.1rem]">{t("install.lead")}</p>
+    </div>
+    <div class="mt-14"><DistroCards lang={lang} /></div>
+  </section>
+</Base>

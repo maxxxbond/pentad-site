@@ -1,0 +1,18 @@
+0:00 What you will get
+0:08 01. Prepare Windows
+0:33 02. Make room for Linux
+1:01 03. USB stick and BIOS
+1:21 04. The live system
+1:47 05. archinstall: the basics
+2:20 06. Partition the disk
+3:10 07. The GRUB boot loader
+3:27 08. User and desktop
+4:45 09. Network and packages
+5:46 10. Installing
+6:14 11. First boot
+6:45 12. Install Pentad
+7:20 13. Switch on Pentad
+7:36 14. First-run setup
+8:00 15. Extra features
+8:37 16. A quick tour
+9:12 Done

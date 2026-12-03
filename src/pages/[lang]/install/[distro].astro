@@ -1,0 +1,6 @@
+---
+import GuidePage from "../../../components/GuidePage.astro";
+import { DISTROS, type Distro, type Lang } from "../../../i18n/ui";
+export const getStaticPaths = () => ["uk", "de"].flatMap((lang) => DISTROS.map((distro) => ({ params: { lang, distro } })));
+---
+<GuidePage lang={Astro.params.lang as Lang} distro={Astro.params.distro as Distro} />

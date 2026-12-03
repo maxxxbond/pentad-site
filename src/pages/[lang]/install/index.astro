@@ -1,0 +1,6 @@
+---
+import InstallIndex from "../../../components/InstallIndex.astro";
+import type { Lang } from "../../../i18n/ui";
+export const getStaticPaths = () => [{ params: { lang: "uk" } }, { params: { lang: "de" } }];
+---
+<InstallIndex lang={Astro.params.lang as Lang} />

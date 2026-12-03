@@ -1,0 +1,150 @@
+---
+import { getEntry, render } from "astro:content";
+import Base from "../layouts/Base.astro";
+import DistroCards from "./DistroCards.astro";
+import { href, useT, type Distro, type Lang } from "../i18n/ui";
+import { GUIDE_META, YOUTUBE, chapters, videoLang } from "../data/guides";
+
+interface Props { lang: Lang; distro: Distro }
+const { lang, distro } = Astro.props;
+const t = useT(lang);
+// German articles are on their way; until one exists the English text stands in.
+const entry = (await getEntry("guides", `${distro}/${lang}`)) ?? (await getEntry("guides", `${distro}/en`));
+if (!entry) throw new Error(`No guide for ${distro}`);
+const { Content, headings } = await render(entry);
+const toc = headings.filter((h) => h.depth === 2);
+const vlang = videoLang(lang);
+const chs = chapters(distro, lang);
+const yt = YOUTUBE[`${distro}-${vlang}`];
+const meta = GUIDE_META[distro];
+const dateFmt = new Intl.DateTimeFormat(lang, { dateStyle: "long" }).format(entry.data.date);
+const ld = {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  name: entry.data.title,
+  description: entry.data.description,
+  inLanguage: lang,
+  totalTime: "PT1H",
+  video: {
+    "@type": "VideoObject",
+    name: entry.data.title,
+    description: entry.data.description,
+    thumbnailUrl: new URL(`/media/guides/${distro}-${vlang}.webp`, Astro.site).href,
+    contentUrl: new URL(`/media/guides/${distro}-${vlang}.mp4`, Astro.site).href,
+    uploadDate: entry.data.date.toISOString(),
+    duration: `PT${Math.floor(meta.seconds / 60)}M${meta.seconds % 60}S`,
+  },
+  step: toc.map((h) => ({ "@type": "HowToStep", name: h.text, url: `${new URL(Astro.url.pathname, Astro.site).href}#${h.slug}` })),
+};
+---
+<Base lang={lang} title={`${entry.data.title} · Pentad`} description={entry.data.description} image={`/media/guides/${distro}-${vlang}.webp`}>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="wrap pt-10 pb-8">
+    <a href={href(lang, "/install/")} class="text-sm text-[var(--muted)] hover:text-[var(--text)] inline-flex items-center gap-1.5">
+      <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      {t("guide.back")}
+    </a>
+    <p class="kicker mt-8">{t(`d.${distro}.tag`)}</p>
+    <h1 class="h-display mt-3 text-[clamp(2rem,4.6vw,3.6rem)] max-w-[22ch]">{entry.data.title}</h1>
+    <p class="lead mt-5 max-w-[48rem] text-[1.1rem]">{entry.data.description}</p>
+    <p class="mt-5 flex flex-wrap gap-2 text-xs text-[var(--muted)]">
+      <span class="rounded-full border border-[var(--line)] px-2.5 py-1">{t("install.time")}</span>
+      <span class="rounded-full border border-[var(--line)] px-2.5 py-1">{t("install.windows")}</span>
+      <span class="rounded-full border border-[var(--line)] px-2.5 py-1">▶ {meta.minutes}</span>
+      <span class="rounded-full border border-[var(--line)] px-2.5 py-1">{t("guide.updated")} {dateFmt}</span>
+    </p>
+  </section>
+
+  <!-- Video: a poster and a play button. Nothing heavy loads until someone presses play. -->
+  <section class="wrap pb-12">
+    <div class="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,1fr)_300px]">
+      <div class="player shot overflow-hidden bg-black aspect-video relative" data-distro={distro} data-lang={vlang} data-yt={yt ?? ""}>
+        <button type="button" class="facade absolute inset-0 w-full h-full group" aria-label={t("guide.play")}>
+          <img src={`/media/guides/${distro}-${vlang}.webp`} alt="" width="1280" height="720" fetchpriority="high" decoding="async" class="w-full h-full object-cover" />
+          <span class="absolute inset-0 grid place-items-center bg-black/25 group-hover:bg-black/10 transition-colors">
+            <span class="w-20 h-20 rounded-full bg-[var(--accent)] text-[var(--accent-ink)] grid place-items-center shadow-2xl transition-transform group-hover:scale-105">
+              <svg viewBox="0 0 24 24" class="w-8 h-8 translate-x-0.5" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5Z"/></svg>
+            </span>
+          </span>
+        </button>
+      </div>
+      <aside class="card p-4 lg:max-h-[min(70vh,560px)] overflow-auto">
+        <p class="px-2 pt-1 pb-2 text-sm font-semibold">{t("guide.chapters")}</p>
+        <ol class="text-sm">
+          {chs.map((c) => (
+            <li><button type="button" data-at={c.at} class="chapter w-full text-left flex gap-3 px-2 py-1.5 rounded-lg hover:bg-[var(--surface-2)]">
+              <span class="font-mono text-[var(--accent)] tabular-nums w-10 shrink-0">{c.stamp}</span>
+              <span class="text-[var(--text-2)]">{c.label}</span>
+            </button></li>
+          ))}
+        </ol>
+        <p class="lite-only px-2 pt-3 text-xs text-[var(--muted)] leading-relaxed">{t("guide.lite")}</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="wrap pb-20">
+    <div class="grid grid-cols-[minmax(0,1fr)] gap-12 lg:grid-cols-[220px_minmax(0,1fr)]">
+      <nav class="hidden lg:block" aria-label={t("guide.contents")}>
+        <div class="sticky top-24">
+          <p class="text-sm font-semibold">{t("guide.contents")}</p>
+          <ol class="mt-3 space-y-1.5 text-sm border-l border-[var(--line)]">
+            {toc.map((h) => <li><a href={`#${h.slug}`} data-toc={h.slug} class="block -ml-px pl-4 border-l border-transparent text-[var(--muted)] hover:text-[var(--text)]">{h.text.replace(/^\d+\.\s*/, "")}</a></li>)}
+          </ol>
+        </div>
+      </nav>
+      <article class="prose max-w-[46rem] min-w-0">
+        <Content />
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap pb-24">
+    <h2 class="h-section text-[clamp(1.6rem,3vw,2.2rem)] mb-8">{t("guide.other")}</h2>
+    <DistroCards lang={lang} except={distro} />
+  </section>
+</Base>
+
+<script>
+  const player = document.querySelector<HTMLElement>(".player");
+  let video: HTMLVideoElement | null = null;
+  function load(at = 0) {
+    if (!player) return;
+    const { distro, lang, yt } = player.dataset;
+    if (yt) {
+      player.innerHTML = `<iframe class="absolute inset-0 w-full h-full" src="https://www.youtube-nocookie.com/embed/${yt}?autoplay=1&start=${Math.floor(at)}" title="YouTube" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+      return;
+    }
+    if (!video) {
+      video = document.createElement("video");
+      video.controls = true;
+      video.playsInline = true;
+      video.poster = `/media/guides/${distro}-${lang}.webp`;
+      video.className = "absolute inset-0 w-full h-full bg-black";
+      video.innerHTML = `<source src="/media/guides/${distro}-${lang}.webm" type='video/webm; codecs="av01.0.08M.08"'><source src="/media/guides/${distro}-${lang}.mp4" type="video/mp4">`;
+      player.replaceChildren(video);
+    }
+    const v = video;
+    const seek = () => { v.currentTime = at; v.play().catch(() => {}); };
+    if (v.readyState >= 1) seek(); else v.addEventListener("loadedmetadata", seek, { once: true });
+  }
+  player?.querySelector(".facade")?.addEventListener("click", () => load(0));
+  document.querySelectorAll<HTMLButtonElement>(".chapter").forEach((b) =>
+    b.addEventListener("click", () => { load(Number(b.dataset.at)); player?.scrollIntoView({ behavior: "smooth", block: "center" }); }),
+  );
+
+  // Highlight the section being read in the table of contents.
+  const links = new Map<string, HTMLElement>();
+  document.querySelectorAll<HTMLElement>("[data-toc]").forEach((a) => links.set(a.dataset.toc!, a));
+  const spy = new IntersectionObserver((entries) => {
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
+      links.forEach((a) => a.classList.remove("toc-on"));
+      links.get(e.target.id)?.classList.add("toc-on");
+    }
+  }, { rootMargin: "-20% 0px -70% 0px" });
+  document.querySelectorAll(".prose h2[id]").forEach((h) => spy.observe(h));
+</script>
+<style>
+  :global(.toc-on) { color: var(--text) !important; border-color: var(--accent) !important; }
+</style>

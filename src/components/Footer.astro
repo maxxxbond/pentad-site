@@ -1,0 +1,66 @@
+---
+// A calm, full-height closing scene, after the "meridian" footer idea: the brand stack centred at the top,
+// the Pentad desktop rising from the bottom and dissolving into the page. On rich connections the scene
+// drifts slowly; on lite ones it is a single still image loaded lazily.
+import { Picture } from "astro:assets";
+import Mark from "./Mark.astro";
+import rest from "../assets/shots/rest.png";
+import { REPO, href, useT, type Lang } from "../i18n/ui";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useT(lang);
+const links = [
+  { label: t("nav.features"), href: href(lang, "/#features") },
+  { label: t("nav.install"), href: href(lang, "/install/") },
+  { label: "Arch", href: href(lang, "/install/arch/") },
+  { label: "CachyOS", href: href(lang, "/install/cachyos/") },
+  { label: "EndeavourOS", href: href(lang, "/install/endeavouros/") },
+  { label: "GitHub", href: REPO },
+  { label: t("footer.issues"), href: `${REPO}/issues` },
+];
+const year = new Date().getFullYear();
+---
+<footer class="footer relative isolate overflow-hidden border-t border-[var(--line)]">
+  <div class="relative z-10 flex flex-col items-center text-center px-4 pt-[clamp(48px,6vw,88px)]">
+    <Mark size={56} />
+    <p class="mt-4 text-[clamp(2.4rem,4vw,3.2rem)] font-semibold tracking-[-0.035em] leading-none">
+      <a href={href(lang)}>Pentad</a>
+    </p>
+    <p class="mt-4 text-[clamp(0.95rem,1.1vw,1.05rem)] text-[var(--text-2)]">{t("footer.tagline")}</p>
+    <nav class="mt-[clamp(28px,3.2vw,40px)]" aria-label="Footer">
+      <ul class="fnav">
+        {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+      </ul>
+    </nav>
+    <p class="mt-[clamp(22px,2.4vw,30px)] text-[0.8rem] text-[var(--muted)] max-w-xl leading-relaxed">
+      © {year} Pentad · {t("footer.license")}<br />
+      {t("footer.by")} <a class="underline underline-offset-2 hover:text-[var(--text)]" href="https://mbxnd.com">mbxnd</a>
+    </p>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <Picture src={rest} formats={["avif", "webp"]} widths={[640, 1024, 1600, 2400]} sizes="100vw" alt="" loading="lazy" decoding="async" class="scene-img" />
+  </div>
+</footer>
+<style>
+  .footer { min-height: min(100svh, 980px); display: flex; flex-direction: column; background: var(--bg); }
+  .scene { position: relative; flex: 1 1 0; min-height: 260px; z-index: 0; pointer-events: none;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, transparent 14%, #000 62%); mask-image: linear-gradient(to bottom, transparent 0%, transparent 14%, #000 62%); }
+  .scene :global(.scene-img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0%; opacity: 0.9; }
+  @media (prefers-color-scheme: light) { .scene :global(.scene-img) { opacity: 0.8; } }
+  :global(html[data-tier="rich"]) .scene :global(.scene-img) { animation: drift 40s ease-in-out infinite alternate; transform-origin: 50% 30%; }
+  @keyframes drift { from { scale: 1.02; translate: -1% 0; } to { scale: 1.1; translate: 1% -1.5%; } }
+
+  .fnav { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; row-gap: 10px; }
+  .fnav li { display: flex; align-items: center; }
+  .fnav li + li::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); opacity: 0.7; margin: 0 clamp(14px, 1.6vw, 22px); flex: none; }
+  .fnav a { position: relative; padding: 4px 0; font-size: clamp(0.9rem, 1.05vw, 0.98rem); color: var(--text); transition: color 0.2s; }
+  .fnav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform 0.3s ease; }
+  .fnav a:hover::after, .fnav a:focus-visible::after { transform: scaleX(1); }
+  @media (max-width: 900px) {
+    .fnav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 16px; row-gap: 4px; max-width: 600px; }
+    .fnav li { justify-content: center; }
+    .fnav li + li::before { display: none; }
+    .fnav a { padding: 8px 4px; }
+  }
+  @media (max-width: 600px) { .fnav { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 320px; } }
+</style>

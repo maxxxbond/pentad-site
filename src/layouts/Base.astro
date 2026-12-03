@@ -1,0 +1,95 @@
+---
+import "../styles/global.css";
+import Nav from "../components/Nav.astro";
+import Footer from "../components/Footer.astro";
+import { LANGS, switchLang, useT, type Lang } from "../i18n/ui";
+
+interface Props {
+  lang: Lang;
+  title?: string;
+  description?: string;
+  image?: string;
+}
+const { lang, title, description, image } = Astro.props;
+const t = useT(lang);
+const pageTitle = title ?? t("meta.title");
+const pageDesc = description ?? t("meta.description");
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const og = new URL(image ?? "/og.png", Astro.site);
+---
+
+<!doctype html>
+<html lang={lang} class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDesc} />
+    <link rel="canonical" href={canonical} />
+    {LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(switchLang(Astro.url, l), Astro.site)} />)}
+    <link rel="alternate" hreflang="x-default" href={new URL(switchLang(Astro.url, "en"), Astro.site)} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#0a0d0b" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f6f7f4" media="(prefers-color-scheme: light)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Pentad" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={og} />
+    <meta property="og:locale" content={lang} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!--
+      Connection tier, decided before first paint. "lite" (data saver, 2G/3G, under 2 Mbit/s, little memory
+      or reduced motion) gets the static page; "rich" also gets autoplaying video and ambient motion,
+      loaded after the page itself. Browsers without the Network Information API count as rich.
+    -->
+    <script is:inline>
+      (() => {
+        const d = document.documentElement;
+        d.classList.replace("no-js", "js");
+        const c = navigator.connection || {};
+        const lite =
+          c.saveData ||
+          /(^|-)(2g|3g)$/.test(c.effectiveType || "") ||
+          (c.downlink && c.downlink < 2) ||
+          (navigator.deviceMemory && navigator.deviceMemory < 4) ||
+          matchMedia("(prefers-reduced-motion: reduce)").matches;
+        d.dataset.tier = lite ? "lite" : "rich";
+      })();
+    </script>
+  </head>
+  <body class="min-h-dvh">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 btn btn-primary">{t("nav.skip")}</a>
+    <Nav lang={lang} />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer lang={lang} />
+    <script>
+      // Sections fade in once as they scroll into view.
+      const io = new IntersectionObserver(
+        (entries) => {
+          for (const e of entries) if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+        },
+        { rootMargin: "0px 0px -10% 0px" },
+      );
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+      // Rich tier: swap in deferred media once the page has finished loading and the browser is idle.
+      if (document.documentElement.dataset.tier === "rich") {
+        const go = () => {
+          document.querySelectorAll<HTMLVideoElement>("video[data-rich]").forEach((v) => {
+            for (const s of v.querySelectorAll<HTMLSourceElement>("source[data-src]")) s.src = s.dataset.src!;
+            v.load();
+            const vio = new IntersectionObserver(([e]) => (e.isIntersecting ? v.play().catch(() => {}) : v.pause()), { threshold: 0.15 });
+            vio.observe(v);
+          });
+        };
+        const idle = (cb: () => void) => ("requestIdleCallback" in window ? requestIdleCallback(cb, { timeout: 2500 }) : setTimeout(cb, 600));
+        if (document.readyState === "complete") idle(go);
+        else addEventListener("load", () => idle(go), { once: true });
+      }
+    </script>
+  </body>
+</html>

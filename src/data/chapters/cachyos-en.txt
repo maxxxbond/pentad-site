@@ -1,0 +1,16 @@
+0:00 What you will get
+0:08 01. Prepare Windows
+0:33 02. Make room for Linux
+1:01 03. USB stick and BIOS
+1:21 04. The live system
+1:37 05. The installer: basics
+2:06 06. Partition the disk
+2:55 07. Desktop and user
+3:23 08. Installing
+3:42 09. First boot
+4:08 10. Install Pentad
+4:42 11. Goodbye, Noctalia
+4:57 12. First-run setup
+5:18 13. Keys and extra features
+5:42 14. A quick tour
+6:26 Done
