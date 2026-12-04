@@ -61,7 +61,7 @@ const svg = (s: string) => s.replace(/<\?xml[^>]*>/, "");
       </div>
     </div>
     <figure class="stage reveal">
-      <!-- Lite: one responsive still. Rich: the same frame as the poster, then the 38 s tour loops in. -->
+      <!-- Lite: one responsive still. Rich: a poster, then a 25 s recording of the real shell loops in. -->
       <Picture src={cc} formats={["avif", "webp"]} widths={[640, 960, 1280, 1600]} sizes="(min-width: 1024px) 680px, 94vw"
         alt={t("hero.alt")} loading="eager" fetchpriority="high" class="shot w-full h-auto lite-only" />
       <div class="rich-only tour shot">
