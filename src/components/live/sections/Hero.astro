@@ -1,0 +1,32 @@
+---
+// HERO: what this is, and the download. Must keep: the download link (LIVE.iso), version, size, checksum link.
+import Icon from "../../Icon.astro";
+import { LIVE, gb } from "../../../data/live";
+import { useLiveT } from "../../../i18n/live";
+import type { Lang } from "../../../i18n/ui";
+interface Props { lang: Lang }
+const t = useLiveT(Astro.props.lang);
+const vars = { version: LIVE.version, size: gb(LIVE.bytes) };
+---
+<section data-section="hero" class="wrap pt-[clamp(48px,7vw,96px)] pb-[clamp(40px,6vw,80px)]">
+  <div class="max-w-[44rem]">
+    <p class="kicker">{t("hero.kicker")}</p>
+    <h1 class="h-display mt-4 text-[clamp(2.2rem,5vw,4rem)]">{t("hero.title")}</h1>
+    <p class="lead mt-6 text-[1.1rem]">{t("hero.lead")}</p>
+  </div>
+
+  <div class="mt-10">
+    <a href={LIVE.iso} class="btn btn-primary" download>
+      <Icon name="download-simple" class="w-4 h-4" />
+      {t("hero.download")}
+    </a>
+    <p class="mt-3 text-sm text-[var(--text-2)]">{t("hero.meta", vars)}</p>
+    <p class="mt-1 text-sm text-[var(--muted)]">
+      <a class="underline underline-offset-2" href={LIVE.sha256Url}>{t("hero.checksum")}</a>
+      {LIVE.sha256 && <code class="ml-2 font-mono text-xs break-all">{LIVE.sha256}</code>}
+      · <a class="underline underline-offset-2" href={LIVE.notes} rel="noopener">{t("hero.notes", vars)}</a>
+    </p>
+  </div>
+
+  <!-- SLOT: a screenshot or a short loop of the live session. Real shots live in src/assets/shots/. -->
+</section>

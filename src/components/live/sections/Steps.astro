@@ -1,0 +1,37 @@
+---
+// STEPS: download → write → boot → look around. The commands come from src/data/live.ts.
+import Command from "../Command.astro";
+import { COMMANDS, WRITERS, isoName } from "../../../data/live";
+import { useLiveT } from "../../../i18n/live";
+import type { Lang } from "../../../i18n/ui";
+interface Props { lang: Lang }
+const t = useLiveT(Astro.props.lang);
+const iso = isoName();
+---
+<section data-section="steps" class="wrap py-[clamp(40px,6vw,80px)]">
+  <h2 class="h-section text-[clamp(1.6rem,3vw,2.3rem)]">{t("steps.title")}</h2>
+  <ol class="mt-8 space-y-10">
+    <li data-step="1">
+      <h3 class="text-xl font-semibold">1. {t("steps.1.t")}</h3>
+      <p class="mt-2 text-[var(--text-2)]">{t("steps.1.b", { iso })}</p>
+      <Command cmd={COMMANDS.verify()} />
+    </li>
+    <li data-step="2">
+      <h3 class="text-xl font-semibold">2. {t("steps.2.t")}</h3>
+      <ul class="mt-2 flex flex-wrap gap-x-5 gap-y-1">
+        {WRITERS.filter((w) => w.url).map((w) => <li><a class="underline underline-offset-2" href={w.url} rel="noopener">{w.name}</a></li>)}
+      </ul>
+      <p class="mt-3 text-[var(--text-2)]">{t("steps.2.b")}</p>
+      <Command cmd={COMMANDS.dd()} />
+    </li>
+    <li data-step="3">
+      <h3 class="text-xl font-semibold">3. {t("steps.3.t")}</h3>
+      <p class="mt-2 text-[var(--text-2)]">{t("steps.3.b")}</p>
+    </li>
+    <li data-step="4">
+      <h3 class="text-xl font-semibold">4. {t("steps.4.t")}</h3>
+      <p class="mt-2 text-[var(--text-2)]">{t("steps.4.b")}</p>
+      <!-- SLOT: a shot of the welcome tour fits here. -->
+    </li>
+  </ol>
+</section>

@@ -1,0 +1,14 @@
+---
+// REQUIREMENTS: what someone needs before they start. Short, scannable.
+import { useLiveT, type LiveKey } from "../../../i18n/live";
+import type { Lang } from "../../../i18n/ui";
+interface Props { lang: Lang }
+const t = useLiveT(Astro.props.lang);
+const items: LiveKey[] = ["req.pc", "req.usb", "req.secureboot", "req.time"];
+---
+<section data-section="requirements" class="wrap py-[clamp(40px,6vw,80px)]">
+  <h2 class="h-section text-[clamp(1.6rem,3vw,2.3rem)]">{t("req.title")}</h2>
+  <ul class="mt-6 list-disc pl-5 space-y-2 text-[var(--text-2)]">
+    {items.map((k) => <li>{t(k)}</li>)}
+  </ul>
+</section>

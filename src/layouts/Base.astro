@@ -9,8 +9,10 @@ interface Props {
   title?: string;
   description?: string;
   image?: string;
+  /** Keep the page out of search results (drafts such as the live USB page before launch). */
+  noindex?: boolean;
 }
-const { lang, title, description, image } = Astro.props;
+const { lang, title, description, image, noindex = false } = Astro.props;
 const t = useT(lang);
 const pageTitle = title ?? t("meta.title");
 const pageDesc = description ?? t("meta.description");
@@ -26,6 +28,7 @@ const og = new URL(image ?? "/og.png", Astro.site);
     <title>{pageTitle}</title>
     <meta name="description" content={pageDesc} />
     <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
     {LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(switchLang(Astro.url, l), Astro.site)} />)}
     <link rel="alternate" hreflang="x-default" href={new URL(switchLang(Astro.url, "en"), Astro.site)} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

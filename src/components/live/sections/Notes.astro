@@ -1,0 +1,21 @@
+---
+// NOTES: honest limits and what to do when something goes wrong. Could become an accordion/FAQ.
+import { COMMANDS } from "../../../data/live";
+import { useLiveT, type LiveKey } from "../../../i18n/live";
+import type { Lang } from "../../../i18n/ui";
+interface Props { lang: Lang }
+const t = useLiveT(Astro.props.lang);
+const notes = ["disk", "nvidia", "installer", "blank"] as const;
+const vars = { log: COMMANDS.log, restart: COMMANDS.restart };
+---
+<section data-section="notes" class="wrap py-[clamp(40px,6vw,80px)]">
+  <h2 class="h-section text-[clamp(1.6rem,3vw,2.3rem)]">{t("notes.title")}</h2>
+  <dl class="mt-8 space-y-6">
+    {notes.map((n) => (
+      <div data-note={n}>
+        <dt class="font-semibold">{t(`notes.${n}.t` as LiveKey)}</dt>
+        <dd class="mt-1 text-[var(--text-2)] max-w-[60ch]">{t(`notes.${n}.b` as LiveKey, vars)}</dd>
+      </div>
+    ))}
+  </dl>
+</section>

@@ -1,0 +1,6 @@
+---
+import LivePage from "../../../components/live/LivePage.astro";
+import type { Lang } from "../../../i18n/ui";
+export const getStaticPaths = () => [{ params: { lang: "uk" } }, { params: { lang: "de" } }];
+---
+<LivePage lang={Astro.params.lang as Lang} />

@@ -1,0 +1,6 @@
+---
+// One shell command. Plain <pre><code> on purpose: style it, add a copy button, whatever the design needs.
+interface Props { cmd: string }
+const { cmd } = Astro.props;
+---
+<pre class="live-cmd"><code>{cmd}</code></pre>

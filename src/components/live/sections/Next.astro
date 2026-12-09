@@ -1,0 +1,22 @@
+---
+// NEXT: the way from trying to installing. Links to the existing install guides.
+import Icon from "../../Icon.astro";
+import { LINKS } from "../../../data/live";
+import { useLiveT } from "../../../i18n/live";
+import { href, type Lang } from "../../../i18n/ui";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useLiveT(lang);
+---
+<section data-section="next" class="wrap py-[clamp(56px,8vw,112px)]">
+  <h2 class="h-section text-[clamp(1.9rem,4vw,3rem)]">{t("next.title")}</h2>
+  <p class="lead mt-4 max-w-[40rem]">{t("next.lead")}</p>
+  <a href={href(lang, "/install/")} class="btn btn-primary mt-8">
+    {t("next.cta")}
+    <Icon name="arrow-right" class="w-4 h-4" />
+  </a>
+  <p class="mt-8 text-sm text-[var(--muted)] space-x-4">
+    <a class="underline underline-offset-2" href={LINKS.issues} rel="noopener">{t("next.issue")}</a>
+    <a class="underline underline-offset-2" href={LINKS.build} rel="noopener">{t("next.build")}</a>
+  </p>
+</section>

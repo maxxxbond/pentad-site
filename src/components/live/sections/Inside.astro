@@ -1,0 +1,17 @@
+---
+// INSIDE: what ships on the image. Keep it in line with packaging/live/README.md in the pentad repo.
+import { LINKS } from "../../../data/live";
+import { useLiveT, type LiveKey } from "../../../i18n/live";
+import type { Lang } from "../../../i18n/ui";
+interface Props { lang: Lang }
+const t = useLiveT(Astro.props.lang);
+const items: LiveKey[] = ["inside.1", "inside.2", "inside.3", "inside.4"];
+---
+<section data-section="inside" class="wrap py-[clamp(40px,6vw,80px)]">
+  <h2 class="h-section text-[clamp(1.6rem,3vw,2.3rem)]">{t("inside.title")}</h2>
+  <p class="lead mt-3 max-w-[40rem]">{t("inside.lead")}</p>
+  <ul class="mt-6 list-disc pl-5 space-y-2 text-[var(--text-2)]">
+    {items.map((k) => <li>{t(k)}</li>)}
+  </ul>
+  <p class="mt-4"><a class="underline underline-offset-2" href={LINKS.packages} rel="noopener">{t("inside.list")}</a></p>
+</section>

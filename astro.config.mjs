@@ -16,6 +16,8 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
+      // The live USB page (/try/) is a draft until LIVE_PUBLIC in src/data/live.ts is true; drop this filter then.
+      filter: (page) => !/\/try\/$/.test(page),
       i18n: { defaultLocale: "en", locales: { en: "en", uk: "uk", de: "de" } },
     }),
   ],

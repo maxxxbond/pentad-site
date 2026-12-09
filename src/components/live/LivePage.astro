@@ -1,0 +1,47 @@
+---
+// The live USB page (/try/, /uk/try/, /de/try/). A bare template: structure, data and copy are in place,
+// the look is yours. Read README.md in this folder first.
+import Base from "../../layouts/Base.astro";
+import Hero from "./sections/Hero.astro";
+import Requirements from "./sections/Requirements.astro";
+import Steps from "./sections/Steps.astro";
+import Inside from "./sections/Inside.astro";
+import Notes from "./sections/Notes.astro";
+import Next from "./sections/Next.astro";
+import { LIVE, LIVE_PUBLIC } from "../../data/live";
+import { useLiveT } from "../../i18n/live";
+import type { Lang } from "../../i18n/ui";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useLiveT(lang);
+// Structured data: lets search engines show the download as software, not just a page.
+const ld = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: "Pentad Live",
+  operatingSystem: "Linux",
+  applicationCategory: "OperatingSystem",
+  softwareVersion: LIVE.version,
+  downloadUrl: LIVE.iso,
+  fileSize: `${Math.round(LIVE.bytes / 1e6)} MB`,
+  offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+  license: "https://www.gnu.org/licenses/gpl-3.0.html",
+  description: t("meta.description"),
+  inLanguage: lang,
+  sameAs: "https://github.com/maxxxbond/pentad",
+};
+---
+<Base lang={lang} title={t("meta.title")} description={t("meta.description")} noindex={!LIVE_PUBLIC}>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <Hero lang={lang} />
+  <Requirements lang={lang} />
+  <Steps lang={lang} />
+  <Inside lang={lang} />
+  <Notes lang={lang} />
+  <Next lang={lang} />
+</Base>
+
+<style>
+  /* Minimal defaults so the template reads; replace freely. */
+  :global(.live-cmd) { margin-top: 0.75rem; background: var(--bg-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.9rem 1.1rem; overflow-x: auto; font-family: var(--font-mono); font-size: 0.9rem; }
+</style>

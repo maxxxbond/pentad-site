@@ -29,6 +29,7 @@ pnpm run deploy       # builds and uploads; the first deploy also attaches penta
 ## Content
 
 - Strings: `src/i18n/ui.ts` (en, uk, de).
+- Live USB page (`/try/`): template and contributor notes in `src/components/live/README.md`.
 - Install guides: `src/content/guides/<distro>/<lang>.md`, images in `img/` next to them.
 - Chapters: `src/data/chapters/<distro>-<lang>.txt` (from the video studio, `scripts/chapters.mts`).
 - Guide videos: `public/media/guides/<distro>-<lang>.{webm,mp4,webp}` (AV1 1080p, H.264 720p fallback, poster). Set YouTube ids in `src/data/guides.ts` to switch a guide to a YouTube embed.
