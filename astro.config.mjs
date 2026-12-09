@@ -16,6 +16,8 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
+      // Docs are English only; the /uk/ and /de/ copies point their canonical at /docs/.
+      filter: (page) => !/\/(uk|de)\/docs\//.test(page),
       i18n: { defaultLocale: "en", locales: { en: "en", uk: "uk", de: "de" } },
     }),
   ],

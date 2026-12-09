@@ -12,4 +12,14 @@ const guides = defineCollection({
   }),
 });
 
-export const collections = { guides };
+// Pentad docs, English only: src/content/docs/<slug>.md -> /docs/<slug>/ (index.md is /docs/).
+// Sidebar order: src/data/docs.ts. Moved from mbxnd.com/pentad/docs, which redirects here.
+const docs = defineCollection({
+  loader: glob({ pattern: "*.md", base: "./src/content/docs" }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+  }),
+});
+
+export const collections = { guides, docs };

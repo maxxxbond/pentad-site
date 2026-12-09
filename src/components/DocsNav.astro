@@ -1,0 +1,24 @@
+---
+// The docs sidebar list. Rendered twice by DocsPage: inside a disclosure on phones, as a column from lg up.
+import { DOCS_NAV, docsHref } from "../data/docs";
+import { href, type Lang } from "../i18n/ui";
+interface Props { lang: Lang; slug: string; titles: Record<string, string>; label: string }
+const { lang, slug, titles, label } = Astro.props;
+---
+<nav aria-label={label} class="space-y-6">
+  {DOCS_NAV.map((g) => (
+    <div>
+      <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--muted)]">{g.label}</p>
+      <ul class="mt-2 space-y-0.5">
+        {g.items.map((s) => (
+          <li>
+            <a href={href(lang, docsHref(s))} aria-current={s === slug ? "page" : undefined}
+              class="block rounded-lg px-3 py-1.5 text-[0.95rem] text-[var(--text-2)] hover:text-[var(--text)] hover:bg-[var(--surface)] aria-[current]:text-[var(--accent)] aria-[current]:bg-[var(--accent-soft)] aria-[current]:font-medium">
+              {titles[s] ?? s}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  ))}
+</nav>

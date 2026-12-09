@@ -1,0 +1,8 @@
+---
+import DocsPage from "../../../components/DocsPage.astro";
+import { DOCS_ORDER } from "../../../data/docs";
+import type { Lang } from "../../../i18n/ui";
+export const getStaticPaths = () =>
+  (["uk", "de"] as const).flatMap((lang) => DOCS_ORDER.map((s) => ({ params: { lang, slug: s || undefined } })));
+---
+<DocsPage lang={Astro.params.lang as Lang} slug={Astro.params.slug ?? ""} />

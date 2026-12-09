@@ -1,0 +1,6 @@
+---
+import DocsPage from "../../components/DocsPage.astro";
+import { DOCS_ORDER } from "../../data/docs";
+export const getStaticPaths = () => DOCS_ORDER.map((s) => ({ params: { slug: s || undefined } }));
+---
+<DocsPage lang="en" slug={Astro.params.slug ?? ""} />
