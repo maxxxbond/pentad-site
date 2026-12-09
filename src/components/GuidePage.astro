@@ -4,7 +4,7 @@ import Base from "../layouts/Base.astro";
 import DistroList from "./DistroList.astro";
 import Icon from "./Icon.astro";
 import { href, useT, type Distro, type Lang } from "../i18n/ui";
-import { GUIDE_META, YOUTUBE, chapters, videoLang } from "../data/guides";
+import { YOUTUBE, chapters, videoLang, videoLength } from "../data/guides";
 
 interface Props { lang: Lang; distro: Distro }
 const { lang, distro } = Astro.props;
@@ -16,8 +16,8 @@ const { Content, headings } = await render(entry);
 const toc = headings.filter((h) => h.depth === 2);
 const vlang = videoLang(lang);
 const chs = chapters(distro, lang);
-const yt = YOUTUBE[`${distro}-${vlang}`];
-const meta = GUIDE_META[distro];
+const yt = YOUTUBE[`${distro}-${vlang}`]?.id;
+const meta = videoLength(distro, lang);
 const dateFmt = new Intl.DateTimeFormat(lang, { dateStyle: "long" }).format(entry.data.date);
 const ld = {
   "@context": "https://schema.org",
@@ -31,7 +31,9 @@ const ld = {
     name: entry.data.title,
     description: entry.data.description,
     thumbnailUrl: new URL(`/media/guides/${distro}-${vlang}.webp`, Astro.site).href,
-    contentUrl: new URL(`/media/guides/${distro}-${vlang}.mp4`, Astro.site).href,
+    ...(yt
+      ? { embedUrl: `https://www.youtube-nocookie.com/embed/${yt}`, url: `https://www.youtube.com/watch?v=${yt}` }
+      : { contentUrl: new URL(`/media/guides/${distro}-${vlang}.mp4`, Astro.site).href }),
     uploadDate: entry.data.date.toISOString(),
     duration: `PT${Math.floor(meta.seconds / 60)}M${meta.seconds % 60}S`,
   },
@@ -58,7 +60,7 @@ const ld = {
 
   <!-- Video: a poster and a play button. Nothing heavy loads until someone presses play. -->
   <section class="wrap pb-12">
-    <div class="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,1fr)_300px]">
+    <div class={`grid grid-cols-[minmax(0,1fr)] gap-6 ${chs.length ? "lg:grid-cols-[minmax(0,1fr)_300px]" : ""}`}>
       <div class="player shot overflow-hidden bg-black aspect-video relative" data-distro={distro} data-lang={vlang} data-yt={yt ?? ""}>
         <button type="button" class="facade absolute inset-0 w-full h-full group" aria-label={t("guide.play")}>
           <img src={`/media/guides/${distro}-${vlang}.webp`} alt="" width="1280" height="720" fetchpriority="high" decoding="async" class="w-full h-full object-cover" />
@@ -69,7 +71,7 @@ const ld = {
           </span>
         </button>
       </div>
-      <aside class="card p-4 lg:max-h-[min(70vh,560px)] overflow-auto">
+      {chs.length > 0 && <aside class="card p-4 lg:max-h-[min(70vh,560px)] overflow-auto">
         <p class="px-2 pt-1 pb-2 text-sm font-semibold">{t("guide.chapters")}</p>
         <ol class="text-sm">
           {chs.map((c) => (
@@ -80,7 +82,7 @@ const ld = {
           ))}
         </ol>
         <p class="lite-only px-2 pt-3 text-xs text-[var(--muted)] leading-relaxed">{t("guide.lite")}</p>
-      </aside>
+      </aside>}
     </div>
   </section>
 

@@ -15,16 +15,27 @@ export const VIDEO_LANGS: Lang[] = ["en", "uk", "de"];
 export const videoLang = (lang: Lang): Lang => (VIDEO_LANGS.includes(lang) ? lang : "en");
 
 /**
- * Optional YouTube ids per guide and language. When one is set, the page shows a click-to-load YouTube
+ * Optional YouTube videos per guide and language, with their length. When one is set, the page shows a click-to-load YouTube
  * facade instead of the self-hosted file.
  */
-export const YOUTUBE: Partial<Record<`${Distro}-${Lang}`, string>> = {};
+export const YOUTUBE: Partial<Record<`${Distro}-${Lang}`, { id: string; minutes: string; seconds: number }>> = {
+  "arch-en": { id: "2jT5EWfsgKo", minutes: "5:27", seconds: 327 },
+  "cachyos-en": { id: "NEpkprJBHDc", minutes: "4:23", seconds: 263 },
+  "endeavouros-en": { id: "wQq2hhNYdG4", minutes: "3:54", seconds: 234 },
+};
+
+/** Length of the video a guide page plays: the YouTube cut when there is one, else the self-hosted file. */
+export function videoLength(distro: Distro, lang: Lang): { minutes: string; seconds: number } {
+  return YOUTUBE[`${distro}-${videoLang(lang)}`] ?? GUIDE_META[distro];
+}
 
 const raw = import.meta.glob("./chapters/*.txt", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
 
 export type Chapter = { at: number; stamp: string; label: string };
 
+/** Chapters were cut for the self-hosted files, so a guide that plays a YouTube video has none. */
 export function chapters(distro: Distro, lang: Lang): Chapter[] {
+  if (YOUTUBE[`${distro}-${videoLang(lang)}`]) return [];
   const text = raw[`./chapters/${distro}-${videoLang(lang)}.txt`] ?? "";
   return text
     .split("\n")
