@@ -40,7 +40,7 @@ const ld = {
   step: toc.map((h) => ({ "@type": "HowToStep", name: h.text, url: `${new URL(Astro.url.pathname, Astro.site).href}#${h.slug}` })),
 };
 ---
-<Base lang={lang} title={`${entry.data.title} · Pentad`} description={entry.data.description} image={`/media/guides/${distro}-${vlang}.webp`}>
+<Base lang={lang} title={`${entry.data.title} · Pentad`} description={entry.data.description} image={`/og/${distro}-${lang}.png`}>
   <script type="application/ld+json" set:html={JSON.stringify(ld)} />
   <section class="wrap pt-10 pb-8">
     <a href={href(lang, "/install/")} class="text-sm text-[var(--muted)] hover:text-[var(--text)] inline-flex items-center gap-1.5">

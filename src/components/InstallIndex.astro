@@ -8,7 +8,7 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = useT(lang);
 ---
-<Base lang={lang} title={`${t("install.title")} · Pentad`} description={t("install.lead")}>
+<Base lang={lang} title={`${t("install.title")} · Pentad`} description={t("install.lead")} image={`/og/install-${lang}.png`}>
   <section class="wrap pt-[clamp(48px,7vw,96px)] pb-24">
     <div>
       <p class="kicker">{t("install.kicker")}</p>

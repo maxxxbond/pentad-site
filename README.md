@@ -29,6 +29,7 @@ pnpm run deploy       # builds and uploads; the first deploy also attaches penta
 ## Content
 
 - Strings: `src/i18n/ui.ts` (en, uk, de).
+- Social preview cards: `public/og/<page>-<lang>.png`, rendered by `CHROME=/usr/bin/google-chrome node scripts/og.mts` (Playwright). Re-run after changing a guide title or the install/try headline. The home page uses `public/og.png`.
 - Live USB page (`/try/`): template and contributor notes in `src/components/live/README.md`.
 - Install guides: `src/content/guides/<distro>/<lang>.md`, images in `img/` next to them.
 - Chapters: `src/data/chapters/<distro>-<lang>.txt` (from the video studio, `scripts/chapters.mts`).

@@ -31,7 +31,7 @@ const ld = {
   sameAs: "https://github.com/maxxxbond/pentad",
 };
 ---
-<Base lang={lang} title={t("meta.title")} description={t("meta.description")} noindex={!LIVE_PUBLIC}>
+<Base lang={lang} title={t("meta.title")} description={t("meta.description")} noindex={!LIVE_PUBLIC} image={`/og/try-${lang}.png`}>
   <script type="application/ld+json" set:html={JSON.stringify(ld)} />
   <Hero lang={lang} />
   <Requirements lang={lang} />
