@@ -1,0 +1,46 @@
+---
+// Hardware and first-run questions. Native <details>, so it works without JavaScript.
+// With ld, the page also gets FAQPage structured data (use it on one page only: /install/).
+import Icon from "./Icon.astro";
+import { href, useT, type Lang } from "../i18n/ui";
+interface Props { lang: Lang; ld?: boolean }
+const { lang, ld = false } = Astro.props;
+const t = useT(lang);
+const qs = [1, 2, 3, 4, 5, 6, 7] as const;
+const links: Partial<Record<(typeof qs)[number], { to: string; label: string }>> = {
+  6: { to: href(lang, "/try/"), label: t("hero.try") },
+  7: { to: "https://github.com/maxxxbond/pentad/issues", label: t("footer.issues") },
+};
+const data = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  inLanguage: lang,
+  mainEntity: qs.map((n) => ({ "@type": "Question", name: t(`faq.${n}.q` as any), acceptedAnswer: { "@type": "Answer", text: t(`faq.${n}.a` as any) } })),
+};
+---
+<section id="faq" class="wrap py-[clamp(48px,7vw,96px)] scroll-mt-20">
+  {ld && <script type="application/ld+json" set:html={JSON.stringify(data)} />}
+  <div class="grid gap-10 lg:grid-cols-[minmax(0,4fr)_minmax(0,7fr)]">
+    <div class="reveal">
+      <p class="kicker">{t("faq.kicker")}</p>
+      <h2 class="h-section mt-4 text-[clamp(1.9rem,3.4vw,2.8rem)]">{t("faq.title")}</h2>
+    </div>
+    <div class="border-t border-[var(--line)]">
+      {qs.map((n) => (
+        <details class="faq group border-b border-[var(--line)] reveal">
+          <summary class="flex items-center justify-between gap-6 py-5 cursor-pointer list-none font-semibold text-[1.05rem] tracking-[-0.01em]">
+            {t(`faq.${n}.q` as any)}
+            <Icon name="plus" class="w-5 h-5 shrink-0 text-[var(--accent)] transition-transform duration-300 group-open:rotate-45" />
+          </summary>
+          <p class="pb-6 -mt-1 text-[var(--text-2)] leading-relaxed max-w-[60ch]">
+            {t(`faq.${n}.a` as any)}
+            {links[n] && <a class="block mt-3 w-fit font-medium text-[var(--accent)] underline underline-offset-2" href={links[n]!.to}>{links[n]!.label}</a>}
+          </p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+<style>
+  .faq summary::-webkit-details-marker { display: none; }
+</style>

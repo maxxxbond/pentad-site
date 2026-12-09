@@ -4,6 +4,8 @@
 // Dials: DESIGN_VARIANCE 7, MOTION_INTENSITY 5, VISUAL_DENSITY 4.
 import { Picture } from "astro:assets";
 import DistroList from "./DistroList.astro";
+import WhatsNew from "./WhatsNew.astro";
+import Faq from "./Faq.astro";
 import Icon from "./Icon.astro";
 import { REPO, href, useT, type Lang } from "../i18n/ui";
 import cc from "../assets/shots/control-center.png";
@@ -54,11 +56,17 @@ const svg = (s: string) => s.replace(/<\?xml[^>]*>/, "");
           {t("hero.install")}
           <Icon name="arrow-right" class="w-4 h-4" />
         </a>
-        <a href={REPO} class="btn btn-ghost" rel="noopener">
-          <Icon name="star" weight="fill" class="w-4 h-4 text-[var(--accent)]" />
-          {t("hero.github")}
+        <a href={href(lang, "/try/")} class="btn btn-ghost">
+          <Icon name="usb" class="w-4 h-4 text-[var(--accent)]" />
+          {t("hero.try")}
         </a>
       </div>
+      <p class="mt-5 text-sm text-[var(--muted)]">
+        {t("hero.free")} ·
+        <a href={REPO} rel="noopener" class="ml-1 inline-flex items-center gap-1 text-[var(--text-2)] hover:text-[var(--text)] underline underline-offset-2">
+          <Icon name="star" weight="fill" class="w-3.5 h-3.5 text-[var(--accent)]" />{t("hero.github")}
+        </a>
+      </p>
     </div>
     <figure class="stage reveal">
       <!-- Lite: one responsive still. Rich: a poster, then a 25 s recording of the real shell loops in. -->
@@ -137,6 +145,9 @@ const svg = (s: string) => s.replace(/<\?xml[^>]*>/, "");
   </div>
 </section>
 
+<!-- What's new in the latest release. -->
+<WhatsNew lang={lang} />
+
 <!-- Everything else: two columns of icon rows, no card. -->
 <section class="wrap py-[clamp(40px,6vw,80px)]">
   <h2 class="h-section text-[clamp(1.6rem,3vw,2.3rem)] max-w-[24ch] reveal">{t("more.title")}</h2>
@@ -156,6 +167,9 @@ const svg = (s: string) => s.replace(/<\?xml[^>]*>/, "");
   <p class="lead mt-4 max-w-[40rem] reveal">{t("install.lead")}</p>
   <div class="mt-12"><DistroList lang={lang} /></div>
 </section>
+
+<!-- Questions people ask before trying. Structured data lives on /install/ only. -->
+<Faq lang={lang} />
 
 <style>
   .stage { position: relative; }

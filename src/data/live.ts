@@ -2,10 +2,10 @@
 // Source of truth: packaging/live/README.md in maxxxbond/pentad and the assets of its GitHub releases.
 
 /**
- * While false the page is built but stays out of search: it carries noindex and is left out of the sitemap
- * (see the filter in astro.config.mjs), and nothing on the site links to it. Flip it when the page is ready.
+ * While false the page carries noindex (for a redesign in progress you would rather keep out of search).
+ * It is linked from the nav, the home hero, the install page and the footer.
  */
-export const LIVE_PUBLIC = false;
+export const LIVE_PUBLIC = true;
 
 const REPO_API = "https://api.github.com/repos/maxxxbond/pentad/releases/latest";
 

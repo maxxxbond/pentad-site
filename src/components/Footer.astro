@@ -11,6 +11,7 @@ const { lang } = Astro.props;
 const t = useT(lang);
 const links = [
   { label: t("nav.features"), href: href(lang, "/#features") },
+  { label: t("nav.try"), href: href(lang, "/try/") },
   { label: t("nav.install"), href: href(lang, "/install/") },
   { label: "Arch", href: href(lang, "/install/arch/") },
   { label: "CachyOS", href: href(lang, "/install/cachyos/") },

@@ -1,0 +1,43 @@
+---
+// What's new in the latest release: six short highlights, the live USB one links to /try/.
+import Icon from "./Icon.astro";
+import { WHATS_NEW } from "../data/whatsnew";
+import { href, useT, type Lang } from "../i18n/ui";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useT(lang);
+const v = (s: string) => s.replaceAll("{v}", WHATS_NEW.version);
+---
+<section id="new" class="wrap py-[clamp(48px,7vw,96px)] scroll-mt-20">
+  <div class="reveal">
+    <p class="kicker">{v(t("new.kicker"))}</p>
+    <h2 class="h-section mt-4 text-[clamp(1.9rem,4vw,3rem)] max-w-[22ch]">{t("new.title")}</h2>
+    <p class="lead mt-4 max-w-[40rem]">{v(t("new.lead"))}</p>
+  </div>
+  <ul class="mt-12 grid gap-px overflow-hidden rounded-[var(--radius)] border border-[var(--line)] bg-[var(--line)] sm:grid-cols-2 lg:grid-cols-3">
+    {WHATS_NEW.items.map(({ n, icon, href: to }) => {
+      const body = (
+        <>
+          <span class="w-10 h-10 rounded-xl grid place-items-center bg-[var(--accent-soft)] text-[var(--accent)]"><Icon name={icon} class="w-5 h-5" /></span>
+          <h3 class="mt-5 font-semibold tracking-[-0.01em] flex items-center gap-2">
+            {t(`new.${n}.t` as any)}
+            {to && <Icon name="arrow-right" class="w-4 h-4 text-[var(--accent)] transition-transform duration-300 group-hover:translate-x-1" />}
+          </h3>
+          <p class="mt-1.5 text-[0.95rem] leading-relaxed text-[var(--text-2)]">{t(`new.${n}.b` as any)}</p>
+        </>
+      );
+      return (
+        <li class="reveal bg-[var(--bg)]">
+          {to
+            ? <a href={href(lang, to)} class="group block h-full p-6 hover:bg-[var(--surface)] transition-colors">{body}</a>
+            : <div class="h-full p-6">{body}</div>}
+        </li>
+      );
+    })}
+  </ul>
+  <p class="mt-6 reveal">
+    <a href={WHATS_NEW.notes} rel="noopener" class="inline-flex items-center gap-2 font-medium hover:text-[var(--accent)] transition-colors">
+      {v(t("new.notes"))} <Icon name="arrow-up-right" class="w-4 h-4" />
+    </a>
+  </p>
+</section>

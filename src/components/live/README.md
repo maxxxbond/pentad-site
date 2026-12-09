@@ -1,6 +1,6 @@
 # Live USB page: template
 
-The page for Pentad's live ISO, at `/try/` (English), `/uk/try/` and `/de/try/`. Structure, facts and copy in three languages are in place; the design is open. Make it look the way you want.
+The page for Pentad's live ISO, at `/try/` (English), `/uk/try/` and `/de/try/`. Structure, facts and copy in three languages are in place, and a plain version is live; the design is open. Make it look the way you want.
 
 ## Run it
 
@@ -39,9 +39,8 @@ Please keep:
 
 Screenshots of the real shell are in `src/assets/shots/`. A shot of the live session's welcome tour would fit the hero or step 4 (look for `SLOT` comments).
 
-## Launch checklist (for the maintainer)
+## State
 
-1. `LIVE_PUBLIC = true` in `src/data/live.ts` (drops `noindex`).
-2. Remove the `/try/` filter from `sitemap()` in `astro.config.mjs`.
-3. Link the page: nav, home hero ("Try it from a USB stick" next to the install button), footer, install index.
-4. `pnpm build`, look at `/try/`, `/uk/try/`, `/de/try/` in light and dark, phone and desktop, then `pnpm run deploy`.
+The page is public: it is in the sitemap and linked from the nav, the home hero, the install page, the FAQ and the footer. Your redesign replaces it in place, so the URLs stay. `LIVE_PUBLIC = false` in `src/data/live.ts` hides it from search again if ever needed.
+
+Before a PR: `pnpm build`, then look at `/try/`, `/uk/try/`, `/de/try/` in light and dark, on a phone and a desktop.
