@@ -14,6 +14,15 @@ pnpm build && pnpm preview
 
 ## Deploy
 
+Automatic (recommended, set up once in Cloudflare): every push to `master` deploys, every other branch and pull request gets a preview URL.
+
+1. Cloudflare dashboard → Workers & Pages → `pentad-site` → Settings → Builds → Connect.
+2. Pick GitHub, then `maxxxbond/pentad-site`, production branch `master`.
+3. Build command `pnpm build`, deploy command `npx wrangler deploy`, keep preview builds for non-production branches on.
+4. Variables: `NODE_VERSION` = `22` (the site needs Node 22.12+).
+
+By hand, from any machine with access:
+
 ```
 pnpm wrangler login   # once
 pnpm run deploy       # builds and uploads; the first deploy also attaches pentad.mbxnd.com
