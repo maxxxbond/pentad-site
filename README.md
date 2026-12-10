@@ -19,7 +19,7 @@ Automatic (recommended, set up once in Cloudflare): every push to `master` deplo
 1. Cloudflare dashboard → Workers & Pages → `pentad-site` → Settings → Builds → Connect.
 2. Pick GitHub, then `maxxxbond/pentad-site`, production branch `master`.
 3. Build command `pnpm build`, deploy command `npx wrangler deploy`, keep preview builds for non-production branches on.
-4. Variables: `NODE_VERSION` = `22` (the site needs Node 22.12+).
+4. Node: `.node-version` pins 22.23.5 (Astro 7 needs 22.23.4+). Leave `NODE_VERSION` unset, or set it to the same version.
 
 By hand, from any machine with access:
 
