@@ -10,8 +10,12 @@ export const GUIDE_META: Record<Distro, { thumb: ImageMetadata; minutes: string;
   endeavouros: { thumb: eosThumb, minutes: "6:17", seconds: 377 },
 };
 
-/** Video languages that exist; others fall back to English until their render lands. */
-export const VIDEO_LANGS: Lang[] = ["en", "uk", "de"];
+/**
+ * Video languages with their own video. The others play the English one. The self-hosted files in
+ * public/media/guides are not in git, so a build from GitHub can only play YouTube videos: add "uk"/"de" here
+ * together with their YOUTUBE ids below.
+ */
+export const VIDEO_LANGS: Lang[] = ["en"];
 export const videoLang = (lang: Lang): Lang => (VIDEO_LANGS.includes(lang) ? lang : "en");
 
 /**
