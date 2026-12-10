@@ -7,7 +7,7 @@
  */
 export const LIVE_PUBLIC = true;
 
-const REPO_API = "https://api.github.com/repos/maxxxbond/pentad/releases/latest";
+const REPO_API = "https://api.github.com/repos/maxxxbond/pentad/releases?per_page=10";
 
 export type LiveRelease = {
   version: string;
@@ -25,26 +25,34 @@ export type LiveRelease = {
 
 /** Used when the build cannot reach GitHub. Update it on a release if builds run offline. */
 const PINNED: Readonly<LiveRelease> = {
-  version: "0.3.0",
-  iso: "https://github.com/maxxxbond/pentad/releases/download/v0.3.0/pentad-live-0.3.0.iso",
-  sha256Url: "https://github.com/maxxxbond/pentad/releases/download/v0.3.0/pentad-live-0.3.0.iso.sha256",
+  version: "0.3.1",
+  iso: "https://github.com/maxxxbond/pentad/releases/download/v0.3.1/pentad-live-0.3.1.iso",
+  sha256Url: "https://github.com/maxxxbond/pentad/releases/download/v0.3.1/pentad-live-0.3.1.iso.sha256",
   bytes: 2_087_747_584,
-  notes: "https://github.com/maxxxbond/pentad/releases/tag/v0.3.0",
-  date: "2026-12-09",
+  notes: "https://github.com/maxxxbond/pentad/releases/tag/v0.3.1",
+  date: "2026-12-10",
 };
 
 type GhAsset = { name: string; size: number; browser_download_url: string };
 type GhRelease = { tag_name: string; html_url: string; published_at: string; assets: GhAsset[] };
 
-/** The newest release that carries a live ISO, or PINNED when GitHub's API is slow, rate-limited or unreachable. */
+/**
+ * The newest release that carries a live ISO, or PINNED when GitHub's API is slow, rate-limited or unreachable.
+ * The pentad repo's Live ISO workflow calls this site's Workers Builds deploy hook after attaching an ISO,
+ * so the page moves to a new release by itself.
+ */
 async function latest(): Promise<LiveRelease> {
   try {
     const res = await fetch(REPO_API, { headers: { accept: "application/vnd.github+json" }, signal: AbortSignal.timeout(5000) });
     if (!res.ok) return { ...PINNED };
-    const rel = (await res.json()) as GhRelease;
-    const iso = rel.assets.find((a) => /^pentad-live-.+\.iso$/.test(a.name));
-    const sum = rel.assets.find((a) => iso && a.name === `${iso.name}.sha256`);
-    if (!iso || !sum) return { ...PINNED };
+    // The newest release that already has its ISO: the ISO is attached about half an hour after the release
+    // itself, so for a while the newest release may have none yet.
+    const list = (await res.json()) as (GhRelease & { draft: boolean; prerelease: boolean })[];
+    const isoOf = (r: GhRelease) => r.assets.find((a) => /^pentad-live-.+\.iso$/.test(a.name));
+    const rel = list.find((r) => !r.draft && !r.prerelease && isoOf(r) && r.assets.some((a) => a.name === `${isoOf(r)!.name}.sha256`));
+    if (!rel) return { ...PINNED };
+    const iso = isoOf(rel)!;
+    const sum = rel.assets.find((a) => a.name === `${iso.name}.sha256`)!;
     return {
       version: rel.tag_name.replace(/^v/, ""),
       iso: iso.browser_download_url,
