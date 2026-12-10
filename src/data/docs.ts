@@ -8,4 +8,4 @@ export const DOCS_NAV = [
 
 export const DOCS_ORDER: string[] = DOCS_NAV.flatMap((g) => [...g.items]);
 export const docsHref = (slug: string) => (slug ? `/docs/${slug}/` : "/docs/");
-export const EDIT_BASE = "https://github.com/maxxxbond/pentad-site/edit/main/src/content/docs/";
+export const EDIT_BASE = "https://github.com/maxxxbond/pentad-site/edit/master/src/content/docs/";
