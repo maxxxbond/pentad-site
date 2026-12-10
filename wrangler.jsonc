@@ -9,5 +9,7 @@
     "directory": "./dist",
     "not_found_handling": "404-page",
     "html_handling": "force-trailing-slash"
-  }
+  },
+  // Pull requests and other branches build a Preview (`wrangler preview`), which needs this block.
+  "previews": {}
 }
