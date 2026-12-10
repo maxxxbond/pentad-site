@@ -6,7 +6,7 @@ import { useLiveT } from "../../../i18n/live";
 import type { Lang } from "../../../i18n/ui";
 interface Props { lang: Lang }
 const t = useLiveT(Astro.props.lang);
-const vars = { version: LIVE.version, size: gb(LIVE.bytes) };
+const vars = { version: LIVE.version, size: gb(LIVE.bytes, Astro.props.lang) };
 ---
 <section data-section="hero" class="wrap pt-[clamp(48px,7vw,96px)] pb-[clamp(40px,6vw,80px)]">
   <div class="max-w-[44rem]">

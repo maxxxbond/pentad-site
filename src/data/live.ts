@@ -71,8 +71,10 @@ async function load(): Promise<LiveRelease> {
 
 export const LIVE: LiveRelease = await load();
 
-/** "2.1 GB" style size for the download button. */
-export const gb = (bytes: number) => `${(bytes / 1e9).toFixed(1)} GB`;
+/** "2.1 GB" style size for the download button, with the language's number format and unit. */
+const GB_UNIT: Record<string, string> = { en: "GB", uk: "ГБ", de: "GB" };
+export const gb = (bytes: number, lang = "en") =>
+  `${new Intl.NumberFormat(lang, { maximumFractionDigits: 1, minimumFractionDigits: 1 }).format(bytes / 1e9)} ${GB_UNIT[lang] ?? "GB"}`;
 
 /** The ISO's file name, for commands such as dd and sha256sum. */
 export const isoName = (r: LiveRelease = LIVE) => r.iso.split("/").pop()!;
