@@ -19,6 +19,7 @@ Pentad replaces the pieces a bare Hyprland session is missing with one shell: a 
 - [Install](/docs/install/): one command on Arch Linux, or a tarball and a script anywhere else. Want to look first? [Try it from a USB stick](/try/).
 - [First steps](/docs/first-steps/): switch your session to Pentad, load the keys, take the tour.
 - [Features](/docs/features/): the bar, island, Capture, Spotlight, Board, Tools and the rest.
+- [Tool guides](/docs/tools/): step by step for every tool, from compressing a PDF to decoding a JWT.
 - [FAQ and troubleshooting](/docs/faq/): when a key does nothing or something stays hidden.
 
 > **Pentad is young.** The current release is 0.3. Expect changes, especially in the widget API. The [roadmap](https://github.com/maxxxbond/pentad/blob/main/docs/roadmap.md) lists what comes next, and every task on it is open for help.

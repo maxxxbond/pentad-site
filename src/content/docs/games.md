@@ -20,7 +20,7 @@ Turn it on in **Settings → Games**. Pentad keeps the last 15 seconds to 20 min
 | Alt+F1 | Game screenshot (needs `grim`) |
 | Alt+Z, or the gamepad's guide button | Game hub |
 
-A clip opens in a small editor that trims it, makes a GIF, a vertical video or a 10 MB copy for chat, or copies it (needs `ffmpeg`). Game sound and the microphone can go on separate tracks, and clips can sort into a folder per game under a size limit. Notifications or a password dialog caught in a clip are blurred.
+A clip opens in a small editor that trims it, makes a GIF, a vertical video or a 10 MB copy for chat, or copies it (needs `ffmpeg`). Game sound and the microphone can go on separate tracks, and clips can sort into a folder per game under a size limit. Notifications or a password dialog caught in a clip are blurred. The [instant replay guide](/docs/instant-replay/) goes through every setting.
 
 ## Game hub
 

@@ -19,6 +19,8 @@ const docs = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    // Short name for the sidebar and prev/next links when the title is a long search phrase.
+    nav: z.string().optional(),
   }),
 });
 
