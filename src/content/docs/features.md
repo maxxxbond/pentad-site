@@ -37,13 +37,13 @@ One click takes you back to what it shows.
 
 One Capture button in the bar. Draw an area, then choose what it becomes: a **screenshot**, a **recording** with sound, **copied text** or a **color**. From there you can annotate it, pin it on top of all windows, select text right on the picture, translate it, scan a QR code or send it to the Stash. Recordings count down 3-2-1 and save as MP4.
 
-Every saved screenshot goes into a history you can search by the words in it.
+Every saved screenshot goes into a history you can search by the words in it. More in the guides to [Capture](/docs/capture/) and [screen recording](/docs/screen-recording/).
 
 ### Screenshot editor
 
 ![The screenshot editor with a box, an arrow and a redacted token](../../assets/docs/screenshot-editor.png)
 
-**Super+Shift+S** opens the editor directly: arrows, shapes, text, highlight, redaction and crop, then copy or save. A small properties card next to the tool changes color, width, line caps and dashes, also for an annotation you already drew.
+**Super+Shift+S** opens the editor directly: arrows, shapes, text, highlight, redaction and crop, then copy or save. A small properties card next to the tool changes color, width, line caps and dashes, also for an annotation you already drew. See the [screenshot editor guide](/docs/screenshot-editor/).
 
 ## Spotlight
 
@@ -53,6 +53,8 @@ Tap **Super** (or Super+Space). Apps, files, a calculator, offline emoji search 
 
 - Type `>` for commands: any Settings page, Lock, Log out, Restart, toggles like Do not disturb.
 - Type `games` and a space for your Steam, Heroic and Lutris games with their covers.
+
+All prefixes, sources and keys: [Spotlight guide](/docs/spotlight/).
 
 ## Board and window switcher
 
@@ -69,6 +71,8 @@ Tap **Super** (or Super+Space). Apps, files, a calculator, offline emoji search 
 ![The left menu with the catalogue of content tools](../../assets/docs/tools.png)
 
 Press **Super+T**, or click the left half of the bar. About twenty tools for PDF, images, video and audio, text recognition, archives, converters and a translator. Drop a file on a tool, see the result before you run it, and walk away: the job keeps running after you close the panel. Progress shows on the island and in Activity, and the finished job becomes a card with its result.
+
+Step-by-step guides for each one: [how the Tools panel works](/docs/tools/), [PDF tools](/docs/pdf-tools/), [Image converter](/docs/image-converter/), [Video and audio](/docs/video-and-audio/), [Archives](/docs/archives/), [Checksum](/docs/checksum/), [Text recognition](/docs/text-recognition/), [QR code](/docs/qr-code/), [Translate](/docs/translate/), [Text case](/docs/text-case/), [Encode / decode](/docs/encode-decode/), [Text cleaner](/docs/text-cleaner/), [JSON and YAML](/docs/json-and-yaml/), [Color converter](/docs/color-converter/), [Timestamp converter](/docs/timestamp-converter/) and [Unit converter](/docs/unit-converter/).
 
 ## Control center
 

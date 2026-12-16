@@ -2,6 +2,18 @@
 export const DOCS_NAV = [
   { label: "Start here", items: ["", "install", "first-steps"] },
   { label: "Using Pentad", items: ["features", "shortcuts", "games"] },
+  {
+    label: "Capture and search",
+    items: ["capture", "screenshot-editor", "screen-recording", "spotlight", "clipboard-and-emoji", "stash", "instant-replay"],
+  },
+  {
+    label: "Tool guides",
+    items: [
+      "tools", "pdf-tools", "image-converter", "video-and-audio", "archives", "checksum", "text-recognition", "qr-code",
+      "translate", "instant-text-actions", "text-case", "encode-decode", "text-cleaner", "json-and-yaml", "color-converter",
+      "timestamp-converter", "unit-converter",
+    ],
+  },
   { label: "Make it yours", items: ["configuration", "widgets", "languages"] },
   { label: "Reference", items: ["cli", "faq"] },
 ] as const;

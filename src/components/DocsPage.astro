@@ -17,7 +17,10 @@ if (!entry) throw new Error(`No docs page ${id}`);
 const { Content, headings } = await render(entry);
 const toc = headings.filter((h) => h.depth === 2);
 const all = await getCollection("docs");
-const title = (s: string) => all.find((e) => e.id === (s || "index"))?.data.title ?? s;
+const title = (s: string) => {
+  const data = all.find((e) => e.id === (s || "index"))?.data;
+  return data?.nav ?? data?.title ?? s;
+};
 const titles = Object.fromEntries(DOCS_ORDER.map((s) => [s, title(s)]));
 const i = DOCS_ORDER.indexOf(slug);
 const prev = i > 0 ? DOCS_ORDER[i - 1] : undefined;
