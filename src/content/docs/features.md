@@ -76,7 +76,7 @@ Step-by-step guides for each one: [how the Tools panel works](/docs/tools/), [PD
 
 ## Control center
 
-The right half of the bar, or **Super+A**. An editable grid of quick settings (Wi-Fi, Bluetooth, VPN, power profile, do not disturb, night light and more), brightness and volume sliders, a per-app mixer, a calendar with tasks and the notification history.
+The right half of the bar, or **Super+A**. An editable grid of quick settings (Wi-Fi, Bluetooth, VPN, power profile, do not disturb, night light and more), brightness and volume sliders, a per-app mixer, a calendar with tasks and the notification history. The network page shows live speeds, a connection check and a VPN page for Tailscale, WireGuard, Mullvad, NetBird and WARP: see [Tailscale and VPN](/docs/tailscale-vpn/).
 
 ## Everything else
 
@@ -95,4 +95,8 @@ The right half of the bar, or **Super+A**. An editable grid of quick settings (W
 | **Focus and screen time** | 15 to 90 minute sessions with do not disturb and a countdown on the island. Screen time stays on your computer. |
 | **Session restore** | Remembers which apps were open on which workspace and starts them again after the next login. |
 | **Battery care** | Warnings at 20, 10 and 5%, a shorter screen-off delay on battery, an 80% charge limit where the laptop supports it. |
+| **Ring** (Super+\`) | A round menu of your own actions at the pointer, on a key or a mouse button. See [Ring and shelf](/docs/ring/). |
+| **AI assistant** | Ask in your own words in the left panel; runs on a local Ollama or a provider you choose, every change undoable. See [AI assistant](/docs/ai-assistant/). |
+| **Music sources** | The player resumes the last song and offers Spotify, YouTube Music, Tidal and others. See [Music sources](/docs/music-sources/). |
+| **Other compositors** | Experimental support for Niri, Sway and MangoWC. See [Niri, Sway and MangoWC](/docs/other-compositors/). |
 | **Administrator prompts** | Pentad's own polkit agent, in the same card style as the rest of the shell. |
