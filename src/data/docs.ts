@@ -14,6 +14,10 @@ export const DOCS_NAV = [
       "timestamp-converter", "unit-converter",
     ],
   },
+  {
+    label: "Integrations",
+    items: ["ai-assistant", "ring", "tailscale-vpn", "music-sources", "steam-games", "game-crashes", "other-compositors"],
+  },
   { label: "Make it yours", items: ["configuration", "widgets", "languages"] },
   { label: "Reference", items: ["cli", "faq"] },
 ] as const;
