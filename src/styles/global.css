@@ -110,3 +110,7 @@ html.js .reveal.in { opacity: 1; translate: 0 0; }
 .prose th, .prose td { text-align: left; padding: 0.6rem 0.8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
 .prose th { color: var(--text); font-weight: 600; }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin: 2.5em 0; }
+.prose figure.demo { margin-inline: auto; }
+.prose figure.demo video { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); background: var(--bg-2); }
+.prose figure.demo.tall { max-width: 26rem; }
+.prose figure.demo figcaption { margin-top: 0.6em; font-size: 0.9rem; color: var(--muted); text-align: center; }

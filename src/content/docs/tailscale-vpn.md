@@ -8,6 +8,9 @@ To use Tailscale on Linux without the terminal, open Pentad's control center (**
 
 ![The control center's Network page with live download and upload speeds, the Network details page with a connection check and addresses, and the VPN page with Tailscale connected and four devices](../../assets/docs/integrations/network-vpn.png)
 
+<figure class="demo tall"><video src="/docs/video/tailscale-vpn.mp4" poster="/docs/video/tailscale-vpn.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Tailscale switched on in Pentad, an exit node picked and a device address copied"></video><figcaption>Turning Tailscale on, picking home-server as the exit node and copying a device address. Rendered from Pentad's code with sample devices.</figcaption></figure>
+
+
 ## What you need
 
 Nothing for the network page itself. For the VPN page, the program of each service you use:

@@ -8,6 +8,9 @@ Pentad's left panel can take a request in your own words: "make the bar transpar
 
 ![A chat in Pentad's left panel: a request for a break reminder every hour and a half, a change card showing Break reminder 2 h to 1.5 h with Undo, and a request to close a frozen Steam with a Close Steam card waiting for a click](../../assets/docs/integrations/assistant-chat.png)
 
+<figure class="demo tall"><video src="/docs/video/assistant-chat.mp4" poster="/docs/video/assistant-chat.jpg" autoplay muted loop playsinline preload="metadata" aria-label="The assistant changes a setting, the change is undone, then closing Steam waits for a click"></video><figcaption>"Make the bar transparent" runs at once and is undone with one click; closing Steam waits for a click. Rendered from Pentad's code.</figcaption></figure>
+
+
 The assistant and the model chip are new in Pentad 0.4.0. Until that release is out, try them on the dev channel: `pentad channel dev`.
 
 ## What it can and can't do
