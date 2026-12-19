@@ -1,9 +1,12 @@
 ---
-title: Widgets
+title: Configure sidebar widgets or write a Pentad widget
+nav: Widgets
 description: Arrange Pentad's widgets, install one from a link, or write your own with a manifest and a QML file.
 ---
 
-Every part of the bar and the side menus is a widget. The 25 built-in ones use the same manifest format as yours.
+Every part of the bar and the side menus is a widget. Built-in widgets use the same manifest format as yours.
+
+[Preview the sidebar widgets in the catalog](/widgets/) to see which panel each one fits. The browser previews use sample data; you can’t install a widget from the catalog yet. To add a widget you already trust, use the repository-link method below.
 
 ## Arrange them
 

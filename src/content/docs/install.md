@@ -1,15 +1,16 @@
 ---
-title: Install
+title: Install Pentad on an existing Linux system
+nav: Install
 description: Install Pentad on Arch Linux with one command, by hand from its signed repository, or from a tarball or source on any distribution.
 ---
 
-Pentad needs **Hyprland**, **Quickshell 0.3.2 or newer** (with the Qt 5 Compatibility and Qt SVG modules) and **Python 3**. Everything else is optional: a missing program only turns off the feature that uses it. The Geist typeface and three wallpapers ship with Pentad.
+For full feature support, use **Hyprland**, **Quickshell 0.3.2 or newer** (with the Qt 5 Compatibility and Qt SVG modules) and **Python 3**. Niri, Sway and MangoWC have [experimental support with fewer features](/docs/other-compositors/). Optional programs enable individual features; a missing one turns off only the feature that uses it. The Geist typeface and three wallpapers ship with Pentad.
 
-> **Want to look first?** The [live USB image](/try/) boots Hyprland with Pentad from a stick, without installing anything.
+> **Starting from Windows?** Use the [Linux dual-boot guides](/install/). If you only want to try Pentad, the [live USB image](/try/) boots Hyprland from a stick without installing anything.
 
 ## Quick start on Arch Linux
 
-One command installs Pentad from its own signed pacman repository, so `pacman -Syu` keeps it up to date with the rest of your system:
+If you don't want to run a downloaded shell script, use the [manual pacman instructions](#the-same-steps-by-hand). The optional installer below adds the signed package repository, runs a full system update and replaces the stock `quickshell` package if it is installed:
 
 ```sh
 curl -fsSL https://maxxxbond.github.io/pentad/install.sh | sh
@@ -34,10 +35,16 @@ Quickshell uses private parts of Qt, so a build made for the previous Qt can cra
 
 ## The same steps by hand
 
-Trust the signing key once:
+Import the public key and display its full fingerprint:
 
 ```sh
 curl -fsSL https://maxxxbond.github.io/pentad/pentad.asc | sudo pacman-key --add -
+sudo pacman-key --finger 17F12EB62F7BC091FE25022500326A8AA7050737
+```
+
+Compare the fingerprint with the one in the [versioned project README](https://github.com/maxxxbond/pentad/blob/v0.4.0/README.md#install). If they differ, stop. Only after a match, trust that key locally:
+
+```sh
 sudo pacman-key --lsign-key 17F12EB62F7BC091FE25022500326A8AA7050737
 ```
 

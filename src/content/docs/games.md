@@ -11,7 +11,7 @@ Each effect has its own switch in **Settings → Games**. A fullscreen window al
 
 ## Instant replay
 
-Turn it on in **Settings → Games**. Pentad keeps the last 15 seconds to 20 minutes of the screen, encoded on the GPU in memory (long buffers move to disk), while a game is open or always. Needs `gpu-screen-recorder`.
+Turn it on in **Settings → Games**. Choose a replay length from 15 seconds to 2 hours. The GPU encodes the screen while the replay is on; long buffers are stored on disk. Set it to run only while a game is open, or leave it on all the time. Needs `gpu-screen-recorder`.
 
 | Keys | Action |
 | --- | --- |

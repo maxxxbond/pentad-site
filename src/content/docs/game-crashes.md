@@ -6,7 +6,7 @@ description: "Pentad watches a game while it runs and, after a crash, names the 
 
 When a game on Linux crashes, the reason is usually written somewhere: the kernel log, the game's own output, Proton's errors. Pentad reads those places for you. After a crash the island in the middle of the bar says **… crashed** and, when you open it, names the likely cause in plain words with the line that gave it away, ready to copy into a bug report. After a session with stutters, it says what was busy at that moment.
 
-Crash and stutter explanations are new in Pentad 0.4.0. Until that release is out, try them on the dev channel: `pentad channel dev`.
+Crash and stutter explanations are new in [Pentad 0.4.0](https://github.com/maxxxbond/pentad/releases/tag/v0.4.0).
 
 ## Turn it on
 

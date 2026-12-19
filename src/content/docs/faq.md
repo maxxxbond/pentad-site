@@ -7,11 +7,11 @@ description: Answers to common questions about Pentad, and fixes for keys that d
 
 ### Will Pentad mess up my Hyprland config?
 
-No. It changes your config only when you run `pentad setup`, and only after showing the edits and getting your yes. It adds one line that loads its own file, rolls back by itself if Hyprland reports new errors, and `pentad setup --undo` restores everything. Shortcuts, displays and input settings are applied live, never written into your files.
+No. It changes your config only when you run `pentad setup`, and only after showing the edits and getting your yes. It adds one line that loads its own file, rolls back by itself if Hyprland reports new errors, and `pentad setup --undo` restores the configuration changes made by setup. Shortcuts, displays and input settings are applied live, never written into your files.
 
 ### Do I need to install everything it lists?
 
-No. Hyprland, Quickshell and Python 3 are required. Everything else turns on one feature each; a missing program turns off only that feature. `pentad doctor` shows which is which.
+No. For the full desktop use Hyprland, Quickshell and Python 3. Other programs enable individual features; `pentad doctor` tells you what is missing. See [experimental compositor support](/docs/other-compositors/) if you use Niri, Sway or MangoWC.
 
 ### Can I keep Waybar (or another shell)?
 
@@ -19,11 +19,11 @@ Pentad draws its own bar, notifications and wallpaper, so two shells would fight
 
 ### Does it work outside Arch?
 
-Yes, through `packaging/install.sh` from a release tarball or a clone. Arch gets the signed repository and the one-line installer; elsewhere `pentad doctor` names what to install with your package manager. Running on Niri is on the roadmap.
+Yes, through `packaging/install.sh` from a release tarball or a clone. Arch gets the signed repository and the one-line installer; elsewhere `pentad doctor` names what to install with your package manager. Your distribution and your compositor are separate choices: [Niri, Sway and MangoWC have experimental support](/docs/other-compositors/).
 
 ### Is it stable?
 
-It is young (0.3). Daily use works; expect changes, especially in the widget API.
+Pentad publishes [stable releases](https://github.com/maxxxbond/pentad/releases/latest), but the project is still young. The widget API can change; check the release notes before updating a custom widget.
 
 ### Is my data sent anywhere?
 

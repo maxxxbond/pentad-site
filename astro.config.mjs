@@ -3,8 +3,10 @@ import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 
+const site = "https://pentad.mbxnd.com";
+
 export default defineConfig({
-  site: "https://pentad.mbxnd.com",
+  site,
   trailingSlash: "always",
   build: { inlineStylesheets: "always" },
   // English at the root, Ukrainian and German under their prefix. The paths stay the same when the
@@ -16,6 +18,8 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
+      // The English catalog is a static HTML file in public/, not an Astro page.
+      customPages: [new URL("/widgets/", site).href],
       // Docs are English only; the /uk/ and /de/ copies point their canonical at /docs/.
       filter: (page) => !/\/(uk|de)\/docs\//.test(page),
       i18n: { defaultLocale: "en", locales: { en: "en", uk: "uk", de: "de" } },

@@ -8,7 +8,7 @@ Pentad reads what Steam already keeps on your computer and puts it where you loo
 
 ![The week in games card: 15 h 40 min played from 7 to 13 December, Counter-Strike 2 at 63 percent, hours per day, 11 sessions, the longest 3 h 12 min, 14 clips, 6 highlights and the latest session ending at 01:25](../../assets/docs/integrations/week-in-games.png)
 
-Everything on this page is new in Pentad 0.4.0. Until that release is out, try it on the dev channel: `pentad channel dev`.
+Everything on this page is new in [Pentad 0.4.0](https://github.com/maxxxbond/pentad/releases/tag/v0.4.0).
 
 ## ProtonDB rating and Proton version on the game page
 

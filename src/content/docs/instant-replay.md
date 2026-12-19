@@ -4,7 +4,7 @@ nav: Instant replay
 description: Save the last 15 seconds to 2 hours of a game as a clip with Alt+F10, record a whole session, trim clips, make vertical videos and 10 MB copies for chat, with Pentad.
 ---
 
-Instant replay keeps the last moments of your screen ready to save, the way a console does. With Pentad, a Hyprland shell, you turn it on once in **Settings → Games**, play, and press **Alt+F10** when something worth keeping happens: the last 30 seconds (or anything from 15 seconds to 20 minutes) is saved as a clip in **Videos/Clips**. The graphics card does the encoding, so the game keeps its frame rate.
+Turn on instant replay in **Settings → Games**. When something worth keeping happens, press **Alt+F10** to save the preceding gameplay to **Videos/Clips**. Choose a buffer from 15 seconds to 2 hours; the 1-hour and 2-hour options use disk storage. You don't have to start recording before the moment happens.
 
 ## What you need
 

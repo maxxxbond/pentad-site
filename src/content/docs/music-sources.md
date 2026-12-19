@@ -8,7 +8,7 @@ When nothing is playing, Pentad's player doesn't go blank. It shows the song tha
 
 ![Pentad's player with nothing playing: the last song Northern Static by Glass Harbour from Spotify, stopped at 1:23, a play button, and the music sources Music, Spotify, YouTube Music, Tidal and Bandcamp with a plus to add more](../../assets/docs/integrations/music-sources.png)
 
-Resuming the last song and custom sources are new in Pentad 0.4.0. Until that release is out, try them on the dev channel: `pentad channel dev`.
+Resuming the last song and custom sources are new in [Pentad 0.4.0](https://github.com/maxxxbond/pentad/releases/tag/v0.4.0).
 
 ## Find the player
 

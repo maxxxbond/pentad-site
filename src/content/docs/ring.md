@@ -11,7 +11,7 @@ The Ring is a round menu of your own actions that opens right where the pointer 
 <figure class="demo"><video src="/docs/video/ring.mp4" poster="/docs/video/ring.jpg" autoplay muted loop playsinline preload="metadata" aria-label="The Ring opens at the pointer, the Capture group fans out and Copy text runs, then a flick to Spotlight"></video><figcaption>Two flicks: to Copy text in the Capture group, then to Spotlight. Rendered from Pentad's code.</figcaption></figure>
 
 
-The Ring and the shelf are new in Pentad 0.4.0. Until that release is out, try them on the dev channel: `pentad channel dev`.
+The Ring and the shelf are new in [Pentad 0.4.0](https://github.com/maxxxbond/pentad/releases/tag/v0.4.0).
 
 A new ring comes filled with Pentad's own actions, so it works on any machine: the Board, a **Capture** group (screenshot to edit, window screenshot, copy text from the screen, record, color picker), clipboard history, a **Selected text** group (translate, clean up, upper case, format JSON), the shelf, a **Pentad** group (Tools panel, control center, Settings), Spotlight and Do not disturb.
 

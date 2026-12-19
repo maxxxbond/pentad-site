@@ -11,7 +11,7 @@ Pentad's left panel can take a request in your own words: "make the bar transpar
 <figure class="demo tall"><video src="/docs/video/assistant-chat.mp4" poster="/docs/video/assistant-chat.jpg" autoplay muted loop playsinline preload="metadata" aria-label="The assistant changes a setting, the change is undone, then closing Steam waits for a click"></video><figcaption>"Make the bar transparent" runs at once and is undone with one click; closing Steam waits for a click. Rendered from Pentad's code.</figcaption></figure>
 
 
-The assistant and the model chip are new in Pentad 0.4.0. Until that release is out, try them on the dev channel: `pentad channel dev`.
+The assistant and the model chip are new in [Pentad 0.4.0](https://github.com/maxxxbond/pentad/releases/tag/v0.4.0).
 
 ## What it can and can't do
 
