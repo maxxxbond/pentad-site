@@ -9,5 +9,10 @@
     "directory": "./dist",
     "not_found_handling": "404-page",
     "html_handling": "force-trailing-slash"
-  }
+  },
+  // Branch builds get a workers.dev Preview URL. Takes effect with the next production deploy;
+  // until then, switch it on in the dashboard (Settings → Domains & Routes → Preview URLs).
+  "preview_urls": true,
+  // Pull requests and other branches build a Preview (`wrangler preview`), which needs this block.
+  "previews": {}
 }
