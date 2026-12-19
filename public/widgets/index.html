@@ -1,0 +1,1414 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src data:; script-src 'sha256-taU3AMTZpMRuMzCTyj4hWImUD807ckishKS34gcq49w='; style-src 'sha256-JTIJlZps9E1VorbB1Fse7WzeSVgrmTAc/1AXmDHwfzE='; connect-src 'none'">
+  <title>Widget catalog · Pentad</title>
+  <meta name="description" content="Browse widget previews for the Pentad side panels on Hyprland.">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJQZW50YWQiPgo8cGF0aCBmaWxsPSIjMTY3MjRCIiBkPSJNMTgyLjE2IDYxLjI1QzE4Mi44MyA2MC45IDE4NS4yNyA1OS42MiAxODcuNjEgNTkuNzlDMTg5Ljk2IDU5Ljk2IDE5Mi4xOSA2MS41OSAxOTIuOCA2Mi4wM0wyMjAuODcgODIuNDJDMjIzLjE2IDg0LjA5IDIzMS41OCA5MC4yIDIzNC4xOCA5OC4yMUMyMzYuNzggMTA2LjIyIDIzMy41NyAxMTYuMTEgMjMyLjY5IDExOC44MUwyMjYuMTUgMTM4Ljk0QzIyNS40MSAxNDEuMiAyMjIuNzIgMTQ5LjQ5IDIxOC4yNiAxNTAuNThDMjEzLjgxIDE1MS42OCAyMDcuNTkgMTQ1LjU4IDIwNS44OSAxNDMuOTJMMTU0LjIxIDkzLjI3QzE1Mi44MiA5MS45IDE0Ny43MiA4Ni45IDE0OC4zMyA4Mi43NUMxNDguOTUgNzguNTkgMTU1LjI4IDc1LjI5IDE1Ny4wMSA3NC4zOFoiLz4KPHBhdGggZmlsbD0iIzEwNTkzQSIgZD0iTTIxMi43IDE2Mi4xM0MyMTMuMjQgMTYyLjY2IDIxNS4yMSAxNjQuNTkgMjE1Ljc3IDE2Ni44N0MyMTYuMzMgMTY5LjE1IDIxNS40OCAxNzEuNzggMjE1LjI1IDE3Mi41TDIwNC41MyAyMDUuNDlDMjAzLjY1IDIwOC4xOSAyMDAuNDMgMjE4LjA4IDE5My42MiAyMjMuMDNDMTg2LjgxIDIyNy45OCAxNzYuNDEgMjI3Ljk4IDE3My41NyAyMjcuOThMMTUyLjQgMjI3Ljk4QzE1MC4wMyAyMjcuOTggMTQxLjMxIDIyNy45OCAxMzguOSAyMjQuMDhDMTM2LjQ4IDIyMC4xOCAxNDAuMzYgMjEyLjM4IDE0MS40MSAyMTAuMjVMMTczLjYxIDE0NS40NUMxNzQuNDggMTQzLjcgMTc3LjY2IDEzNy4zMSAxODEuOCAxMzYuNjFDMTg1Ljk0IDEzNS45MSAxOTEuMDQgMTQwLjkxIDE5Mi40NCAxNDIuMjdaIi8+CjxwYXRoIGZpbGw9IiMxRjkxNUQiIGQ9Ik0xMjYuMTkgMjIyLjM2QzEyNS44NiAyMjMuMDMgMTI0LjYzIDIyNS41MSAxMjIuNjMgMjI2Ljc0QzEyMC42NCAyMjcuOTggMTE3Ljg3IDIyNy45OCAxMTcuMTIgMjI3Ljk4TDgyLjQzIDIyNy45OEM3OS41OSAyMjcuOTggNjkuMTkgMjI3Ljk4IDYyLjM4IDIyMy4wM0M1NS41NyAyMTguMDggNTIuMzUgMjA4LjE5IDUxLjQ3IDIwNS40OUw0NC45MyAxODUuMzZDNDQuMiAxODMuMSA0MS41MSAxNzQuODEgNDQuNDcgMTcxLjMxQzQ3LjQzIDE2Ny44IDU2LjA1IDE2OS4wOCA1OC40IDE2OS40M0wxMjkuOTggMTgwLjAzQzEzMS45MSAxODAuMzEgMTM4Ljk4IDE4MS4zNiAxNDAuOTIgMTg1LjA4QzE0Mi44NiAxODguOCAxMzkuNjggMTk1LjIgMTM4LjgyIDE5Ni45NVoiLz4KPHBhdGggZmlsbD0iIzU2Qzc4QSIgZD0iTTQyLjE4IDE1OC42OUM0MS40MyAxNTguNTggMzguNyAxNTguMTggMzYuOTEgMTU2LjY2QzM1LjEyIDE1NS4xNSAzNC4yNiAxNTIuNTIgMzQuMDMgMTUxLjhMMjMuMzEgMTE4LjgxQzIyLjQzIDExNi4xMSAxOS4yMiAxMDYuMjIgMjEuODIgOTguMjFDMjQuNDIgOTAuMiAzMi44NCA4NC4wOSAzNS4xMyA4Mi40Mkw1Mi4yNiA2OS45OEM1NC4xOCA2OC41OCA2MS4yMyA2My40NiA2NS40OCA2NS4yQzY5LjczIDY2LjkzIDcxLjE4IDc1LjUyIDcxLjU3IDc3Ljg2TDgzLjYxIDE0OS4yMUM4My45NCAxNTEuMTQgODUuMTMgMTU4LjE4IDgyLjE5IDE2MS4xOEM3OS4yNSAxNjQuMTggNzIuMTggMTYzLjEzIDcwLjI1IDE2Mi44NVoiLz4KPHBhdGggZmlsbD0iIzM0QUQ3MiIgZD0iTTc2Ljc3IDU5LjEyQzc2LjY0IDU4LjM4IDc2LjE4IDU1LjY1IDc3LjA3IDUzLjQ4Qzc3Ljk2IDUxLjMxIDgwLjE5IDQ5LjY4IDgwLjggNDkuMjRMMTA4Ljg3IDI4Ljg1QzExMS4xNiAyNy4xOCAxMTkuNTggMjEuMDcgMTI4IDIxLjA3QzEzNi40MiAyMS4wNyAxNDQuODQgMjcuMTggMTQ3LjEzIDI4Ljg1TDE2NC4yNiA0MS4yOUMxNjYuMTggNDIuNjkgMTczLjIzIDQ3LjgxIDE3Mi44OSA1Mi4zOUMxNzIuNTUgNTYuOTYgMTY0LjgzIDYxIDE2Mi43MyA2Mi4xTDk4LjU5IDk1LjU5Qzk2Ljg2IDk2LjUgOTAuNTMgOTkuOCA4Ni43NyA5Ny45NEM4MyA5Ni4wNyA4MS44MSA4OS4wMiA4MS40OSA4Ny4xWiIvPgo8cGF0aCBmaWxsPSIjNTdDODhBIiBkPSJNMTM0LjgzIDEwNi43TDEzNi40MyA5NS45MkMxMzcuMjUgOTAuMzMgMTM4Ljg3IDg5Ljc4IDE0Mi45MSA5My43NEwxNjYuNjcgMTE3LjAyQzE3MC43MSAxMjAuOTggMTcwLjE5IDEyMi42MSAxNjQuNjMgMTIzLjU1TDE1My44NyAxMjUuMzZDMTQ4LjUxIDEyNi4yNyAxNDUuNDIgMTI1LjMgMTQxLjU0IDEyMS40OUwxMzguOTUgMTE4Ljk1QzEzNS4wNiAxMTUuMTUgMTM0LjAzIDExMi4wOCAxMzQuODMgMTA2LjdaIi8+CjxwYXRoIGZpbGw9IiM0NUJBN0UiIGQ9Ik0xNTQuODUgMTMxLjE3TDE2NS42MSAxMjkuMzVDMTcxLjE3IDEyOC40MSAxNzIuMTkgMTI5Ljc4IDE2OS42OCAxMzQuODRMMTU0Ljg3IDE2NC42NEMxNTIuMzYgMTY5LjcgMTUwLjY1IDE2OS43MSAxNDguMDMgMTY0LjcxTDE0Mi45OCAxNTUuMDRDMTQwLjQ3IDE1MC4yMiAxNDAuNDMgMTQ2Ljk5IDE0Mi44NiAxNDIuMTJMMTQ0LjQ3IDEzOC44N0MxNDYuODkgMTM0IDE0OS40OCAxMzIuMDcgMTU0Ljg1IDEzMS4xN1oiLz4KPHBhdGggZmlsbD0iIzc1RDU5RiIgZD0iTTEzNy43NyAxNTcuNzdMMTQyLjgxIDE2Ny40M0MxNDUuNDMgMTcyLjQ0IDE0NC40NCAxNzMuODMgMTM4Ljg1IDE3My4wMUwxMDUuOTQgMTY4LjEzQzEwMC4zNSAxNjcuMzEgOTkuODEgMTY1LjY5IDEwMy43NiAxNjEuNjVMMTExLjQgMTUzLjg2QzExNS4yIDE0OS45OCAxMTguMjcgMTQ4Ljk1IDEyMy42NSAxNDkuNzRMMTI3LjIzIDE1MC4yOEMxMzIuNjEgMTUxLjA3IDEzNS4yNSAxNTIuOTQgMTM3Ljc3IDE1Ny43N1oiLz4KPHBhdGggZmlsbD0iI0I0RUZDQiIgZD0iTTEwNy4xOSAxNDkuNzRMOTkuNTYgMTU3LjUzQzk1LjYgMTYxLjU3IDkzLjk3IDE2MS4wNiA5My4wMyAxNTUuNDlMODcuNSAxMjIuNjdDODYuNTYgMTE3LjEgODcuOTMgMTE2LjA5IDkyLjk5IDExOC42TDEwMi43NiAxMjMuNDVDMTA3LjYzIDEyNS44NyAxMDkuNTUgMTI4LjQ3IDExMC40NiAxMzMuODNMMTExLjA2IDEzNy40MUMxMTEuOTcgMTQyLjc3IDExMSAxNDUuODYgMTA3LjE5IDE0OS43NFoiLz4KPHBhdGggZmlsbD0iIzk1RTJCNSIgZD0iTTEwNS4zOCAxMTguMThMOTUuNjEgMTEzLjMzQzkwLjU1IDExMC44MSA5MC41MyAxMDkuMSA5NS41NCAxMDYuNDlMMTI1LjAzIDkxLjA5QzEzMC4wNCA4OC40OCAxMzEuNDMgODkuNDcgMTMwLjYgOTUuMDVMMTI5IDEwNS44NEMxMjguMjEgMTExLjIyIDEyNi4zNCAxMTMuODYgMTIxLjUxIDExNi4zN0wxMTguMyAxMTguMDVDMTEzLjQ4IDEyMC41NyAxMTAuMjUgMTIwLjYgMTA1LjM4IDExOC4xOFoiLz4KPHBhdGggZmlsbD0iI0I0RUZDQiIgZD0iTTEzNC45MiAxMjMuMjVMMTM3LjMyIDEyNS42MUMxNDAuOTQgMTI5LjE1IDE0MS4zOSAxMzEuODQgMTM5LjE0IDEzNi4zNkwxMzcuNjQgMTM5LjM4QzEzNS4zOSAxNDMuOTEgMTMyLjk3IDE0NS4xNyAxMjcuOTcgMTQ0LjQzTDEyNC42NCAxNDMuOTRDMTE5LjYzIDE0My4yIDExNy42OSAxNDEuMjkgMTE2Ljg1IDEzNi4zTDExNi4yOCAxMzIuOThDMTE1LjQ0IDEyNy45OSAxMTYuNjYgMTI1LjU1IDEyMS4xNCAxMjMuMjFMMTI0LjEzIDEyMS42NUMxMjguNjEgMTE5LjMxIDEzMS4zMSAxMTkuNzEgMTM0LjkyIDEyMy4yNVoiLz4KPC9zdmc+Cg==">
+  <style>:root {
+  --bg:#101210;
+  --panel:#191c19;
+  --fg:#f1f3eb;
+  --sub:#adb3aa;
+  --line:#30352f;
+  --accent:#b9ef98;
+  font:15px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--fg); background:var(--bg);
+  color-scheme:dark; -webkit-font-smoothing:antialiased;
+}
+* {box-sizing:border-box}
+body,h1,h2,p {margin:0}
+::selection {color:#121611; background:var(--accent)}
+[hidden] {display:none!important}
+button,input,select {font:inherit;color:inherit}
+button,a {cursor:pointer; touch-action:manipulation}
+button {border:none;background:none;padding:0}
+a {color:inherit;text-decoration:none}
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, pre:focus-visible {outline:2px solid var(--accent);outline-offset:4px}
+svg {width:18px;height:18px;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
+.symbols {position:absolute;width:0;height:0;overflow:hidden}
+.wrap {width:min(1176px,90%);margin-inline:auto}
+header {border-bottom:1px solid var(--line)}
+.top,.brand,nav,nav button,.top-tools,.plain,.doc,.search,.intro,.filters,#categories,.card-title,.circle,.primary,.editor-nav,.eyebrow,.toggle,footer {display:flex;align-items:center}
+.top {min-height:77px;gap:46px}
+.brand {font-weight:680;letter-spacing:-.9px;font-size:23px;gap:9px}
+.brand img {width:34px;height:34px}
+nav {gap:3px}
+nav button,.doc,.plain {font-size:14px;gap:8px;font-weight:510;color:var(--sub)}
+nav button {height:38px;border-radius:10px;padding:0 15px}
+nav button[aria-pressed=true] {background:#262b25;color:#eff4e8}
+nav button[aria-pressed=true] svg {color:var(--accent)}
+#saved-count:empty {display:none}
+#saved-count {font-size:12px;color:var(--accent)}
+.top-tools {margin-left:auto;gap:28px}
+.doc {color:var(--fg)}
+.doc svg {width:14px;height:14px}
+.plain:hover,nav button:hover,.filter:hover,.doc:hover {color:var(--accent)}
+.intro {justify-content:space-between;align-items:flex-end;gap:24px;padding-top:55px}
+.eyebrow,.mode,#result-count,footer,.preview-hint,kbd {font-family:"DM Mono",ui-monospace,"Liberation Mono",monospace}
+.eyebrow {color:#b4bdac;font-size:11px;letter-spacing:1.25px;gap:9px;font-weight:500;line-height:1.5;text-transform:uppercase}
+.live {height:7px;width:7px;background:var(--accent);border-radius:50%}
+.mode {color:var(--accent);font-size:10px;letter-spacing:.65px;border:1px solid #485a40;border-radius:4px;padding:1px 5px}
+h1 {font-size:clamp(42px,4.7vw,65px);font-weight:560;letter-spacing:-.059em;line-height:1.08;margin:11px 0 0 -3px}
+.search {gap:11px;background:var(--panel);height:46px;border:1px solid #343934;border-radius:13px;width:min(34%,324px);padding:0 13px;color:var(--sub);margin-bottom:4px}
+.search:focus-within {box-shadow:0 0 0 2px var(--accent)}
+.search input {background:none;border:0;min-width:0;width:100%;height:100%;padding:0;outline:none;color:var(--fg);font-size:14px}
+.search input::placeholder {color:#a1a89e}
+.search input:focus-visible {outline:none}
+kbd {font-size:12px;border:1px solid #464b44;width:22px;text-align:center;border-radius:5px;flex-shrink:0;padding:1px}
+.filters {justify-content:space-between;gap:14px;margin:32px 0 22px}
+#categories {gap:7px;flex-wrap:wrap}
+.filter {border:1px solid #373c35;border-radius:100px;padding:7px 16px;font-size:13px;color:#c3cabe;transition:background .16s}
+.filter[aria-pressed=true] {background:var(--accent);border-color:var(--accent);color:#15230e;font-weight:600}
+#result-count {font-size:12px;color:var(--sub);white-space:nowrap}
+.cards {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:33px 21px}
+.card {position:relative;min-width:0}
+.open {display:block;width:100%;border-radius:19px;text-align:left}
+.art {position:relative;isolation:isolate;overflow:hidden;display:grid;place-items:center;min-width:0;
+  background-color:var(--base);background-image:var(--texture);color:var(--ink);border-radius:18px}
+.open .art {aspect-ratio:1.82;border:1px solid #ffffff0f}
+.art:after {content:"";position:absolute;inset:0;z-index:-1;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.83' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='.5'/%3E%3C/svg%3E");opacity:.45;mix-blend-mode:soft-light}
+.sample {display:grid;place-items:center;width:100%;transition:transform .28s cubic-bezier(.3,.7,.25,1)}
+.open:hover .sample {transform:scale(1.045)}
+.open:hover .card-title {color:var(--accent)}
+.card-title {gap:8px;justify-content:space-between;margin:15px 3px 4px;transition:color .15s}
+.card-title svg {width:17px;color:#858f80;transition:transform .18s}
+.open:hover .card-title svg {transform:translateX(3px);color:var(--accent)}
+.card-title h2 {font-size:19px;letter-spacing:-.55px;font-weight:610;line-height:1.3}
+.card p,.controls p,#help p,.empty p {color:var(--sub);font-size:14px}
+.card p {margin-inline:3px;line-height:1.5;overflow-wrap:anywhere}
+.circle {width:35px;height:35px;justify-content:center;border-radius:50%;background:#141712b5;backdrop-filter:blur(8px);color:white;position:absolute;top:12px;right:12px;transition:background .15s}
+.circle:hover {background:#101310}
+.circle[aria-pressed=true] {background:var(--accent);color:#111b0e}
+.circle[aria-pressed=true] svg {fill:currentColor}
+.save svg {width:16px}
+.empty {border:1px dashed #3e453c;border-radius:20px;text-align:center;padding:68px 24px}
+.empty p {margin:10px 0 20px}
+.empty .primary {margin:auto}
+footer {justify-content:space-between;color:#8f998b;font-size:11px;border-top:1px solid var(--line);margin-top:57px;padding:25px 0 32px;gap:10px;flex-wrap:wrap}
+.clock {--base:#78986d;--ink:#172018;--light:#daf7b3;--texture:radial-gradient(ellipse at 30% 145%,#233d33 0 37%,transparent 37.5%),radial-gradient(ellipse at 100% 140%,#476544 0 49%,transparent 49.5%),radial-gradient(ellipse at 100% -30%,#bbd598 0 41%,transparent 41.5%),linear-gradient(115deg,#81a87e,#9bba79)}
+.greeting {--base:#c4764e;--ink:#351e18;--light:#ffce9e;--texture:repeating-radial-gradient(circle at 28% 100%,transparent 0 24px,#ffe0b529 25px 26px,transparent 27px 43px),radial-gradient(circle at 80% -15%,#ffcc91 5%,transparent 65%),linear-gradient(115deg,#ba573d,#ef9e69)}
+.year {--base:#6b8eb6;--ink:#14213a;--light:#a9d8ff;--texture:radial-gradient(ellipse at 105% 110%,#293657 0 27%,transparent 27.5%),radial-gradient(ellipse at 105% 110%,#405789 0 45%,transparent 45.5%),radial-gradient(ellipse at 105% 110%,#5378aa 0 62%,transparent 62.5%),linear-gradient(45deg,#90b6d7,#799bc5)}
+.tally {--base:#bb6d7b;--ink:#2b151c;--light:#ffbecf;--texture:repeating-linear-gradient(130deg,#ffffff00 0 26px,#ffffff14 26px 49px),linear-gradient(105deg,#7a364e,#dd8b91)}
+.week {--base:#9b8cb5;--ink:#20192b;--light:#ddc7fd;--texture:radial-gradient(circle at 17% 130%,#524a74 0 32%,transparent 32.5%),radial-gradient(circle at 110% -25%,#d1c5df 0 39%,transparent 39.5%),linear-gradient(70deg,#746497,#b6a7ca)}
+.pin {--base:#eece7c;--ink:#292113;--light:#ffde7f;--texture:linear-gradient(100deg,#754f211f,#ffeec03d),repeating-linear-gradient(0deg,#71522225 0 1px,transparent 1px 21px),repeating-linear-gradient(90deg,#71522225 0 1px,transparent 1px 21px)}
+.device {display:flex;align-items:center;gap:17px;border-radius:24px;background:var(--ink);color:#fffffff5;
+  box-shadow:inset 0 1px 1px #ffffff30, 0 2px 3px #0000000c,0 12px 25px -10px #0000006b;
+  padding:18px 22px;max-width:84%;font-size:13px;line-height:1.36;overflow-wrap:anywhere;letter-spacing:-.15px}
+.device strong {display:block;font-size:24px;letter-spacing:-1px;font-weight:550;line-height:1.17}
+.device span {display:block;color:#ffffffbd;font-size:13px}
+.device span:not(.mini) {margin-top:2px}
+.device .mini {display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:20px;
+  color:var(--ink);font-weight:600;font-size:13px;line-height:1;background:var(--light);padding:10px 15px;white-space:nowrap}
+button.mini:hover {filter:brightness(1.1)}
+.device .mini svg {stroke-width:3.3;width:19px;height:19px}
+.clock .device {border-radius:70px;padding:11px 26px 11px 11px}
+.clock .device strong,.year .device strong {font-variant-numeric:tabular-nums;font-size:34px;letter-spacing:-1.6px}
+.clock .device strong small {font-size:14px;letter-spacing:0}
+.clock .device span {font-size:12px}
+.dial {width:74px;height:74px;border-radius:50%;background:var(--light);display:grid;place-items:center}
+.dial svg {width:100%;height:100%;color:var(--ink)}
+.tick {opacity:.55}
+.minute {stroke:#5a8051}
+.greeting .device {min-width:200px;gap:22px}
+.matrix {display:grid;grid-template-columns:repeat(10,5px);gap:4px}
+.matrix i {background:#ffffff33;width:5px;height:5px;border-radius:50%}
+.matrix i.lit {background:var(--light)}
+.year .device {gap:20px}
+.tally .device {min-width:207px;justify-content:space-between}
+.tally strong {font-size:44px;line-height:1.05;font-variant-numeric:tabular-nums}
+.tally-controls {display:grid;gap:5px}
+.tally-controls .mini:last-child {color:white;background:#ffffff13}
+.week .device {display:block;text-align:left;padding:17px 19px}
+.week strong,.pin strong {font-size:17px;letter-spacing:-.45px}
+.dates {display:flex;gap:4px;text-align:center;margin-top:8px}
+.device .dates span {font-size:11px}
+.dates b {margin-top:3px;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;font-weight:500}
+.dates .today b {color:var(--ink);background:var(--light);font-weight:650}
+.pin .device {display:block;width:220px;border-radius:21px;padding:22px;position:relative}
+.pin .device span {font-size:16px;margin-top:7px;line-height:1.42}
+.pin .device .accented {color:var(--light)}
+.pin .device:before {content:"";display:block;width:20px;height:5px;border-radius:4px;background:var(--light);margin-bottom:10px}
+html:has(dialog[open]) {overflow:hidden}
+dialog {color:inherit;background:var(--panel);border:1px solid #42483f;box-shadow:0 32px 96px #0008;
+  width:min(885px,94%);max-width:94%;max-height:92dvh;border-radius:24px;padding:0}
+dialog::backdrop {background:#050805b8;backdrop-filter:blur(6px)}
+.dialog-layout {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.showcase {border-radius:22px 0 0 22px;min-height:475px;padding:55px 0}
+#preview {display:grid;place-items:center;width:100%}
+#preview .device {max-width:86%}
+.preview-hint {position:absolute;left:8px;right:8px;bottom:19px;font-size:11px;text-align:center;color:#fff;text-shadow:0 1px 5px #000d}
+.pin .preview-hint,.greeting .preview-hint {color:#281711;text-shadow:none}
+.controls {max-height:91dvh;overflow:auto;padding:35px;position:relative}
+.close {right:18px;top:18px;background:#ffffff0b}
+.controls h2,#help h2 {font-size:34px;letter-spacing:-1.5px;font-weight:570;margin:11px 0 4px;line-height:1.22}
+#description {overflow-wrap:anywhere}
+.editor-nav {gap:24px;margin:21px 0 18px;border-bottom:1px solid var(--line)}
+.editor-nav button {padding:8px 0 10px;color:var(--sub);border-bottom:2px solid transparent;font-size:14px}
+.editor-nav button.selected {color:var(--accent);border-color:var(--accent)}
+.field {font-size:14px;font-weight:510;display:block;margin-bottom:15px}
+.field input:not([type=checkbox]),select {display:block;width:100%;border:1px solid #3c443a;border-radius:10px;
+  background:#101310;margin-top:7px;padding:9px 13px;font-size:14px}
+#widget-id {font:13px/1.5 ui-monospace,monospace}
+.field.toggle {display:flex;gap:15px;justify-content:space-between;margin-bottom:18px}
+.toggle input {appearance:none;width:39px;height:22px;background:#50574d;margin:0;
+  border-radius:20px;position:relative;cursor:pointer;flex:none}
+.toggle input:before {content:"";width:16px;height:16px;background:#fff;border-radius:50%;position:absolute;
+  top:3px;left:3px;transition:transform .16s}
+.toggle input:checked {background:var(--accent)}
+.toggle input:checked:before {transform:translateX(17px);background:#132310}
+.reset {font-size:13px;margin-top:5px}
+.reset svg {width:15px}
+.controls .trust {font-size:12px;margin:20px 0 16px}
+#invalid {color:#ffb7a4;margin-top:12px;font-size:13px}
+.primary {background:var(--accent);color:#162411;justify-content:center;font-size:15px;font-weight:620;
+  border-radius:12px;min-height:46px;gap:9px;padding:10px 20px}
+.primary:disabled {opacity:.43;cursor:not-allowed}
+.primary:not(:disabled):hover {background:#d2fcb8}
+#install,#install-native {width:100%}
+.link {text-decoration:underline;color:var(--accent)}
+pre {background:#101310;color:#d9ebd0;border-radius:10px;padding:12px;max-height:215px;
+  overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
+#help {max-width:min(94%,555px);padding:35px}
+#help ol {padding-left:22px}
+#help li {padding:4px 0 8px 6px;font-size:14px;color:#c5ccbf}
+#help li::marker {color:var(--accent)}
+#help b {color:var(--fg)}
+code {font-size:.92em;overflow-wrap:anywhere;color:var(--accent)}
+@media(max-width:1110px){
+  .cards {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wrap {width:min(91%,900px)}
+}
+@media(max-width:780px){
+  .top {gap:15px;min-height:70px}
+  .doc {display:none}
+  .intro {padding-top:36px}
+  .search {width:42%}
+  .card p {font-size:13px}
+  .sample {transform:scale(.88)}
+  .open:hover .sample {transform:scale(.9)}
+  .showcase {min-height:245px;border-radius:22px 22px 0 0;padding:60px 0 45px}
+  .preview-hint {bottom:11px}
+  .dialog-layout {display:block}
+  #editor {max-width:510px}
+  .controls {position:static;max-height:none;overflow:visible;padding:24px}
+  .close {background:#131712cc}
+  .controls h2,#help h2 {font-size:30px}
+  .intro h1 {font-size:41px}
+}
+@media(max-width:660px){
+  .wrap {width:90%}
+  .top {min-height:0;display:grid;grid-template-columns:1fr auto;gap:10px;padding:15px 0 12px}
+  .brand {font-size:21px}
+  .brand img {width:32px;height:32px}
+  nav {grid-row:2;grid-column:1/3}
+  nav button {justify-content:center;flex:1}
+  .top-tools {grid-column:2;grid-row:1}
+  .intro {display:block;padding-top:30px}
+  .intro h1 {font-size:43px;letter-spacing:-2.2px;margin:9px 0 0 -1px}
+  .search {width:100%;margin-top:22px;height:44px}
+  kbd {display:none}
+  .filters {margin:17px 0 20px}
+  .filter {font-size:12px;padding:6px 12px}
+  #categories {gap:6px}
+  #result-count {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}
+  .cards {grid-template-columns:1fr;gap:25px}
+  .card-title {margin:12px 1px 2px}
+  .open .art {aspect-ratio:1.92;min-height:160px}
+  .sample,.open:hover .sample {transform:none}
+  .device {max-width:86%}
+  .card p {margin:0 1px;font-size:14px}
+  .eyebrow {font-size:10px}
+  #help {padding:28px 22px}
+  #editor {max-width:94%}
+  .controls {padding:23px 20px 24px}
+  .controls h2 {margin-top:7px}
+  .field input:not([type=checkbox]),select {font-size:16px}
+  .dates {gap:2px}
+  .dates b {width:24px;height:24px}
+  .showcase {min-height:215px}
+  footer {margin-top:38px}
+}
+@media(max-width:385px){
+  .art .device {padding:14px;gap:12px}
+  .clock .device {padding:8px 16px 8px 8px}
+  .dial {width:61px;height:61px}
+  .device .mini {padding:10px 12px}
+  .filter {padding:6px 10px;font-size:11px}
+  .save {top:8px;right:8px;width:31px;height:31px}
+  .preview-hint {font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){* {transition:none!important}}
+
+
+/* Desktop utility layout: quiet chrome, compact rows, one useful preview. */
+:root {
+  --bg: #f0f3f6; --panel: #fff; --fg: #171f2c; --sub: #526174;
+  --line: #c9d2df; --accent: #214cb9; --selection: #e4ecfc; color-scheme: light;
+}
+body { min-width: 280px; }
+.wrap { width: min(1120px, calc(100% - 72px)); }
+header { background: #e5eaf1; }
+.top { gap: 29px; min-height: 60px; }
+.brand { font-size: 19px; letter-spacing: -.5px; }
+.brand img { width: 30px; height: 30px; }
+nav { gap: 4px; }
+nav button { height: 40px; border-radius: 6px; }
+nav button[aria-pressed=true] { background: #d3dded; color: #173579; }
+#saved-count { color: #21408d; }
+.intro { padding: 55px 0 23px; align-items: flex-start; }
+.intro h1 { font-size: clamp(32px, 5vw, 53px); font-weight: 680; letter-spacing: -.057em; margin: 0 0 8px; line-height: 1.04; }
+#page-detail { color: var(--sub); line-height: 1.56; max-width: 55ch; }
+.mode { color: #314879; background: #e5edf9; border: 1px solid #becce4; font-size: 11px; letter-spacing: 0; border-radius: 5px; padding: 5px 8px; white-space: nowrap; margin-top: 6px; }
+.catalog-tools { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding-bottom: 15px; }
+.catalog-tools .search { margin: 0; width: min(100%, 290px); min-width: 195px; height: 44px; border: 1px solid var(--line); border-radius: 7px; }
+.search input::placeholder { color: var(--sub); }
+kbd { border-color: #b7c1d0; background: #eff2f7; }
+#categories { gap: 5px; }
+.filter { min-height: 44px; border: 0; border-radius: 6px; padding: 7px 12px; color: #3b4b61; white-space: nowrap; }
+.filter[aria-pressed=true] { background: #d6e3fc; color: #183980; }
+.shelf-label {
+  display: flex; justify-content: space-between; gap: 12px; align-items: center;
+  font-size: 13px; font-weight: 620; padding: 0 0 8px; color: #3a4b64;
+}
+#result-count { position: static; width: auto; height: auto; clip-path: none; font-weight: 500; }
+.library-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(295px, .58fr); gap: 23px; align-items: start; }
+.cards { display: block; border: 1px solid var(--line); border-radius: 9px; background: #fff; }
+.cards:empty { display: none; }
+.card + .card { border-top: 1px solid #dfe5ee; }
+.card:first-child { border-radius: 8px 8px 0 0; }
+.card:last-child { border-radius: 0 0 8px 8px; }
+.card:only-child { border-radius: 8px; }
+.card:is(:hover, :focus-within, .inspected) { background: #edf2fb; }
+.card.inspected::before { content: ""; width: 3px; border-radius: 1px; background: var(--accent); inset: 9px auto 9px 0; position: absolute; pointer-events: none; }
+.open { display: grid; grid-template-columns: 39px minmax(0, 1fr) auto; align-items: center; gap: 13px; min-height: 73px; padding: 8px 59px 8px 14px; border-radius: 4px; }
+.open:focus-visible { outline-offset: -3px; }
+.row-glyph { display: grid; place-items: center; width: 38px; height: 38px; color: #234879; background: #e5edf9; border: 1px solid #c8d6ed; border-radius: 7px; }
+.row-glyph.greeting { background: #f7e9dd; border-color: #ead4c4; color: #8d4528; }
+.row-glyph.tally,.row-glyph.week { background: #ece7f6; border-color: #dacfeb; color: #593981; }
+.row-glyph.pin { background: #f5efd9; border-color: #e9dcab; color: #695318; }
+.row-glyph svg { width: 21px; height: 21px; }
+.card-title { margin: 0 0 2px; }
+.card-title h2 { font-weight: 660; font-size: 16px; letter-spacing: -.22px; }
+.card p { font-size: 13px; line-height: 1.45; margin: 0; }
+.card-meta { color: #4a5a70; background: #f4f7fb; border: 1px solid #dce5f1; font: 11px/1.3 ui-monospace, monospace; border-radius: 5px; padding: 4px 6px; white-space: nowrap; }
+.circle { color: #33476c; background: #eaf0f9; backdrop-filter: none; border-radius: 6px; }
+.circle:hover { background: #d8e3f6; }
+.circle[aria-pressed=true] { color: #173d95; background: #d8e5fd; }
+.save { width: 44px; height: 44px; top: 50%; transform: translateY(-50%); right: 7px; }
+.save:not(:hover):not([aria-pressed=true]) { background: transparent; }
+.inspector { position: sticky; top: 16px; border: 1px solid var(--line); border-radius: 9px; background: #fff; overflow: hidden; }
+.pane-bar { background: #e8edf5; border-bottom: 1px solid var(--line); min-height: 43px; padding: 10px 15px; display: flex; justify-content: space-between; gap: 8px; align-items: center; font-size: 13px; font-weight: 640; }
+.pane-bar span { font: 11px/1.4 ui-monospace,monospace; color: var(--sub); }
+#inspector-art { aspect-ratio: 1.67; border-radius: 0; margin: 0; }
+.inspection { padding: 17px 18px 19px; }
+.inspection h2 { font-size: 24px; letter-spacing: -.65px; line-height: 1.14; }
+.inspection p { color: var(--sub); font-size: 14px; margin-top: 6px; }
+.inspection dl { font-size: 13px; margin: 13px 0; }
+.inspection dl > div { display: flex; justify-content: space-between; gap: 10px; padding: 7px 0; border-top: 1px solid #e6ebf2; }
+.inspection dt { color: var(--sub); }
+.inspection dd { margin: 0; font-weight: 570; }
+.primary { color: #fff; border-radius: 7px; }
+.primary:not(:disabled):hover { background: #183989; }
+#inspector-edit { width: 100%; justify-content: space-between; }
+.empty { border-color: var(--line); background: #fff; border-radius: 8px; }
+footer { color: var(--sub); margin-top: 30px; }
+#editor { width: min(948px, 94%); border-color: #aab8ca; border-radius: 12px; box-shadow: 0 26px 92px #15243b7a; }
+dialog::backdrop { background: #182c496e; backdrop-filter: blur(4px); }
+.editor-bar { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; justify-content: space-between; min-height: 52px; padding: 4px 10px 4px 19px; background: #e7edf5; border-bottom: 1px solid var(--line); }
+.editor-bar span { display: inline-flex; gap: 8px; align-items: center; font-weight: 620; font-size: 14px; }
+.editor-bar span svg { color: var(--accent); }
+.editor-bar .close { position: static; width: 44px; height: 44px; }
+#editor .showcase { border-radius: 0; }
+.controls { max-height: calc(92dvh - 57px); }
+.controls .eyebrow,#help .eyebrow { color: #4a5c78; }
+.editor-nav button { min-height: 44px; }
+.field input:not([type=checkbox]), select { background: #f7f9fc; border-color: #aab9cf; border-radius: 6px; }
+.toggle input { background: #6a7a90; }
+.toggle input:checked:before { background: #fff; }
+.controls .trust { padding: 9px 12px; color: #405878; border: 1px solid #c4d2e8; border-left-color: var(--accent); background: #f2f6fc; border-radius: 5px; }
+.install-actions { position: sticky; bottom: 0; z-index: 1; background: var(--panel); padding: 10px 0 0; box-shadow: 0 -7px 8px var(--panel); }
+.link,code,#help li::marker { color: var(--accent); }
+#help li { color: var(--sub); }
+#help .close { background: #edf2fb; }
+#invalid { color: #a32420; }
+@media (max-width: 900px) { .open { grid-template-columns: 39px minmax(0, 1fr); } .card-meta { display: none; } }
+@media (max-width: 780px) {
+  .wrap { width: calc(100% - 36px); }
+  .library-layout { grid-template-columns: minmax(0, 1fr); }
+  .inspector { display: none; }
+  .card-meta { display: block; }
+  .open { grid-template-columns: 39px minmax(0, 1fr) auto; }
+  #editor { width: min(510px, 94%); }
+  .controls { max-height: none; padding-bottom: 5px; }
+  .install-actions { padding: 10px 0 9px; }
+}
+@media (max-width: 660px) {
+  .wrap { width: calc(100% - 28px); }
+  .top { gap: 6px; padding: 8px 0 5px; }
+  .intro { display: block; padding: 24px 0 16px; }
+  .intro h1 { font-size: 34px; }
+  .intro .mode:not([hidden]) { display: inline-block; margin-top: 8px; }
+  #page-detail { font-size: 14px; }
+  .catalog-tools { flex-direction: column-reverse; gap: 6px; align-items: stretch; padding-bottom: 9px; }
+  .catalog-tools .search { width: 100%; }
+  .filter { min-height: 44px; font-size: 12px; padding-inline: 8px; }
+  .open { grid-template-columns: 34px minmax(0, 1fr); padding-left: 9px; gap: 9px; min-height: 72px; }
+  .row-glyph { width: 34px; height: 34px; }
+  .card-meta { display: none; }
+  .save { top: 50%; right: 4px; width: 44px; height: 44px; }
+  .editor-bar { padding-inline: 13px 5px; }
+  #editor .showcase { min-height: 184px; padding-top: 32px; }
+}
+/* The desktop chrome stays neutral. Only the preview surface uses each
+   widget's palette; real views inherit the shell's accent and typography. */
+.row-glyph.checklist { color: #0c604a; background: #dff3ea; border-color: #b6dfcf; }
+.row-glyph.countdown { color: #9c371e; background: #ffeadf; border-color: #f3c8b7; }
+.row-glyph.links { color: #31499c; background: #e7ebff; border-color: #c9d1f6; }
+.art.checklist {
+  background-position: 2px 3px, center; background-size: 14px 14px, cover;
+  --ink: #0d221e; --light: #77dfb6; --base: #94d9bf;
+  --texture: radial-gradient(circle, #143b334d .75px, transparent .95px),
+    linear-gradient(147deg,#d9eedc 18%,#c2e7d2 18.2% 25%,#94d9bf 25.2% 70%,#76c9ae 70.2% 77%,#53b698 77.2%);
+}
+.art.countdown {
+  --ink: #311a1b; --light: #ff9a6f; --base: #ec744f;
+  --texture: repeating-conic-gradient(from 6deg at 20% 65%, #52190924 0 .4deg,transparent .4deg 6deg),
+    radial-gradient(circle at 20% 65%,#ffe4b2 0 32%,#ffb989 32.2% 45%,#fc926b 45.2% 58%,#eb7157 58.2% 71%,#e26447 71.2%);
+}
+.art.links {
+  --ink: #141d3c; --light: #acbcff; --base: #405aab;
+  --texture: repeating-radial-gradient(ellipse at 115% 110%,transparent 0 18px,#dbe4ff47 18.2px 19.2px,transparent 19.6px 26px),
+    radial-gradient(ellipse at 115% 110%,#233880 0 41%,#3f5eb6 41.3% 56%,#5576cf 56.3% 71%,#7894de 71.3% 86%,#a7bcee 86.3%);
+}
+.art:is(.checklist,.countdown,.links) { grid-template-columns: minmax(0,1fr); }
+#inspector-art:is(.checklist,.countdown,.links) { min-height: 235px; padding-block: 14px; }
+:is(.checklist,.countdown,.links) #preview { grid-template-columns: minmax(0,1fr); }
+.art:is(.checklist,.countdown,.links) .device {
+  display: block; width: 316px; min-width: 0; padding: 16px; border-radius: 15px;
+  font-size: 14px; letter-spacing: 0; line-height: 1.36; font-variant-numeric: tabular-nums;
+}
+:is(.checklist,.countdown) .preview-hint { color: #271a16; text-shadow: none; }
+.links .preview-hint { color: #fff; text-shadow: 0 1px 3px #16224f; }
+#fields:has([name=task1]),#fields:has([name=eventDate]) {
+  display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 13px;
+}
+#fields .field:has([name=event]),#fields .field-help { grid-column: 1 / -1; }
+#fields > .field-help { margin: -7px 0 14px; }
+@media (max-width: 370px) {
+  #fields:has([name=eventDate]),#fields:has([name=task1]) { grid-template-columns:minmax(0,1fr); }
+}
+.field-help { display: block; margin-top: 5px; font-size: 12px; font-weight: 400; color: var(--sub); }
+.field input[aria-invalid=true] { border-color: #ab291e; box-shadow: inset 0 0 0 1px #ab291e; }
+.field input[type=url] { font-family: ui-monospace, monospace; font-size: 13px; }
+.field input:is([type=date],[type=time]) { min-height: 44px; min-width: 0; }
+.device .empty-tool { padding: 8px 0; }
+.device .task,.device .bookmark-row,.check-heading {
+  width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.device .task,.device .bookmark-row {
+  min-height: 44px; border-radius: 8px; padding-inline: 4px; text-align: left;
+}
+.device button:is(.task,.bookmark-row):hover,.bookmark-row[aria-expanded=true] { background: #ffffff10; }
+.device :is(button,a):focus-visible { outline: 2px solid var(--light); outline-offset: 0; }
+.device .task span,.device .bookmark-row span,.device .bookmark-row b,.device .event-name {
+  overflow: hidden; white-space: nowrap; text-overflow: ellipsis; margin: 0; display: block;
+}
+.check-heading strong,.device .event-name { font-size: 16px; letter-spacing: -.3px; font-weight: 620; }
+.check-heading b { font-weight: 620; color: var(--light); white-space: nowrap; }
+.track { display: flex; gap: 4px; margin: 8px 0 4px; }
+.track i { width: 100%; height: 4px; background: #ffffff2e; border-radius: 2px; transition: background .14s; }
+.track .filled { background: var(--light); }
+.device .task span { font-size: 14px; color: inherit; }
+.task i,.bookmark-row i { display: grid; place-items: center; flex: none; }
+.task i { width: 20px; height: 20px; border: 2px solid #ffffff99; border-radius: 4px; }
+.task i svg { visibility: hidden; width: 16px; height: 16px; stroke-width: 3; }
+.task[aria-checked=true] i { border-color: var(--light); background: var(--light); color: var(--ink); }
+.task[aria-checked=true] svg { visibility: visible; }
+.ticket { display: flex; align-items: center; gap: 12px; margin-top: 12px; container-type: inline-size; }
+.digits { flex: 1; min-width: 0; }
+.digits strong { font-size: clamp(18px, 11.6cqi, 32px); font-weight: 620; letter-spacing: -.035em; }
+.digits strong.long { font-size: clamp(13px, 7.3cqi, 21px); }
+.device .digits span { color: var(--light); font-size: 14px; letter-spacing: 1px; font-weight: 520; }
+.stub {
+  position: relative; flex: none; display: grid; align-content: center; text-align: center;
+  width: 64px; height: 64px; margin-left: 12px; border-radius: 8px;
+  background: var(--light); color: var(--ink);
+}
+.stub::before { content: ''; position: absolute; left: -13px; top: 4px; bottom: 4px; border-left: 2px dotted #ffffff8c; }
+.stub small { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; }
+.stub b { font-size: 20px; line-height: 1.2; }
+.bookmark-row + .bookmark-row { margin-top: 4px; }
+.bookmark-row div { min-width: 0; }
+.bookmark-row b { font-weight: 550; }
+.device .bookmark-row span { color: #c0c8e2; font-size: 12px; }
+.bookmark-row i { height: 28px; width: 28px; border-radius: 8px; background: #acbcff2e; color: var(--light); }
+.bookmark-row:first-child i { background: var(--light); color: var(--ink); }
+.bookmark-row svg { width: 15px; height: 15px; stroke-width: 2.2; }
+.address { padding: 6px 4px 10px; }
+.address a { color: var(--light); display: inline-flex; min-height: 44px; align-items: center; text-decoration: underline; }
+@media (max-width: 370px) {
+  .art:is(.countdown,.checklist,.links) .device { padding: 13px; }
+  .stub { width: 52px; height: 56px; }
+}
+@media (forced-colors: active) {
+  .track i,.task i,.stub,.bookmark-row i { border: 1px solid CanvasText; }
+  .track .filled { background: Highlight; forced-color-adjust: none; }
+}
+
+@media (forced-colors: active) { .inspector,.cards,.search { border: 1px solid CanvasText; } .filter[aria-pressed=true], button[aria-pressed=true] { border: 2px solid Highlight; } }
+
+/* The install chooser keeps the same light chrome as the inspector. */
+#install-dialog { width: min(568px, 94%); background: var(--panel); border-color: var(--line); border-radius: 12px; padding: 27px 30px; }
+#install-dialog h2 { font-size: 30px; line-height: 1.15; letter-spacing: -.8px; margin: 8px 0 7px; }
+#install-dialog h3 { font-size: 16px; line-height: 1.3; margin: 0 0 5px; }
+#install-dialog p { font-size: 14px; color: var(--sub); line-height: 1.48; }
+#install-dialog .eyebrow { color: #4a5c78; }
+.install-mode { border: 1px solid var(--line); border-radius: 7px; margin-top: 15px; padding: 13px 15px; }
+#install-link { display:block; font: 12px/1.3 ui-monospace,monospace; width:100%; min-height:40px; margin:10px 0 7px; border:1px solid #aab9cf; border-radius:5px; background:#f7f9fc; padding:7px; }
+#link-method button,.secondary { min-height: 42px; margin-top: 8px; }
+.secondary { padding: 7px 12px; border:1px solid #899cc0; border-radius: 6px; color: var(--accent); background:#f5f8fe; }
+.secondary:not(:disabled):hover { background:#e4ecfc; }
+.secondary:disabled { opacity:.55; cursor:not-allowed; }
+#copy-status,#install-dialog #no-install-link,#install-dialog #folder-note,#install-dialog #install-result { font-size:13px; margin-top:7px; }
+#copy-status { display:block; }
+#copy-status:empty,#folder-note:empty { display:none; }
+#install-dialog #install-result[data-kind="success"] { color:#165e3d; }
+#install-dialog #install-result[data-kind="error"] { color:#a32420; }
+.sr-only { position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+@media (max-width:660px) { #install-dialog { padding:24px 16px; } }
+
+#install-dialog #handoff-status { margin-top: 12px; padding: 9px 11px; background: #e8eefb; color: #173579; border: 1px solid #c8d6ed; border-radius: 6px; }
+</style>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="bookmark" viewBox="0 0 24 24"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 3 6 3 2 4v15c4-1 7-1 10 2 3-3 6-3 10-2V4c-4-1-7-1-10 2Zm0 0v15"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="go" viewBox="0 0 24 24"><path d="M5 19 19 5H6m13 0v13"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="icon-install" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="restart" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2 6M4 4v7h7"/></symbol>
+    <symbol id="wave" viewBox="0 0 48 48"><path d="M11 23 7 15c-1-3 3-5 5-2l6 9-6-14c-1.6-4 3-5 5-2l7 14L19 6c-1-3 4-5 5-2l7 14-3-9c-1-3 4-4 5-1l6 15c4 11-2 20-12 21-7 1-12-2-16-8L4 25c-2-3 2-6 5-3l7 7m9 2c-1-5 2-10 7-12M37 3q5 1 7 6M4 35q2 6 8 8"/></symbol>
+    <symbol id="clock-glyph" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="greet-glyph" viewBox="0 0 24 24"><path d="M19 11a7 7 0 0 1-7 7H5l1-4a7 7 0 1 1 13-3zM10 11h0m4 0h0"/></symbol>
+    <symbol id="tally-glyph" viewBox="0 0 24 24"><path d="M6 5v14m4-14v14m4-14v14m4-14v14M4 15l16-6"/></symbol>
+    <symbol id="week-glyph" viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M4 10h16M8 4v4m8-4v4m-7 6h0m3 0h0m3 0h0"/></symbol>
+    <symbol id="checklist-glyph" viewBox="0 0 24 24"><path d="m3 6 2 2 3-4m-5 9 2 2 3-4m3-5h10m-10 7h10m-10 6h7"/></symbol>
+    <symbol id="countdown-glyph" viewBox="0 0 24 24"><path d="M5 3h14M5 21h14M7 3v3c0 3 2 4 5 6-3 2-5 3-5 6v3m10-18v3c0 3-2 4-5 6 3 2 5 3 5 6v3M7 18h10"/></symbol>
+    <symbol id="links-glyph" viewBox="0 0 24 24"><path d="M12 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M10 14 21 3m-7 0h7v7"/></symbol>
+    <symbol id="tick-glyph" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
+    <symbol id="pin-glyph" viewBox="0 0 24 24"><path d="M6 4h12v10l-6 6-6-6zM9 8h6m-6 3h4"/></symbol>
+  </svg>
+  <header><div class="wrap top">
+    <a class="brand" href="/" aria-label="Pentad home"><img alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJQZW50YWQiPgo8cGF0aCBmaWxsPSIjMTY3MjRCIiBkPSJNMTgyLjE2IDYxLjI1QzE4Mi44MyA2MC45IDE4NS4yNyA1OS42MiAxODcuNjEgNTkuNzlDMTg5Ljk2IDU5Ljk2IDE5Mi4xOSA2MS41OSAxOTIuOCA2Mi4wM0wyMjAuODcgODIuNDJDMjIzLjE2IDg0LjA5IDIzMS41OCA5MC4yIDIzNC4xOCA5OC4yMUMyMzYuNzggMTA2LjIyIDIzMy41NyAxMTYuMTEgMjMyLjY5IDExOC44MUwyMjYuMTUgMTM4Ljk0QzIyNS40MSAxNDEuMiAyMjIuNzIgMTQ5LjQ5IDIxOC4yNiAxNTAuNThDMjEzLjgxIDE1MS42OCAyMDcuNTkgMTQ1LjU4IDIwNS44OSAxNDMuOTJMMTU0LjIxIDkzLjI3QzE1Mi44MiA5MS45IDE0Ny43MiA4Ni45IDE0OC4zMyA4Mi43NUMxNDguOTUgNzguNTkgMTU1LjI4IDc1LjI5IDE1Ny4wMSA3NC4zOFoiLz4KPHBhdGggZmlsbD0iIzEwNTkzQSIgZD0iTTIxMi43IDE2Mi4xM0MyMTMuMjQgMTYyLjY2IDIxNS4yMSAxNjQuNTkgMjE1Ljc3IDE2Ni44N0MyMTYuMzMgMTY5LjE1IDIxNS40OCAxNzEuNzggMjE1LjI1IDE3Mi41TDIwNC41MyAyMDUuNDlDMjAzLjY1IDIwOC4xOSAyMDAuNDMgMjE4LjA4IDE5My42MiAyMjMuMDNDMTg2LjgxIDIyNy45OCAxNzYuNDEgMjI3Ljk4IDE3My41NyAyMjcuOThMMTUyLjQgMjI3Ljk4QzE1MC4wMyAyMjcuOTggMTQxLjMxIDIyNy45OCAxMzguOSAyMjQuMDhDMTM2LjQ4IDIyMC4xOCAxNDAuMzYgMjEyLjM4IDE0MS40MSAyMTAuMjVMMTczLjYxIDE0NS40NUMxNzQuNDggMTQzLjcgMTc3LjY2IDEzNy4zMSAxODEuOCAxMzYuNjFDMTg1Ljk0IDEzNS45MSAxOTEuMDQgMTQwLjkxIDE5Mi40NCAxNDIuMjdaIi8+CjxwYXRoIGZpbGw9IiMxRjkxNUQiIGQ9Ik0xMjYuMTkgMjIyLjM2QzEyNS44NiAyMjMuMDMgMTI0LjYzIDIyNS41MSAxMjIuNjMgMjI2Ljc0QzEyMC42NCAyMjcuOTggMTE3Ljg3IDIyNy45OCAxMTcuMTIgMjI3Ljk4TDgyLjQzIDIyNy45OEM3OS41OSAyMjcuOTggNjkuMTkgMjI3Ljk4IDYyLjM4IDIyMy4wM0M1NS41NyAyMTguMDggNTIuMzUgMjA4LjE5IDUxLjQ3IDIwNS40OUw0NC45MyAxODUuMzZDNDQuMiAxODMuMSA0MS41MSAxNzQuODEgNDQuNDcgMTcxLjMxQzQ3LjQzIDE2Ny44IDU2LjA1IDE2OS4wOCA1OC40IDE2OS40M0wxMjkuOTggMTgwLjAzQzEzMS45MSAxODAuMzEgMTM4Ljk4IDE4MS4zNiAxNDAuOTIgMTg1LjA4QzE0Mi44NiAxODguOCAxMzkuNjggMTk1LjIgMTM4LjgyIDE5Ni45NVoiLz4KPHBhdGggZmlsbD0iIzU2Qzc4QSIgZD0iTTQyLjE4IDE1OC42OUM0MS40MyAxNTguNTggMzguNyAxNTguMTggMzYuOTEgMTU2LjY2QzM1LjEyIDE1NS4xNSAzNC4yNiAxNTIuNTIgMzQuMDMgMTUxLjhMMjMuMzEgMTE4LjgxQzIyLjQzIDExNi4xMSAxOS4yMiAxMDYuMjIgMjEuODIgOTguMjFDMjQuNDIgOTAuMiAzMi44NCA4NC4wOSAzNS4xMyA4Mi40Mkw1Mi4yNiA2OS45OEM1NC4xOCA2OC41OCA2MS4yMyA2My40NiA2NS40OCA2NS4yQzY5LjczIDY2LjkzIDcxLjE4IDc1LjUyIDcxLjU3IDc3Ljg2TDgzLjYxIDE0OS4yMUM4My45NCAxNTEuMTQgODUuMTMgMTU4LjE4IDgyLjE5IDE2MS4xOEM3OS4yNSAxNjQuMTggNzIuMTggMTYzLjEzIDcwLjI1IDE2Mi44NVoiLz4KPHBhdGggZmlsbD0iIzM0QUQ3MiIgZD0iTTc2Ljc3IDU5LjEyQzc2LjY0IDU4LjM4IDc2LjE4IDU1LjY1IDc3LjA3IDUzLjQ4Qzc3Ljk2IDUxLjMxIDgwLjE5IDQ5LjY4IDgwLjggNDkuMjRMMTA4Ljg3IDI4Ljg1QzExMS4xNiAyNy4xOCAxMTkuNTggMjEuMDcgMTI4IDIxLjA3QzEzNi40MiAyMS4wNyAxNDQuODQgMjcuMTggMTQ3LjEzIDI4Ljg1TDE2NC4yNiA0MS4yOUMxNjYuMTggNDIuNjkgMTczLjIzIDQ3LjgxIDE3Mi44OSA1Mi4zOUMxNzIuNTUgNTYuOTYgMTY0LjgzIDYxIDE2Mi43MyA2Mi4xTDk4LjU5IDk1LjU5Qzk2Ljg2IDk2LjUgOTAuNTMgOTkuOCA4Ni43NyA5Ny45NEM4MyA5Ni4wNyA4MS44MSA4OS4wMiA4MS40OSA4Ny4xWiIvPgo8cGF0aCBmaWxsPSIjNTdDODhBIiBkPSJNMTM0LjgzIDEwNi43TDEzNi40MyA5NS45MkMxMzcuMjUgOTAuMzMgMTM4Ljg3IDg5Ljc4IDE0Mi45MSA5My43NEwxNjYuNjcgMTE3LjAyQzE3MC43MSAxMjAuOTggMTcwLjE5IDEyMi42MSAxNjQuNjMgMTIzLjU1TDE1My44NyAxMjUuMzZDMTQ4LjUxIDEyNi4yNyAxNDUuNDIgMTI1LjMgMTQxLjU0IDEyMS40OUwxMzguOTUgMTE4Ljk1QzEzNS4wNiAxMTUuMTUgMTM0LjAzIDExMi4wOCAxMzQuODMgMTA2LjdaIi8+CjxwYXRoIGZpbGw9IiM0NUJBN0UiIGQ9Ik0xNTQuODUgMTMxLjE3TDE2NS42MSAxMjkuMzVDMTcxLjE3IDEyOC40MSAxNzIuMTkgMTI5Ljc4IDE2OS42OCAxMzQuODRMMTU0Ljg3IDE2NC42NEMxNTIuMzYgMTY5LjcgMTUwLjY1IDE2OS43MSAxNDguMDMgMTY0LjcxTDE0Mi45OCAxNTUuMDRDMTQwLjQ3IDE1MC4yMiAxNDAuNDMgMTQ2Ljk5IDE0Mi44NiAxNDIuMTJMMTQ0LjQ3IDEzOC44N0MxNDYuODkgMTM0IDE0OS40OCAxMzIuMDcgMTU0Ljg1IDEzMS4xN1oiLz4KPHBhdGggZmlsbD0iIzc1RDU5RiIgZD0iTTEzNy43NyAxNTcuNzdMMTQyLjgxIDE2Ny40M0MxNDUuNDMgMTcyLjQ0IDE0NC40NCAxNzMuODMgMTM4Ljg1IDE3My4wMUwxMDUuOTQgMTY4LjEzQzEwMC4zNSAxNjcuMzEgOTkuODEgMTY1LjY5IDEwMy43NiAxNjEuNjVMMTExLjQgMTUzLjg2QzExNS4yIDE0OS45OCAxMTguMjcgMTQ4Ljk1IDEyMy42NSAxNDkuNzRMMTI3LjIzIDE1MC4yOEMxMzIuNjEgMTUxLjA3IDEzNS4yNSAxNTIuOTQgMTM3Ljc3IDE1Ny43N1oiLz4KPHBhdGggZmlsbD0iI0I0RUZDQiIgZD0iTTEwNy4xOSAxNDkuNzRMOTkuNTYgMTU3LjUzQzk1LjYgMTYxLjU3IDkzLjk3IDE2MS4wNiA5My4wMyAxNTUuNDlMODcuNSAxMjIuNjdDODYuNTYgMTE3LjEgODcuOTMgMTE2LjA5IDkyLjk5IDExOC42TDEwMi43NiAxMjMuNDVDMTA3LjYzIDEyNS44NyAxMDkuNTUgMTI4LjQ3IDExMC40NiAxMzMuODNMMTExLjA2IDEzNy40MUMxMTEuOTcgMTQyLjc3IDExMSAxNDUuODYgMTA3LjE5IDE0OS43NFoiLz4KPHBhdGggZmlsbD0iIzk1RTJCNSIgZD0iTTEwNS4zOCAxMTguMThMOTUuNjEgMTEzLjMzQzkwLjU1IDExMC44MSA5MC41MyAxMDkuMSA5NS41NCAxMDYuNDlMMTI1LjAzIDkxLjA5QzEzMC4wNCA4OC40OCAxMzEuNDMgODkuNDcgMTMwLjYgOTUuMDVMMTI5IDEwNS44NEMxMjguMjEgMTExLjIyIDEyNi4zNCAxMTMuODYgMTIxLjUxIDExNi4zN0wxMTguMyAxMTguMDVDMTEzLjQ4IDEyMC41NyAxMTAuMjUgMTIwLjYgMTA1LjM4IDExOC4xOFoiLz4KPHBhdGggZmlsbD0iI0I0RUZDQiIgZD0iTTEzNC45MiAxMjMuMjVMMTM3LjMyIDEyNS42MUMxNDAuOTQgMTI5LjE1IDE0MS4zOSAxMzEuODQgMTM5LjE0IDEzNi4zNkwxMzcuNjQgMTM5LjM4QzEzNS4zOSAxNDMuOTEgMTMyLjk3IDE0NS4xNyAxMjcuOTcgMTQ0LjQzTDEyNC42NCAxNDMuOTRDMTE5LjYzIDE0My4yIDExNy42OSAxNDEuMjkgMTE2Ljg1IDEzNi4zTDExNi4yOCAxMzIuOThDMTE1LjQ0IDEyNy45OSAxMTYuNjYgMTI1LjU1IDEyMS4xNCAxMjMuMjFMMTI0LjEzIDEyMS42NUMxMjguNjEgMTE5LjMxIDEzMS4zMSAxMTkuNzEgMTM0LjkyIDEyMy4yNVoiLz4KPC9zdmc+Cg==">Pentad</a>
+    <nav aria-label="Collections">
+      <button id="browse" aria-pressed="true"><svg><use href="#grid"/></svg>Browse</button>
+      <button id="favorites" aria-pressed="false"><svg><use href="#bookmark"/></svg>Saved<span id="saved-count"></span></button>
+    </nav>
+    <div class="top-tools">
+      <button class="plain" id="guide"><svg><use href="#book"/></svg>Install guide</button>
+      <a class="doc" href="https://github.com/maxxxbond/pentad/blob/v0.3.3/packages/widget-api/v1/README.md" target="_blank" rel="noopener noreferrer">API docs<svg><use href="#go"/></svg></a>
+    </div>
+  </div></header>
+  <main class="wrap">
+    <div class="intro">
+      <div class="intro-copy">
+        <h1 id="page-title">Widget catalog</h1>
+        <p id="page-detail">Browse nine widgets for the left and right side panels. Browser previews are illustrative; installation is not available yet.</p>
+      </div>
+      <span class="mode" hidden>Offline demo</span>
+    </div>
+    <div class="catalog-tools">
+      <div id="categories" role="group" aria-label="Filter by category"></div>
+      <label class="search"><svg><use href="#search"/></svg>
+        <input id="query" type="search" placeholder="Search widgets" aria-label="Search widgets" autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+    </div>
+    <div class="shelf-label"><span id="shelf-title">Collection</span><span id="result-count" role="status">Loading…</span></div>
+    <div class="library-layout">
+      <div><div id="cards" class="cards"></div>
+        <div id="empty" class="empty" hidden><h2></h2><p></p><button class="primary" type="button"></button></div></div>
+      <aside class="inspector" aria-labelledby="inspector-title" hidden>
+        <div class="pane-bar">Widget preview <span>Browser render</span></div>
+        <div id="inspector-art" class="art"></div>
+        <div class="inspection">
+          <h2 id="inspector-title"></h2><p id="inspector-summary"></p>
+          <dl><div><dt>Category</dt><dd id="inspector-category"></dd></div><div><dt>Version</dt><dd id="inspector-version"></dd></div></dl>
+          <button type="button" class="primary" id="inspector-edit">Open editor<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </aside>
+    </div>
+    <noscript>This catalog needs JavaScript to load the list and prepare installation.</noscript>
+  </main>
+  <footer class="wrap"><span>For Pentad on Hyprland</span><span>Widgets for the left or right menu</span></footer>
+  <dialog id="editor" aria-labelledby="widget-title">
+    <div class="editor-bar"><span><svg aria-hidden="true"><use href="#grid"/></svg> Widget editor</span><button class="circle close" type="button" aria-label="Close editor"><svg><use href="#close"/></svg></button></div>
+    <div class="dialog-layout">
+      <div class="showcase">
+        <div id="preview"></div>
+        <span class="preview-hint">Browser preview · Pentad applies your theme</span>
+      </div>
+      <div class="controls">
+        <div class="eyebrow" id="widget-meta"></div>
+        <h2 id="widget-title"></h2>
+        <p id="description"></p>
+        <div class="editor-nav">
+          <button type="button" class="selected" id="customize" aria-controls="settings" aria-pressed="true">Customize</button>
+          <button type="button" id="source" aria-controls="code" aria-pressed="false">View source</button>
+        </div>
+        <div id="settings">
+          <div id="fields"></div>
+          <label class="field">Widget ID<input type="text" id="widget-id" spellcheck="false" maxlength="64" autocomplete="off"></label>
+          <button type="button" class="plain reset" id="reset"><svg><use href="#restart"/></svg>Reset defaults</button>
+        </div>
+        <div id="code" hidden>
+          <select aria-label="Source file" id="file-choice"></select>
+          <pre tabindex="0" id="file-code"></pre>
+        </div>
+        <p role="alert" id="invalid" hidden></p>
+        <p class="trust">No declared capabilities. QML runs with your user privileges. Inspect the files before installing.</p>
+        <p id="preview-only" class="trust" hidden>Preview only. Installation is not available in this build.</p>
+        <div class="install-actions">
+          <a id="install-native" class="primary" aria-haspopup="dialog" hidden><svg aria-hidden="true"><use href="#icon-install"/></svg>Install in Pentad</a>
+          <button type="button" id="install" class="primary" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#icon-install"/></svg>Install in Pentad</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="help" aria-labelledby="guide-title">
+    <button class="circle close" aria-label="Close guide"><svg><use href="#close"/></svg></button>
+    <div class="eyebrow">PENTAD · WIDGET API V1</div>
+    <h2 id="guide-title">Install a widget</h2>
+    <ol>
+      <li><b>Review the source.</b> QML runs as your user, without a sandbox. Install only widgets you trust.</li>
+      <li><b>Choose Install in Pentad.</b> For a published widget and a compatible Pentad version, your browser can open Pentad. Review and confirm there. If it doesn't open, copy the install link into <b>Settings → Widgets → From a link</b> and choose <b>Look up</b>.</li>
+      <li id="folder-guide"><b>Or use an allowed custom folder.</b> On the same Linux machine, open this page in desktop Chromium via HTTPS or localhost. Choose your existing <code>$XDG_CONFIG_HOME/pentad/plugins/</code> folder only if it is in a location Chromium allows. Chromium blocks the default <code>~/.config</code> tree. Firefox and mobile browsers cannot use this option.</li>
+      <li><b>Add the widget.</b> In Pentad's Settings → Widgets, place it in the left or right menu. It is not enabled automatically.</li>
+    </ol>
+    <p>Changes to QML need <code>pentad restart</code>. If a widget breaks the shell, use <code>pentad restart --safe-mode</code> and remove its folder.</p>
+  </dialog>
+  <dialog id="install-dialog" aria-labelledby="install-title">
+    <button class="circle close" type="button" aria-label="Close install options"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <div class="eyebrow">Install widget</div>
+    <h2 id="install-title"></h2>
+    <p>Review the source before installation. QML runs with your user privileges.</p>
+    <p id="handoff-status" role="status" hidden>Continue in Pentad and confirm the install there. If it did not open, use the install link below. The browser does not confirm whether anything was installed.</p>
+    <section class="install-mode">
+      <h3>From a link</h3>
+      <p>In Pentad, open <b>Settings → Widgets → From a link</b>. Paste the link, choose <b>Look up</b>, then review and install. This uses the widget’s shipped defaults; change settings in Pentad after adding it.</p>
+      <div id="link-method" hidden>
+        <label class="sr-only" for="install-link">Pentad install link</label>
+        <input type="text" id="install-link" readonly>
+        <button type="button" id="copy-install-link" class="primary">Copy install link</button>
+        <span id="copy-status" role="status"></span>
+      </div>
+      <p id="no-install-link" hidden>No published widget source is configured for this build.</p>
+    </section>
+    <section class="install-mode" id="folder-method">
+      <h3>Install into a custom folder</h3>
+      <p>If Pentad already uses a custom XDG directory outside blocked paths, select its <code>pentad/plugins</code> folder. This option applies the settings and ID from the editor. Chromium blocks <code>~/.config</code>; use the Pentad link for the default folder.</p>
+      <button type="button" id="choose-plugins" class="secondary" aria-describedby="folder-note">Choose plugins folder</button>
+      <p id="folder-note"></p>
+      <p id="install-result" role="status" hidden></p>
+    </section>
+  </dialog>
+  <script type="module">// No fallback: an explicit offline demo, or Amplify's anonymous Data API.
+export function configuration(env, demo = false) {
+  if (demo) return { mode: 'demo' };
+  const rawUrl = env.AMPLIFY_BACKEND_URL;
+  const key = env.AMPLIFY_BACKEND_PUBLISHABLE_KEY;
+  if (!rawUrl || !key) throw Error('Run aws amplifygen3 local run, set AMPLIFY_BACKEND_URL and AMPLIFY_BACKEND_PUBLISHABLE_KEY, or choose npm run demo.');
+  const url = new URL(rawUrl);
+  const local = ['127.0.0.1', 'localhost', '[::1]'].includes(url.hostname);
+  if (!(url.protocol === 'https:' || local && url.protocol === 'http:') ||
+      url.username || url.password || url.search || url.hash || url.pathname !== '/')
+    throw Error('Expected the backend origin (HTTPS, or loopback HTTP), not a path or a database URL.');
+  if (!/^[\x21-\x7e]{1,2048}$/.test(key) || /^(AKIA|ASIA|aws_secret|postgres:|postgresql:)/i.test(key))
+    throw Error('Expected a browser publishable key, never AWS credentials or a database URI.');
+  return { mode: 'amplify', endpoint: url.origin, key };
+}
+
+export async function getRows(config, demoRows, request = fetch) {
+  if (config.mode === 'demo' || config.mode === 'static') return demoRows;
+  if (config.mode !== 'amplify') throw Error('Unsupported catalog mode.');
+  const url = new URL('/rest/catalog_widgets', config.endpoint);
+  url.searchParams.set('select', 'slug,version,category,summary,template_sha256,sort_order,published');
+  url.searchParams.set('published', 'eq.true');
+  url.searchParams.set('order', 'sort_order.asc,slug.asc');
+  // The curated set has one row per template, well within the Data API read limit.
+  url.searchParams.set('limit', '1000');
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const response = await request(url, {
+      method: 'GET', headers: { apikey: config.key, Accept: 'application/json' },
+      credentials: 'omit', cache: 'no-store', redirect: 'error',
+      signal: AbortSignal.timeout(20000)
+    });
+    if (response.status === 503 && attempt === 0) {
+      const after = response.headers.get('retry-after') ?? '1';
+      const delay = /^\d+$/.test(after) ? +after * 1000 : Date.parse(after) - Date.now();
+      if (Number.isFinite(delay) && delay <= 15000) {
+        await new Promise(resolve => setTimeout(resolve, Math.max(0, delay)));
+        continue;
+      }
+    }
+    if (!response.ok) throw Error('The Data API returned HTTP ' + response.status + '.');
+    return await response.json();
+  }
+}
+
+// A DB row can change copy or ordering, but it can never supply code, source URLs,
+// paths, HTML, new permissions, manifest fields or editor controls.
+export function bindRows(rows, templates) {
+  if (!Array.isArray(rows) || rows.length > 1000) throw Error('Unexpected catalog response.');
+  const seen = new Set();
+  return rows.map(row => {
+    if (!row || row.published !== true || typeof row.slug !== 'string' ||
+        !Object.hasOwn(templates, row.slug) || seen.has(row.slug))
+      throw Error('Unknown, unpublished or duplicate widget. Refresh the catalog build.');
+    seen.add(row.slug);
+    const template = templates[row.slug];
+    if (row.version !== template.manifest.version || row.template_sha256 !== template.sha256 ||
+        !Number.isSafeInteger(row.sort_order) || !['Time & date', 'Productivity', 'Personal'].includes(row.category) ||
+        typeof row.summary !== 'string' || row.summary.length < 1 || row.summary.length > 180)
+      throw Error('The catalog and the bundled widgets do not match. Refresh or contact the maintainer.');
+    return { ...template, slug: row.slug, summary: row.summary, category: row.category };
+  });
+}
+
+// Use a unique ID for a local copy. Existing installations are not overwritten.
+export function configuredManifest(widget, id, values) {
+  if (typeof id !== 'string' || id.length > 64 || !/^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)+$/.test(id) || /^pentad[.-]/.test(id))
+    throw Error('Use a lowercase ID such as max.clock (64 characters max). The pentad prefix is reserved.');
+  const fields = widget.manifest.settingsFields;
+  if (!values || typeof values !== 'object' || Object.keys(values).length !== fields.length)
+    throw Error('Unknown or missing setting.');
+  const defaults = {};
+  for (const { key, kind, min, max, label } of fields) {
+    const value = values[key];
+    const valid = Object.hasOwn(values, key) && (
+      (kind === 'text' && typeof value === 'string' && value.length <= fieldLimit(key) && !/[\x00-\x1f\x7f]/.test(value)) ||
+      (kind === 'boolean' && typeof value === 'boolean') ||
+      (kind === 'integer' && Number.isSafeInteger(value) && value >= min && value <= max)
+    );
+    if (!valid) throw Error('Check the value for ' + label + '.');
+    defaults[key] = value;
+  }
+  if (widget.slug === 'countdown' && !Number.isFinite(eventStamp(defaults.eventDate, defaults.eventTime, new Date().getFullYear())))
+    throw Error('Choose a valid date and local time.');
+  if (widget.slug === 'links') {
+    for (const [key, url] of Object.entries(defaults)) {
+      if (url && !destination(url)) throw Error('Link ' + key.at(-1) + ': use a public HTTPS address without credentials or a port.');
+    }
+  }
+  return { ...widget.manifest, id, defaults };
+}
+
+export function fieldLimit(key) {
+  if (/^url[1-3]$/.test(key)) return 200;
+  if (key === 'eventDate') return 10;
+  if (key === 'eventTime') return 5;
+  return key === 'note' ? 120 : 32;
+}
+
+// These functions also ship in the standalone QML views. A parity test prevents
+// the browser accepting a value the installed widget treats differently.
+
+export function destination(value) {
+    if (typeof value !== "string" || value.length > 200 || /[^\x21-\x7e]/.test(value))
+        return null
+    const parts = /^https:\/\/([a-z0-9.-]+)([/?#][a-zA-Z0-9._~/?#=+&%-]*)?$/.exec(value)
+    if (!parts || parts[1].length > 63 || !/\.[a-z]{2,24}$/.test(parts[1])
+        || /\.(localhost|local|internal)$/.test(parts[1]) || /%(?![\da-fA-F]{2})/.test(value))
+        return null
+    if (!parts[1].split(".").every(label => /^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$/.test(label) && !label.startsWith("xn--")))
+        return null
+    return { url: value, host: parts[1], path: parts[2] || "/" }
+}
+
+export function eventStamp(date, time, year) {
+    if (!date)
+        date = String(year + 1) + "-01-01"
+    if (date.length !== 10 || time.length !== 5 || !/^[1-9]\d{3}-\d{2}-\d{2}$/.test(date) || !/^\d{2}:\d{2}$/.test(time))
+        return NaN
+    const [y, m, d] = date.split("-").map(Number)
+    const [h, min] = time.split(":").map(Number)
+    const t = new Date(y, m - 1, d, h, min)
+    return t.getFullYear() === y && t.getMonth() === m - 1 && t.getDate() === d
+        && t.getHours() === h && t.getMinutes() === min ? t.getTime() : NaN
+}
+
+export function folderFiles(widget, id, values, license) {
+  const manifest = configuredManifest(widget, id, values);
+  const files = {
+    'manifest.json': JSON.stringify(manifest, null, 2) + '\n',
+    'View.qml': widget.qml,
+    'LICENSE': license,
+    'ORIGIN.txt': 'Pentad Widget Catalog · API v1 · GPL-3.0-only\n' +
+      'This package sets the widget ID and default settings in manifest.json.\n' +
+      (widget.slug === 'greeting' ? 'Greeting example from maxxxbond/pentad v0.3.3, with local settings.\nhttps://github.com/maxxxbond/pentad/tree/v0.3.3/packages/widget-api/v1/examples/greeting/\n' : '') +
+      'Review the source before installation. QML runs with your user privileges.\n'
+  };
+  if (widget.german) files['catalogs/de.json'] = widget.german;
+  return files;
+}
+
+// Web-to-Pentad handoff; configured release URLs do not come from database rows.
+export function nativeSource(env) {
+  const value = env.PENTAD_WIDGET_GIT_SOURCE;
+  const tag = env.PENTAD_WIDGET_GIT_TAG ?? '';
+  const commit = env.PENTAD_WIDGET_GIT_COMMIT ?? '';
+  if (!value && !tag && !commit) return null;
+  const match = /^(https:\/\/(?:github\.com|gitlab\.com|codeberg\.org)\/[a-zA-Z0-9][a-zA-Z0-9._-]{0,80}\/[a-zA-Z0-9][a-zA-Z0-9._-]{0,80})\/?$/.exec(value);
+  if (!match || match[1].endsWith('.git') || !/^v\d+\.\d+\.\d+(?:-[a-zA-Z0-9.-]+)?$/.test(tag) || tag.length > 64 ||
+      !/^[0-9a-f]{40}$/.test(commit))
+    throw Error('Set PENTAD_WIDGET_GIT_SOURCE (public HTTPS repo without .git), PENTAD_WIDGET_GIT_TAG (release tag), and PENTAD_WIDGET_GIT_COMMIT (exact 40-character lowercase Git SHA).');
+  return { repository: match[1], ref: tag, commit };
+}
+const releaseSlug = slug => typeof slug === 'string' && /^[a-z][a-z0-9-]{0,47}$/.test(slug);
+export function nativeLink(source, slug) {
+  if (!source || !releaseSlug(slug)) return null;
+  const tree = new URL(source.repository).hostname === 'gitlab.com' ? '/-/tree/' : '/tree/';
+  return source.repository + tree + source.ref + '/widgets/' + slug;
+}
+export function nativeDeepLink(source, slug) {
+  if (!source || !/^[0-9a-f]{40}$/.test(source.commit) || !releaseSlug(slug)) return null;
+  return 'pentad://install-widget/v1/' + source.commit + '/' + slug;
+}
+
+export function canPickDirectory(context = window) {
+  const { navigator: nav } = context;
+  return Boolean(context.isSecureContext && ['http:', 'https:'].includes(context.location?.protocol) && context === context.top &&
+    typeof context.showDirectoryPicker === 'function' &&
+    !nav?.userAgentData?.mobile && !/Android|iPhone|iPad|iPod/i.test(nav?.userAgent ?? ''));
+}
+
+export class InstallationError extends Error {
+  constructor(code, message) { super(message); this.code = code; }
+}
+const duplicate = () => new InstallationError('exists', 'An entry with this name already exists. Nothing was replaced. Choose a different widget ID.');
+
+async function expectAbsent(parent, method, name) {
+  try { await parent[method](name, { create: false }); }
+  catch (error) {
+    if (error.name === 'NotFoundError') return;
+    if (error.name !== 'TypeMismatchError') throw error;
+  }
+  throw duplicate();
+}
+
+async function newDirectory(parent, name) {
+  await expectAbsent(parent, 'getDirectoryHandle', name);
+  const child = await parent.getDirectoryHandle(name, { create: true });
+  for await (const _ of child.keys()) throw duplicate();
+  return child;
+}
+
+async function newFile(parent, name, contents) {
+  await expectAbsent(parent, 'getFileHandle', name);
+  const handle = await parent.getFileHandle(name, { create: true });
+  const writable = await handle.createWritable({ mode: 'exclusive' });
+  try {
+    await writable.write(contents);
+    await writable.close();
+  } catch (error) {
+    try { await writable.abort(); } catch {}
+    throw error;
+  }
+  if (await (await handle.getFile()).text() !== contents) throw Error('File did not verify.');
+}
+
+export async function installFolder(root, id, files) {
+  if (root?.kind !== 'directory' || root.name !== 'plugins')
+    throw new InstallationError('target', 'Select your existing Pentad folder named “plugins”. Nothing was written.');
+  const required = ['View.qml', 'LICENSE', 'ORIGIN.txt', 'manifest.json'];
+  const optional = 'catalogs/de.json';
+  if (typeof id !== 'string' || !/^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)+$/.test(id) || id.length > 64 || /^pentad[.-]/.test(id) ||
+      !files || required.some(path => !Object.hasOwn(files, path)) ||
+      Object.keys(files).some(path => ![...required, optional].includes(path) ||
+        typeof files[path] !== 'string' || files[path].length < 1 || files[path].length > 100000))
+    throw new InstallationError('package', 'This widget package is not valid. Nothing was written.');
+  let manifest;
+  try { manifest = JSON.parse(files['manifest.json']); } catch {}
+  if (!manifest || manifest.id !== id || manifest.entry !== 'View.qml' || manifest.apiVersion !== 1)
+    throw new InstallationError('package', 'The widget manifest does not match the installation ID. Nothing was written.');
+  if (await root.queryPermission({ mode: 'readwrite' }) !== 'granted')
+    throw new InstallationError('denied', 'Write access was not granted. Nothing was written.');
+
+  const target = await newDirectory(root, id);
+  try {
+    await newFile(target, 'View.qml', files['View.qml']);
+    if (Object.hasOwn(files, optional)) {
+      const catalogs = await newDirectory(target, 'catalogs');
+      await newFile(catalogs, 'de.json', files[optional]);
+    }
+    await newFile(target, 'LICENSE', files.LICENSE);
+    await newFile(target, 'ORIGIN.txt', files['ORIGIN.txt']);
+    // Pentad discovers by manifest; publish it only after the payload is written and verified.
+    await newFile(target, 'manifest.json', files['manifest.json']);
+  } catch (error) {
+    // No directory cleanup here: the web API has no exclusive directory create or atomic rename
+    // and it cannot prove that nothing else has touched this folder in the meantime.
+    throw new InstallationError('partial', 'Could not finish writing “' + id +
+      '”. Check that folder before retrying. It may contain partial files; nothing was removed.');
+  }
+}
+
+const bundle = {"config":{"mode":"static"},"nativeSource":null,"templates":{"clock":{"manifest":{"id":"catalog.clock","name":"Desk clock","version":"1.0.0","apiVersion":1,"entry":"View.qml","allowedSlots":["sidebar-left","sidebar-right"],"pentads":["left-menu","right-menu"],"defaults":{"use24Hour":true,"showDate":true},"settingsFields":[{"key":"use24Hour","label":"24-hour time","kind":"boolean"},{"key":"showDate","label":"Show date","kind":"boolean"}]},"qml":"import QtQuick\nimport qs.components\nimport qs.theme\n\nItem {\n    id: root\n    required property string instanceId\n    required property var context\n    required property var settings\n    required property var services\n    required property var controller\n    implicitWidth: Metrics.space6 * 7\n    implicitHeight: content.implicitHeight\n    property date now: new Date()\n    Timer {\n        running: root.visible && root.context.presented !== false && !root.context.preview\n        interval: 1000\n        repeat: true\n        triggeredOnStart: true\n        onTriggered: root.now = new Date()\n    }\n\n    Row {\n        id: content\n        spacing: Metrics.space3\n        Rectangle {\n            width: Metrics.space6 * 2\n            height: width\n            radius: width / 2\n            color: Theme.tokens.surfaceRaised\n            Repeater {\n                model: 12\n                Item {\n                    required property int index\n                    anchors.fill: parent\n                    rotation: index * 30\n                    Rectangle {\n                        anchors.horizontalCenter: parent.horizontalCenter\n                        y: Metrics.space1\n                        width: Metrics.focusRing\n                        height: Metrics.space1\n                        radius: width / 2\n                        color: Theme.tokens.textMuted\n                    }\n                }\n            }\n            Repeater {\n                model: 2\n                Item {\n                    required property int index\n                    anchors.fill: parent\n                    rotation: index === 0 ? (root.now.getHours() % 12) * 30 + root.now.getMinutes() / 2 : root.now.getMinutes() * 6\n                    Rectangle {\n                        anchors.horizontalCenter: parent.horizontalCenter\n                        anchors.bottom: parent.verticalCenter\n                        width: Metrics.focusRing\n                        height: index === 0 ? Metrics.space4 : Metrics.space5\n                        radius: width / 2\n                        color: index === 0 ? Theme.tokens.text : Theme.tokens.accent\n                    }\n                }\n            }\n        }\n        Column {\n            anchors.verticalCenter: parent.verticalCenter\n            spacing: Metrics.space1\n            PentadText {\n                role: \"title\"\n                text: Qt.formatTime(root.now, root.settings.use24Hour ? \"HH:mm\" : \"h:mm AP\")\n            }\n            PentadText {\n                visible: root.settings.showDate\n                role: \"caption\"\n                color: Theme.tokens.textMuted\n                text: Qt.formatDate(root.now, \"ddd, MMM d\")\n            }\n        }\n    }\n}\n","german":null,"sha256":"89ebf94d3656176a243eaa4dce73cf2260c5649c380abdf76986ec1d20ee7539"},"greeting":{"manifest":{"id":"example.greeting","name":"Greeting","version":"1.0.0","apiVersion":1,"entry":"View.qml","allowedSlots":["sidebar-left","sidebar-right"],"pentads":["left-menu","right-menu"],"defaults":{"name":"","showCount":true},"settingsFields":[{"key":"name","kind":"text","label":"Name","help":"Who the widget greets. Leave it empty for a plain greeting."},{"key":"showCount","kind":"boolean","label":"Show the wave count"}]},"qml":"import QtQuick\nimport qs.components\nimport qs.theme\n\n// A complete external widget: a greeting, a button and a count.\n// Copy this folder to ~/.config/pentad/plugins/example.greeting/ to try it.\nItem {\n    id: root\n\n    // The host sets these five properties on every view.\n    required property string instanceId\n    required property var context\n    required property var settings\n    required property var services\n    required property var controller\n\n    // State that may be lost when the view is closed stays in the view.\n    property int waves: 0\n    readonly property string name: String(settings.name || \"\")\n\n    implicitWidth: column.implicitWidth\n    implicitHeight: column.implicitHeight\n\n    Column {\n        id: column\n        anchors.left: parent.left\n        anchors.right: parent.right\n        spacing: Metrics.space2\n\n        PentadText {\n            width: parent.width\n            // Whole English sentences with {placeholders}; a catalog translates them.\n            text: root.name ? root.services.text(\"Hello, {name}\", { name: root.name }) : root.services.text(\"Hello\")\n            textFormat: Text.PlainText\n            role: \"section\"\n        }\n\n        PentadText {\n            width: parent.width\n            visible: root.settings.showCount === true\n            text: root.waves === 0 ? root.services.text(\"No waves yet\")\n                : root.services.plural(root.waves, \"{count} wave\", \"{count} waves\")\n            textFormat: Text.PlainText\n            role: \"caption\"\n            color: Theme.tokens.textMuted\n        }\n\n        PentadButton {\n            text: root.services.text(\"Wave\")\n            // In preview the layout editor shows the widget; it must not act.\n            requestedEnabled: !root.context.preview\n            onClicked: root.waves += 1\n        }\n    }\n}\n","german":"{\n  \"plural\": \"one-other\",\n  \"messages\": {\n    \"Greeting\": \"Begrüßung\",\n    \"Name\": \"Name\",\n    \"Who the widget greets. Leave it empty for a plain greeting.\": \"Wen das Widget begrüßt. Leer lassen für einen einfachen Gruß.\",\n    \"Show the wave count\": \"Anzahl der Grüße anzeigen\",\n    \"Hello, {name}\": \"Hallo, {name}\",\n    \"Hello\": \"Hallo\",\n    \"No waves yet\": \"Noch keine Grüße\",\n    \"{count} wave\": { \"one\": \"{count} Gruß\", \"other\": \"{count} Grüße\" },\n    \"Wave\": \"Winken\"\n  }\n}\n","sha256":"f00de44889e89c029a9d0b0f04d495636a3ece45b11f90ef9bc64cca3c9d5a2b"},"year":{"manifest":{"id":"catalog.year","name":"Year grid","version":"1.0.0","apiVersion":1,"entry":"View.qml","allowedSlots":["sidebar-left","sidebar-right"],"pentads":["left-menu","right-menu"],"defaults":{"showYear":true,"showRemaining":false},"settingsFields":[{"key":"showYear","label":"Show year","kind":"boolean"},{"key":"showRemaining","label":"Show remaining instead","kind":"boolean"}]},"qml":"import QtQuick\nimport qs.components\nimport qs.theme\n\nItem {\n    id: root\n    required property string instanceId\n    required property var context\n    required property var settings\n    required property var services\n    required property var controller\n    implicitWidth: Metrics.space6 * 7\n    implicitHeight: content.implicitHeight\n    property date now: new Date()\n    Timer {\n        running: root.visible && root.context.presented !== false && !root.context.preview\n        interval: 60000\n        repeat: true\n        triggeredOnStart: true\n        onTriggered: root.now = new Date()\n    }\n\n    readonly property int year: now.getFullYear()\n    readonly property real start: new Date(year, 0, 1).getTime()\n    readonly property int passed: Math.floor(100 * (now.getTime() - start) / (new Date(year + 1, 0, 1).getTime() - start))\n    readonly property int percentage: settings.showRemaining ? 100 - passed : passed\n\n    Row {\n        id: content\n        spacing: Metrics.space4\n        Grid {\n            columns: 10\n            spacing: Metrics.space1\n            Repeater {\n                model: 100\n                Rectangle {\n                    required property int index\n                    width: Metrics.space1\n                    height: width\n                    radius: width / 2\n                    color: index \u003c root.percentage ? Theme.tokens.accent : Theme.tokens.textMuted\n                    opacity: index \u003c root.percentage ? 1 : Metrics.stateDisabled\n                }\n            }\n        }\n        Column {\n            anchors.verticalCenter: parent.verticalCenter\n            spacing: Metrics.space1\n            PentadText {\n                visible: root.settings.showYear\n                role: \"caption\"\n                color: Theme.tokens.textMuted\n                text: String(root.year)\n            }\n            PentadText {\n                role: \"title\"\n                text: root.services.text(\"{value}%\", { value: root.percentage })\n            }\n            PentadText {\n                role: \"caption\"\n                color: Theme.tokens.textMuted\n                text: root.settings.showRemaining ? root.services.text(\"Remaining\") : root.services.text(\"Elapsed\")\n            }\n        }\n    }\n}\n","german":null,"sha256":"e552697d363972e713af575f83a955f67ac0963a36d52fcb3e6df124abc00a15"},"tally":{"manifest":{"id":"catalog.tally","name":"Tally","version":"1.0.0","apiVersion":1,"entry":"View.qml","allowedSlots":["sidebar-left","sidebar-right"],"pentads":["left-menu","right-menu"],"defaults":{"label":"Sessions","step":1},"settingsFields":[{"key":"label","label":"Counter label","kind":"text"},{"key":"step","label":"Step","kind":"integer","min":1,"max":10,"step":1}]},"qml":"import QtQuick\nimport qs.components\nimport qs.theme\n\nItem {\n    id: root\n    required property string instanceId\n    required property var context\n    required property var settings\n    required property var services\n    required property var controller\n    implicitWidth: Metrics.space6 * 7\n    implicitHeight: content.implicitHeight\n\n    property int value: 0\n    Column {\n        id: content\n        spacing: Metrics.space2\n        width: parent.width\n        PentadText {\n            text: root.settings.label\n            textFormat: Text.PlainText\n            width: parent.width\n            role: \"caption\"\n            color: Theme.tokens.textMuted\n        }\n        PentadText {\n            role: \"display\"\n            text: String(root.value)\n        }\n        Row {\n            spacing: Metrics.space2\n            PentadButton {\n                text: root.services.text(\"Add {step}\", { step: root.settings.step })\n                requestedEnabled: !root.context.preview && root.value \u003c= 2147483647 - root.settings.step\n                onClicked: root.value += root.settings.step\n            }\n            PentadButton {\n                text: root.services.text(\"Reset\")\n                requestedEnabled: !root.context.preview && root.value > 0\n                onClicked: root.value = 0\n            }\n        }\n    }\n}\n","german":null,"sha256":"c34ee6e2a3d26ef732d8cf1f6fcbf3063520fabf9dc3eeb93180ef0ec32baaed"},"week":{"manifest":{"id":"catalog.week","name":"Week strip","version":"1.0.0","apiVersion":1,"entry":"View.qml","allowedSlots":["sidebar-left","sidebar-right"],"pentads":["left-menu","right-menu"],"defaults":{"startSunday":false,"showMonth":true},"settingsFields":[{"key":"startSunday","label":"Start on Sunday","kind":"boolean"},{"key":"showMonth","label":"Show month and year","kind":"boolean"}]},"qml":"import QtQuick\nimport qs.components\nimport qs.theme\n\nItem {\n    id: root\n    required property string instanceId\n    required property var context\n    required property var settings\n    required property var services\n    required property var controller\n    implicitWidth: Metrics.space6 * 7\n    implicitHeight: content.implicitHeight\n    property date now: new Date()\n    Timer {\n        running: root.visible && root.context.presented !== false && !root.context.preview\n        interval: 60000\n        repeat: true\n        triggeredOnStart: true\n        onTriggered: root.now = new Date()\n    }\n\n    readonly property int offset: (now.getDay() + (settings.startSunday ? 0 : 6)) % 7\n    Column {\n        id: content\n        width: parent.width\n        spacing: Metrics.space2\n        PentadText {\n            visible: root.settings.showMonth\n            role: \"section\"\n            text: Qt.formatDate(root.now, \"MMMM yyyy\")\n        }\n        Row {\n            width: parent.width\n            Repeater {\n                model: 7\n                Column {\n                    id: day\n                    required property int index\n                    readonly property date dateValue: new Date(root.now.getFullYear(), root.now.getMonth(), root.now.getDate() - root.offset + index)\n                    width: root.width / 7\n                    spacing: Metrics.space1\n                    PentadText {\n                        anchors.horizontalCenter: parent.horizontalCenter\n                        role: \"caption\"\n                        color: Theme.tokens.textMuted\n                        text: Qt.formatDate(day.dateValue, \"ddd\").slice(0, 1)\n                    }\n                    Rectangle {\n                        anchors.horizontalCenter: parent.horizontalCenter\n                        width: Math.min(Metrics.space5, day.width)\n                        height: Metrics.space5\n                        radius: width / 2\n                        color: day.index === root.offset ? Theme.tokens.accent : \"transparent\"\n                        PentadText {\n                            anchors.centerIn: parent\n                            role: \"caption\"\n                            color: day.index === root.offset ? Theme.tokens.onAccent : Theme.tokens.text\n                            text: String(day.dateValue.getDate())\n                        }\n                    }\n                }\n            }\n        }\n    }\n}\n","german":null,"sha256":"f494e3c828b9c018811aaf2aaea270eb55f4759bc1bd15083e0f8a98572948d7"},"pin":{"manifest":{"id":"catalog.pin","name":"Pinned note","version":"1.0.0","apiVersion":1,"entry":"View.qml","allowedSlots":["sidebar-left","sidebar-right"],"pentads":["left-menu","right-menu"],"defaults":{"title":"Today","note":"Take a walk before lunch.","useAccent":true},"settingsFields":[{"key":"title","label":"Title","kind":"text"},{"key":"note","label":"Note","kind":"text"},{"key":"useAccent","label":"Highlight title","kind":"boolean"}]},"qml":"import QtQuick\nimport qs.components\nimport qs.theme\n\nItem {\n    id: root\n    required property string instanceId\n    required property var context\n    required property var settings\n    required property var services\n    required property var controller\n    implicitWidth: Metrics.space6 * 7\n    implicitHeight: content.implicitHeight\n\n    Column {\n        id: content\n        width: parent.width\n        spacing: Metrics.space2\n        PentadText {\n            width: parent.width\n            visible: root.settings.title.length > 0\n            text: root.settings.title\n            textFormat: Text.PlainText\n            color: root.settings.useAccent ? Theme.tokens.accent : Theme.tokens.text\n            role: \"section\"\n        }\n        PentadText {\n            width: parent.width\n            text: root.settings.note || root.services.text(\"Empty note\")\n            textFormat: Text.PlainText\n            role: \"body\"\n        }\n    }\n}\n","german":null,"sha256":"a264a45be8fe3a8d669dbefc0a8e90e7927c80f70d9ecdc54650328c5e3d298a"},"checklist":{"manifest":{"id":"catalog.checklist","name":"Daily Checklist","version":"1.0.0","apiVersion":1,"entry":"View.qml","allowedSlots":["sidebar-left","sidebar-right"],"pentads":["left-menu","right-menu"],"defaults":{"task1":"Plan the day","task2":"Review a PR","task3":"Take a walk","task4":""},"settingsFields":[{"key":"task1","label":"First task","kind":"text","help":"Leave a task blank to hide it. Checks last until local midnight or the view reloads."},{"key":"task2","label":"Second task","kind":"text"},{"key":"task3","label":"Third task","kind":"text"},{"key":"task4","label":"Fourth task","kind":"text"}]},"qml":"pragma ComponentBehavior: Bound\nimport QtQuick\nimport qs.components\nimport qs.theme\n\nItem {\n    id: root\n    required property string instanceId\n    required property var context\n    required property var settings\n    required property var services\n    required property var controller\n    implicitWidth: Metrics.space6 * 8\n    implicitHeight: content.implicitHeight\n\n    // Completion belongs to this view, never to the exported defaults.\n    property date now: new Date()\n    property var marked: ({})\n    readonly property string day: Qt.formatDate(now, \"yyyy-MM-dd\")\n    readonly property bool interactive: !context.preview && !services.preview && !services.safeMode && context.presented !== false\n    readonly property var tasks: [settings.task1, settings.task2, settings.task3, settings.task4]\n        .map((value, i) => ({ index: i, label: String(value || \"\").slice(0, 32).trim() }))\n        .filter(task => task.label)\n    readonly property int done: tasks.filter(task => marked[task.index] === task.label).length\n    onDayChanged: marked = ({})\n    onTasksChanged: marked = ({})\n\n    function toggle(task) {\n        if (!interactive)\n            return\n        now = new Date()\n        const next = Object.assign({}, marked)\n        next[task.index] = marked[task.index] === task.label ? \"\" : task.label\n        marked = next\n    }\n\n    Timer {\n        running: root.visible && root.interactive\n        interval: Math.max(100, Math.min(60000, new Date(root.now.getFullYear(), root.now.getMonth(), root.now.getDate() + 1).getTime() - root.now.getTime()))\n        repeat: true\n        triggeredOnStart: true\n        onTriggered: root.now = new Date()\n    }\n\n    Column {\n        id: content\n        width: parent.width\n        spacing: Metrics.space1\n        Item {\n            width: parent.width\n            height: Math.max(dateLabel.implicitHeight, progress.implicitHeight) + Metrics.space1\n            PentadText {\n                id: dateLabel\n                width: Math.max(0, parent.width - progress.width - Metrics.space2)\n                text: Qt.formatDate(root.now, \"ddd, MMM d\")\n                role: \"section\"\n                font.weight: Font.DemiBold\n                wrapMode: Text.NoWrap\n                elide: Text.ElideRight\n            }\n            PentadText {\n                id: progress\n                anchors.right: parent.right\n                anchors.verticalCenter: dateLabel.verticalCenter\n                color: Theme.tokens.accent\n                font.weight: Font.DemiBold\n                text: root.services.text(\"{done} / {total}\", { done: root.done, total: root.tasks.length })\n            }\n        }\n        Row {\n            width: parent.width\n            spacing: Metrics.space1\n            Repeater {\n                model: root.tasks.length\n                Rectangle {\n                    required property int index\n                    width: Math.max(0, (root.width + Metrics.space1) / Math.max(1, root.tasks.length) - Metrics.space1)\n                    height: Metrics.space1\n                    radius: height / 2\n                    color: index \u003c root.done ? Theme.tokens.accent : Qt.alpha(Theme.tokens.text, 0.18)\n                }\n            }\n        }\n        Column {\n            width: parent.width\n            Repeater {\n                model: root.tasks\n                PentadListRow {\n                    id: taskRow\n                    required property var modelData\n                    readonly property bool completed: root.marked[modelData.index] === modelData.label\n                    width: root.width\n                    leftPadding: Metrics.space1\n                    rightPadding: Metrics.space1\n                    title: modelData.label\n                    enabled: root.interactive\n                    Accessible.role: Accessible.CheckBox\n                    Accessible.checkable: true\n                    Accessible.checked: completed\n                    onActivated: root.toggle(modelData)\n\n                    Rectangle {\n                        width: Metrics.space4 + Metrics.space1\n                        height: width\n                        radius: Metrics.space1\n                        color: taskRow.completed ? Theme.tokens.accent : \"transparent\"\n                        border.width: Metrics.focusRing\n                        border.color: taskRow.completed ? Theme.tokens.accent : Theme.tokens.textMuted\n                        PentadText {\n                            anchors.centerIn: parent\n                            visible: taskRow.completed\n                            text: \"✓\"\n                            font.weight: Font.Bold\n                            color: Theme.tokens.onAccent\n                            Accessible.ignored: true\n                        }\n                    }\n                }\n            }\n        }\n        PentadText {\n            width: parent.width\n            visible: !root.tasks.length\n            color: Theme.tokens.textMuted\n            text: root.services.text(\"Add a task in settings.\")\n        }\n    }\n}\n","german":null,"sha256":"fe963444ea24432c7ce80eecd26c3a2150073898c7a4ab33d146d7806ead732c"},"countdown":{"manifest":{"id":"catalog.countdown","name":"Event Countdown","version":"1.0.0","apiVersion":1,"entry":"View.qml","allowedSlots":["sidebar-left","sidebar-right"],"pentads":["left-menu","right-menu"],"defaults":{"event":"New Year","eventDate":"","eventTime":"00:00"},"settingsFields":[{"key":"event","label":"Event name","kind":"text"},{"key":"eventDate","label":"Date","kind":"text","help":"Use YYYY-MM-DD or leave blank for the next January 1."},{"key":"eventTime","label":"Local time","kind":"text","help":"Use 24-hour time, HH:MM."}]},"qml":"pragma ComponentBehavior: Bound\nimport QtQuick\nimport qs.components\nimport qs.theme\n\nItem {\n    id: root\n    required property string instanceId\n    required property var context\n    required property var settings\n    required property var services\n    required property var controller\n    implicitWidth: Metrics.space6 * 8\n    implicitHeight: content.implicitHeight\n\n    property date now: new Date()\n    readonly property double target: eventStamp(settings.eventDate, settings.eventTime, now.getFullYear())\n    readonly property bool valid: Number.isFinite(target)\n    readonly property int days: Math.floor(remaining / 86400)\n    readonly property double remaining: valid ? Math.max(0, Math.ceil((target - now.getTime()) / 1000)) : 0\n    readonly property string title: String(settings.event || \"\").slice(0, 32).trim() || services.text(\"Event\")\n\n    // Reject invalid civil dates and local times skipped by the daylight-saving transition.\n    function eventStamp(date, time, year) {\n        if (!date)\n            date = String(year + 1) + \"-01-01\"\n        if (date.length !== 10 || time.length !== 5 || !/^[1-9]\\d{3}-\\d{2}-\\d{2}$/.test(date) || !/^\\d{2}:\\d{2}$/.test(time))\n            return NaN\n        const [y, m, d] = date.split(\"-\").map(Number)\n        const [h, min] = time.split(\":\").map(Number)\n        const t = new Date(y, m - 1, d, h, min)\n        return t.getFullYear() === y && t.getMonth() === m - 1 && t.getDate() === d\n            && t.getHours() === h && t.getMinutes() === min ? t.getTime() : NaN\n    }\n\n    function clock(seconds) {\n        return [Math.floor(seconds / 3600) % 24, Math.floor(seconds / 60) % 60, seconds % 60]\n            .map(n => String(n).padStart(2, \"0\")).join(\":\")\n    }\n\n    Timer {\n        running: root.visible && root.context.presented !== false && !root.context.preview && !root.services.preview\n        interval: 1000\n        repeat: true\n        triggeredOnStart: true\n        onTriggered: root.now = new Date()\n    }\n\n    Column {\n        id: content\n        width: parent.width\n        spacing: Metrics.space3\n        PentadText {\n            width: parent.width\n            text: root.title\n            textFormat: Text.PlainText\n            role: \"section\"\n            font.weight: Font.DemiBold\n            elide: Text.ElideRight\n            wrapMode: Text.NoWrap\n        }\n        Item {\n            width: parent.width\n            height: Math.max(stub.height, digits.height)\n            visible: root.valid\n            Column {\n                id: digits\n                width: Math.max(0, parent.width - stub.width - Metrics.space5)\n                anchors.verticalCenter: parent.verticalCenter\n                PentadText {\n                    width: parent.width\n                    text: !root.remaining ? root.services.text(\"Reached\") :\n                        root.days ? root.services.plural(root.days, \"{count} day\", \"{count} days\") : root.clock(root.remaining)\n                    role: \"display\"\n                    font.weight: Font.DemiBold\n                    wrapMode: Text.NoWrap\n                    fontSizeMode: Text.HorizontalFit\n                    minimumPixelSize: Metrics.textCaption\n                    elide: Text.ElideRight\n                }\n                PentadText {\n                    width: parent.width\n                    visible: root.remaining > 0\n                    text: root.days ? root.clock(root.remaining) : root.services.text(\"Time left\")\n                    color: Theme.tokens.accent\n                    font.weight: Font.Medium\n                    font.letterSpacing: 1\n                    wrapMode: Text.NoWrap\n                    elide: Text.ElideRight\n                }\n            }\n            Column {\n                anchors.right: stub.left\n                anchors.rightMargin: Metrics.space3\n                anchors.verticalCenter: parent.verticalCenter\n                spacing: Metrics.space1\n                Repeater {\n                    model: 10\n                    Rectangle {\n                        width: 2; height: 2; radius: 1\n                        color: Theme.tokens.textMuted\n                    }\n                }\n            }\n            Rectangle {\n                id: stub\n                anchors.right: parent.right\n                anchors.verticalCenter: parent.verticalCenter\n                width: Metrics.space6 * 2\n                height: Metrics.space6 * 2\n                radius: Metrics.radiusMedium\n                color: Theme.tokens.accent\n                Column {\n                    anchors.centerIn: parent\n                    width: parent.width - Metrics.space2\n                    PentadText {\n                        width: parent.width\n                        text: root.valid ? Qt.formatDate(new Date(root.target), \"MMM\").toUpperCase() : \"\"\n                        horizontalAlignment: Text.AlignHCenter\n                        font.letterSpacing: 1\n                        elide: Text.ElideRight\n                        wrapMode: Text.NoWrap\n                        role: \"caption\"\n                        color: Theme.tokens.onAccent\n                    }\n                    PentadText {\n                        anchors.horizontalCenter: parent.horizontalCenter\n                        text: root.valid ? Qt.formatDate(new Date(root.target), \"dd\") : \"\"\n                        role: \"title\"\n                        font.weight: Font.Bold\n                        color: Theme.tokens.onAccent\n                    }\n                }\n            }\n        }\n        PentadText {\n            width: parent.width\n            visible: !root.valid\n            color: Theme.tokens.textMuted\n            text: root.services.text(\"Enter a valid local date and time.\")\n        }\n    }\n}\n","german":null,"sha256":"7cf0209c72da62332180ef1083e7096483f59b97c3e7c236b198f2d739918174"},"links":{"manifest":{"id":"catalog.links","name":"Quick Links","version":"1.0.0","apiVersion":1,"entry":"View.qml","allowedSlots":["sidebar-left","sidebar-right"],"pentads":["left-menu","right-menu"],"defaults":{"url1":"https://github.com/maxxxbond/pentad","url2":"https://pentad.mbxnd.com/docs/","url3":"https://wiki.archlinux.org/title/Hyprland"},"settingsFields":[{"key":"url1","label":"First link","kind":"text","help":"Use a public HTTPS address without credentials or a port. Blank links are hidden."},{"key":"url2","label":"Second link","kind":"text"},{"key":"url3","label":"Third link","kind":"text"}]},"qml":"pragma ComponentBehavior: Bound\nimport QtQuick\nimport qs.components\nimport qs.theme\n\nItem {\n    id: root\n    required property string instanceId\n    required property var context\n    required property var settings\n    required property var services\n    required property var controller\n    implicitWidth: Metrics.space6 * 8\n    implicitHeight: content.implicitHeight\n    readonly property bool interactive: !context.preview && !services.preview && !services.safeMode && context.presented !== false\n    readonly property var entries: [settings.url1, settings.url2, settings.url3].filter(value => value).map(destination)\n    property bool failed: false\n    onEntriesChanged: failed = false\n\n    // Local settings can change after installation, so check again here.\n    // No ports, credentials, numeric hosts, local files or alternate schemes.\n    function destination(value) {\n        if (typeof value !== \"string\" || value.length > 200 || /[^\\x21-\\x7e]/.test(value))\n            return null\n        const parts = /^https:\\/\\/([a-z0-9.-]+)([/?#][a-zA-Z0-9._~/?#=+&%-]*)?$/.exec(value)\n        if (!parts || parts[1].length > 63 || !/\\.[a-z]{2,24}$/.test(parts[1])\n            || /\\.(localhost|local|internal)$/.test(parts[1]) || /%(?![\\da-fA-F]{2})/.test(value))\n            return null\n        if (!parts[1].split(\".\").every(label => /^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$/.test(label) && !label.startsWith(\"xn--\")))\n            return null\n        return { url: value, host: parts[1], path: parts[2] || \"/\" }\n    }\n\n    function launch(entry) {\n        if (!interactive || !entry || !destination(entry.url))\n            return\n        failed = !Qt.openUrlExternally(entry.url)\n    }\n\n    Column {\n        id: content\n        width: parent.width\n        spacing: Metrics.space1\n        Repeater {\n            model: root.entries\n            PentadListRow {\n                id: bookmark\n                required property var modelData\n                required property int index\n                width: root.width\n                leftPadding: Metrics.space1\n                rightPadding: Metrics.space1\n                title: modelData ? modelData.host : root.services.text(\"Check this link\")\n                subtitle: modelData ? modelData.path : root.services.text(\"Use an HTTPS address.\")\n                enabled: root.interactive && !!modelData\n                Accessible.description: modelData ? modelData.url : subtitle\n                onActivated: root.launch(modelData)\n\n                Rectangle {\n                    width: Metrics.controlSmall\n                    height: width\n                    radius: Metrics.radiusMedium\n                    color: bookmark.index === 0 ? Theme.tokens.accent : Qt.alpha(Theme.tokens.accent, 0.18)\n                    PentadText {\n                        anchors.centerIn: parent\n                        text: bookmark.modelData ? \"↗\" : \"!\"\n                        color: bookmark.index === 0 ? Theme.tokens.onAccent : Theme.tokens.accent\n                        role: \"section\"\n                        Accessible.ignored: true\n                    }\n                }\n            }\n        }\n        PentadText {\n            width: parent.width\n            visible: !root.entries.length || root.failed\n            text: root.failed ? root.services.text(\"Could not open this link.\") : root.services.text(\"Add an HTTPS address in settings.\")\n            color: Theme.tokens.textMuted\n        }\n    }\n}\n","german":null,"sha256":"4e6df92bfaa4487a60330423eced4fc28c27fdc8daebf6c1d026861754027949"}},"license":"                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. \u003chttps://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\n  The licenses for most software and other practical works are designed\nto take away your freedom to share and change the works.  By contrast,\nthe GNU General Public License is intended to guarantee your freedom to\nshare and change all versions of a program--to make sure it remains free\nsoftware for all its users.  We, the Free Software Foundation, use the\nGNU General Public License for most of our software; it applies also to\nany other work released this way by its authors.  You can apply it to\nyour programs, too.\n\n  When we speak of free software, we are referring to freedom, not\nprice.  Our General Public Licenses are designed to make sure that you\nhave the freedom to distribute copies of free software (and charge for\nthem if you wish), that you receive source code or can get it if you\nwant it, that you can change the software or use pieces of it in new\nfree programs, and that you know you can do these things.\n\n  To protect your rights, we need to prevent others from denying you\nthese rights or asking you to surrender the rights.  Therefore, you have\ncertain responsibilities if you distribute copies of the software, or if\nyou modify it: responsibilities to respect the freedom of others.\n\n  For example, if you distribute copies of such a program, whether\ngratis or for a fee, you must pass on to the recipients the same\nfreedoms that you received.  You must make sure that they, too, receive\nor can get the source code.  And you must show them these terms so they\nknow their rights.\n\n  Developers that use the GNU GPL protect your rights with two steps:\n(1) assert copyright on the software, and (2) offer you this License\ngiving you legal permission to copy, distribute and/or modify it.\n\n  For the developers' and authors' protection, the GPL clearly explains\nthat there is no warranty for this free software.  For both users' and\nauthors' sake, the GPL requires that modified versions be marked as\nchanged, so that their problems will not be attributed erroneously to\nauthors of previous versions.\n\n  Some devices are designed to deny users access to install or run\nmodified versions of the software inside them, although the manufacturer\ncan do so.  This is fundamentally incompatible with the aim of\nprotecting users' freedom to change the software.  The systematic\npattern of such abuse occurs in the area of products for individuals to\nuse, which is precisely where it is most unacceptable.  Therefore, we\nhave designed this version of the GPL to prohibit the practice for those\nproducts.  If such problems arise substantially in other domains, we\nstand ready to extend this provision to those domains in future versions\nof the GPL, as needed to protect the freedom of users.\n\n  Finally, every program is threatened constantly by software patents.\nStates should not allow patents to restrict development and use of\nsoftware on general-purpose computers, but in those that do, we wish to\navoid the special danger that patents applied to a free program could\nmake it effectively proprietary.  To prevent this, the GPL assures that\npatents cannot be used to render the program non-free.\n\n  The precise terms and conditions for copying, distribution and\nmodification follow.\n\n                       TERMS AND CONDITIONS\n\n  0. Definitions.\n\n  \"This License\" refers to version 3 of the GNU General Public License.\n\n  \"Copyright\" also means copyright-like laws that apply to other kinds of\nworks, such as semiconductor masks.\n\n  \"The Program\" refers to any copyrightable work licensed under this\nLicense.  Each licensee is addressed as \"you\".  \"Licensees\" and\n\"recipients\" may be individuals or organizations.\n\n  To \"modify\" a work means to copy from or adapt all or part of the work\nin a fashion requiring copyright permission, other than the making of an\nexact copy.  The resulting work is called a \"modified version\" of the\nearlier work or a work \"based on\" the earlier work.\n\n  A \"covered work\" means either the unmodified Program or a work based\non the Program.\n\n  To \"propagate\" a work means to do anything with it that, without\npermission, would make you directly or secondarily liable for\ninfringement under applicable copyright law, except executing it on a\ncomputer or modifying a private copy.  Propagation includes copying,\ndistribution (with or without modification), making available to the\npublic, and in some countries other activities as well.\n\n  To \"convey\" a work means any kind of propagation that enables other\nparties to make or receive copies.  Mere interaction with a user through\na computer network, with no transfer of a copy, is not conveying.\n\n  An interactive user interface displays \"Appropriate Legal Notices\"\nto the extent that it includes a convenient and prominently visible\nfeature that (1) displays an appropriate copyright notice, and (2)\ntells the user that there is no warranty for the work (except to the\nextent that warranties are provided), that licensees may convey the\nwork under this License, and how to view a copy of this License.  If\nthe interface presents a list of user commands or options, such as a\nmenu, a prominent item in the list meets this criterion.\n\n  1. Source Code.\n\n  The \"source code\" for a work means the preferred form of the work\nfor making modifications to it.  \"Object code\" means any non-source\nform of a work.\n\n  A \"Standard Interface\" means an interface that either is an official\nstandard defined by a recognized standards body, or, in the case of\ninterfaces specified for a particular programming language, one that\nis widely used among developers working in that language.\n\n  The \"System Libraries\" of an executable work include anything, other\nthan the work as a whole, that (a) is included in the normal form of\npackaging a Major Component, but which is not part of that Major\nComponent, and (b) serves only to enable use of the work with that\nMajor Component, or to implement a Standard Interface for which an\nimplementation is available to the public in source code form.  A\n\"Major Component\", in this context, means a major essential component\n(kernel, window system, and so on) of the specific operating system\n(if any) on which the executable work runs, or a compiler used to\nproduce the work, or an object code interpreter used to run it.\n\n  The \"Corresponding Source\" for a work in object code form means all\nthe source code needed to generate, install, and (for an executable\nwork) run the object code and to modify the work, including scripts to\ncontrol those activities.  However, it does not include the work's\nSystem Libraries, or general-purpose tools or generally available free\nprograms which are used unmodified in performing those activities but\nwhich are not part of the work.  For example, Corresponding Source\nincludes interface definition files associated with source files for\nthe work, and the source code for shared libraries and dynamically\nlinked subprograms that the work is specifically designed to require,\nsuch as by intimate data communication or control flow between those\nsubprograms and other parts of the work.\n\n  The Corresponding Source need not include anything that users\ncan regenerate automatically from other parts of the Corresponding\nSource.\n\n  The Corresponding Source for a work in source code form is that\nsame work.\n\n  2. Basic Permissions.\n\n  All rights granted under this License are granted for the term of\ncopyright on the Program, and are irrevocable provided the stated\nconditions are met.  This License explicitly affirms your unlimited\npermission to run the unmodified Program.  The output from running a\ncovered work is covered by this License only if the output, given its\ncontent, constitutes a covered work.  This License acknowledges your\nrights of fair use or other equivalent, as provided by copyright law.\n\n  You may make, run and propagate covered works that you do not\nconvey, without conditions so long as your license otherwise remains\nin force.  You may convey covered works to others for the sole purpose\nof having them make modifications exclusively for you, or provide you\nwith facilities for running those works, provided that you comply with\nthe terms of this License in conveying all material for which you do\nnot control copyright.  Those thus making or running the covered works\nfor you must do so exclusively on your behalf, under your direction\nand control, on terms that prohibit them from making any copies of\nyour copyrighted material outside their relationship with you.\n\n  Conveying under any other circumstances is permitted solely under\nthe conditions stated below.  Sublicensing is not allowed; section 10\nmakes it unnecessary.\n\n  3. Protecting Users' Legal Rights From Anti-Circumvention Law.\n\n  No covered work shall be deemed part of an effective technological\nmeasure under any applicable law fulfilling obligations under article\n11 of the WIPO copyright treaty adopted on 20 December 1996, or\nsimilar laws prohibiting or restricting circumvention of such\nmeasures.\n\n  When you convey a covered work, you waive any legal power to forbid\ncircumvention of technological measures to the extent such circumvention\nis effected by exercising rights under this License with respect to\nthe covered work, and you disclaim any intention to limit operation or\nmodification of the work as a means of enforcing, against the work's\nusers, your or third parties' legal rights to forbid circumvention of\ntechnological measures.\n\n  4. Conveying Verbatim Copies.\n\n  You may convey verbatim copies of the Program's source code as you\nreceive it, in any medium, provided that you conspicuously and\nappropriately publish on each copy an appropriate copyright notice;\nkeep intact all notices stating that this License and any\nnon-permissive terms added in accord with section 7 apply to the code;\nkeep intact all notices of the absence of any warranty; and give all\nrecipients a copy of this License along with the Program.\n\n  You may charge any price or no price for each copy that you convey,\nand you may offer support or warranty protection for a fee.\n\n  5. Conveying Modified Source Versions.\n\n  You may convey a work based on the Program, or the modifications to\nproduce it from the Program, in the form of source code under the\nterms of section 4, provided that you also meet all of these conditions:\n\n    a) The work must carry prominent notices stating that you modified\n    it, and giving a relevant date.\n\n    b) The work must carry prominent notices stating that it is\n    released under this License and any conditions added under section\n    7.  This requirement modifies the requirement in section 4 to\n    \"keep intact all notices\".\n\n    c) You must license the entire work, as a whole, under this\n    License to anyone who comes into possession of a copy.  This\n    License will therefore apply, along with any applicable section 7\n    additional terms, to the whole of the work, and all its parts,\n    regardless of how they are packaged.  This License gives no\n    permission to license the work in any other way, but it does not\n    invalidate such permission if you have separately received it.\n\n    d) If the work has interactive user interfaces, each must display\n    Appropriate Legal Notices; however, if the Program has interactive\n    interfaces that do not display Appropriate Legal Notices, your\n    work need not make them do so.\n\n  A compilation of a covered work with other separate and independent\nworks, which are not by their nature extensions of the covered work,\nand which are not combined with it such as to form a larger program,\nin or on a volume of a storage or distribution medium, is called an\n\"aggregate\" if the compilation and its resulting copyright are not\nused to limit the access or legal rights of the compilation's users\nbeyond what the individual works permit.  Inclusion of a covered work\nin an aggregate does not cause this License to apply to the other\nparts of the aggregate.\n\n  6. Conveying Non-Source Forms.\n\n  You may convey a covered work in object code form under the terms\nof sections 4 and 5, provided that you also convey the\nmachine-readable Corresponding Source under the terms of this License,\nin one of these ways:\n\n    a) Convey the object code in, or embodied in, a physical product\n    (including a physical distribution medium), accompanied by the\n    Corresponding Source fixed on a durable physical medium\n    customarily used for software interchange.\n\n    b) Convey the object code in, or embodied in, a physical product\n    (including a physical distribution medium), accompanied by a\n    written offer, valid for at least three years and valid for as\n    long as you offer spare parts or customer support for that product\n    model, to give anyone who possesses the object code either (1) a\n    copy of the Corresponding Source for all the software in the\n    product that is covered by this License, on a durable physical\n    medium customarily used for software interchange, for a price no\n    more than your reasonable cost of physically performing this\n    conveying of source, or (2) access to copy the\n    Corresponding Source from a network server at no charge.\n\n    c) Convey individual copies of the object code with a copy of the\n    written offer to provide the Corresponding Source.  This\n    alternative is allowed only occasionally and noncommercially, and\n    only if you received the object code with such an offer, in accord\n    with subsection 6b.\n\n    d) Convey the object code by offering access from a designated\n    place (gratis or for a charge), and offer equivalent access to the\n    Corresponding Source in the same way through the same place at no\n    further charge.  You need not require recipients to copy the\n    Corresponding Source along with the object code.  If the place to\n    copy the object code is a network server, the Corresponding Source\n    may be on a different server (operated by you or a third party)\n    that supports equivalent copying facilities, provided you maintain\n    clear directions next to the object code saying where to find the\n    Corresponding Source.  Regardless of what server hosts the\n    Corresponding Source, you remain obligated to ensure that it is\n    available for as long as needed to satisfy these requirements.\n\n    e) Convey the object code using peer-to-peer transmission, provided\n    you inform other peers where the object code and Corresponding\n    Source of the work are being offered to the general public at no\n    charge under subsection 6d.\n\n  A separable portion of the object code, whose source code is excluded\nfrom the Corresponding Source as a System Library, need not be\nincluded in conveying the object code work.\n\n  A \"User Product\" is either (1) a \"consumer product\", which means any\ntangible personal property which is normally used for personal, family,\nor household purposes, or (2) anything designed or sold for incorporation\ninto a dwelling.  In determining whether a product is a consumer product,\ndoubtful cases shall be resolved in favor of coverage.  For a particular\nproduct received by a particular user, \"normally used\" refers to a\ntypical or common use of that class of product, regardless of the status\nof the particular user or of the way in which the particular user\nactually uses, or expects or is expected to use, the product.  A product\nis a consumer product regardless of whether the product has substantial\ncommercial, industrial or non-consumer uses, unless such uses represent\nthe only significant mode of use of the product.\n\n  \"Installation Information\" for a User Product means any methods,\nprocedures, authorization keys, or other information required to install\nand execute modified versions of a covered work in that User Product from\na modified version of its Corresponding Source.  The information must\nsuffice to ensure that the continued functioning of the modified object\ncode is in no case prevented or interfered with solely because\nmodification has been made.\n\n  If you convey an object code work under this section in, or with, or\nspecifically for use in, a User Product, and the conveying occurs as\npart of a transaction in which the right of possession and use of the\nUser Product is transferred to the recipient in perpetuity or for a\nfixed term (regardless of how the transaction is characterized), the\nCorresponding Source conveyed under this section must be accompanied\nby the Installation Information.  But this requirement does not apply\nif neither you nor any third party retains the ability to install\nmodified object code on the User Product (for example, the work has\nbeen installed in ROM).\n\n  The requirement to provide Installation Information does not include a\nrequirement to continue to provide support service, warranty, or updates\nfor a work that has been modified or installed by the recipient, or for\nthe User Product in which it has been modified or installed.  Access to a\nnetwork may be denied when the modification itself materially and\nadversely affects the operation of the network or violates the rules and\nprotocols for communication across the network.\n\n  Corresponding Source conveyed, and Installation Information provided,\nin accord with this section must be in a format that is publicly\ndocumented (and with an implementation available to the public in\nsource code form), and must require no special password or key for\nunpacking, reading or copying.\n\n  7. Additional Terms.\n\n  \"Additional permissions\" are terms that supplement the terms of this\nLicense by making exceptions from one or more of its conditions.\nAdditional permissions that are applicable to the entire Program shall\nbe treated as though they were included in this License, to the extent\nthat they are valid under applicable law.  If additional permissions\napply only to part of the Program, that part may be used separately\nunder those permissions, but the entire Program remains governed by\nthis License without regard to the additional permissions.\n\n  When you convey a copy of a covered work, you may at your option\nremove any additional permissions from that copy, or from any part of\nit.  (Additional permissions may be written to require their own\nremoval in certain cases when you modify the work.)  You may place\nadditional permissions on material, added by you to a covered work,\nfor which you have or can give appropriate copyright permission.\n\n  Notwithstanding any other provision of this License, for material you\nadd to a covered work, you may (if authorized by the copyright holders of\nthat material) supplement the terms of this License with terms:\n\n    a) Disclaiming warranty or limiting liability differently from the\n    terms of sections 15 and 16 of this License; or\n\n    b) Requiring preservation of specified reasonable legal notices or\n    author attributions in that material or in the Appropriate Legal\n    Notices displayed by works containing it; or\n\n    c) Prohibiting misrepresentation of the origin of that material, or\n    requiring that modified versions of such material be marked in\n    reasonable ways as different from the original version; or\n\n    d) Limiting the use for publicity purposes of names of licensors or\n    authors of the material; or\n\n    e) Declining to grant rights under trademark law for use of some\n    trade names, trademarks, or service marks; or\n\n    f) Requiring indemnification of licensors and authors of that\n    material by anyone who conveys the material (or modified versions of\n    it) with contractual assumptions of liability to the recipient, for\n    any liability that these contractual assumptions directly impose on\n    those licensors and authors.\n\n  All other non-permissive additional terms are considered \"further\nrestrictions\" within the meaning of section 10.  If the Program as you\nreceived it, or any part of it, contains a notice stating that it is\ngoverned by this License along with a term that is a further\nrestriction, you may remove that term.  If a license document contains\na further restriction but permits relicensing or conveying under this\nLicense, you may add to a covered work material governed by the terms\nof that license document, provided that the further restriction does\nnot survive such relicensing or conveying.\n\n  If you add terms to a covered work in accord with this section, you\nmust place, in the relevant source files, a statement of the\nadditional terms that apply to those files, or a notice indicating\nwhere to find the applicable terms.\n\n  Additional terms, permissive or non-permissive, may be stated in the\nform of a separately written license, or stated as exceptions;\nthe above requirements apply either way.\n\n  8. Termination.\n\n  You may not propagate or modify a covered work except as expressly\nprovided under this License.  Any attempt otherwise to propagate or\nmodify it is void, and will automatically terminate your rights under\nthis License (including any patent licenses granted under the third\nparagraph of section 11).\n\n  However, if you cease all violation of this License, then your\nlicense from a particular copyright holder is reinstated (a)\nprovisionally, unless and until the copyright holder explicitly and\nfinally terminates your license, and (b) permanently, if the copyright\nholder fails to notify you of the violation by some reasonable means\nprior to 60 days after the cessation.\n\n  Moreover, your license from a particular copyright holder is\nreinstated permanently if the copyright holder notifies you of the\nviolation by some reasonable means, this is the first time you have\nreceived notice of violation of this License (for any work) from that\ncopyright holder, and you cure the violation prior to 30 days after\nyour receipt of the notice.\n\n  Termination of your rights under this section does not terminate the\nlicenses of parties who have received copies or rights from you under\nthis License.  If your rights have been terminated and not permanently\nreinstated, you do not qualify to receive new licenses for the same\nmaterial under section 10.\n\n  9. Acceptance Not Required for Having Copies.\n\n  You are not required to accept this License in order to receive or\nrun a copy of the Program.  Ancillary propagation of a covered work\noccurring solely as a consequence of using peer-to-peer transmission\nto receive a copy likewise does not require acceptance.  However,\nnothing other than this License grants you permission to propagate or\nmodify any covered work.  These actions infringe copyright if you do\nnot accept this License.  Therefore, by modifying or propagating a\ncovered work, you indicate your acceptance of this License to do so.\n\n  10. Automatic Licensing of Downstream Recipients.\n\n  Each time you convey a covered work, the recipient automatically\nreceives a license from the original licensors, to run, modify and\npropagate that work, subject to this License.  You are not responsible\nfor enforcing compliance by third parties with this License.\n\n  An \"entity transaction\" is a transaction transferring control of an\norganization, or substantially all assets of one, or subdividing an\norganization, or merging organizations.  If propagation of a covered\nwork results from an entity transaction, each party to that\ntransaction who receives a copy of the work also receives whatever\nlicenses to the work the party's predecessor in interest had or could\ngive under the previous paragraph, plus a right to possession of the\nCorresponding Source of the work from the predecessor in interest, if\nthe predecessor has it or can get it with reasonable efforts.\n\n  You may not impose any further restrictions on the exercise of the\nrights granted or affirmed under this License.  For example, you may\nnot impose a license fee, royalty, or other charge for exercise of\nrights granted under this License, and you may not initiate litigation\n(including a cross-claim or counterclaim in a lawsuit) alleging that\nany patent claim is infringed by making, using, selling, offering for\nsale, or importing the Program or any portion of it.\n\n  11. Patents.\n\n  A \"contributor\" is a copyright holder who authorizes use under this\nLicense of the Program or a work on which the Program is based.  The\nwork thus licensed is called the contributor's \"contributor version\".\n\n  A contributor's \"essential patent claims\" are all patent claims\nowned or controlled by the contributor, whether already acquired or\nhereafter acquired, that would be infringed by some manner, permitted\nby this License, of making, using, or selling its contributor version,\nbut do not include claims that would be infringed only as a\nconsequence of further modification of the contributor version.  For\npurposes of this definition, \"control\" includes the right to grant\npatent sublicenses in a manner consistent with the requirements of\nthis License.\n\n  Each contributor grants you a non-exclusive, worldwide, royalty-free\npatent license under the contributor's essential patent claims, to\nmake, use, sell, offer for sale, import and otherwise run, modify and\npropagate the contents of its contributor version.\n\n  In the following three paragraphs, a \"patent license\" is any express\nagreement or commitment, however denominated, not to enforce a patent\n(such as an express permission to practice a patent or covenant not to\nsue for patent infringement).  To \"grant\" such a patent license to a\nparty means to make such an agreement or commitment not to enforce a\npatent against the party.\n\n  If you convey a covered work, knowingly relying on a patent license,\nand the Corresponding Source of the work is not available for anyone\nto copy, free of charge and under the terms of this License, through a\npublicly available network server or other readily accessible means,\nthen you must either (1) cause the Corresponding Source to be so\navailable, or (2) arrange to deprive yourself of the benefit of the\npatent license for this particular work, or (3) arrange, in a manner\nconsistent with the requirements of this License, to extend the patent\nlicense to downstream recipients.  \"Knowingly relying\" means you have\nactual knowledge that, but for the patent license, your conveying the\ncovered work in a country, or your recipient's use of the covered work\nin a country, would infringe one or more identifiable patents in that\ncountry that you have reason to believe are valid.\n\n  If, pursuant to or in connection with a single transaction or\narrangement, you convey, or propagate by procuring conveyance of, a\ncovered work, and grant a patent license to some of the parties\nreceiving the covered work authorizing them to use, propagate, modify\nor convey a specific copy of the covered work, then the patent license\nyou grant is automatically extended to all recipients of the covered\nwork and works based on it.\n\n  A patent license is \"discriminatory\" if it does not include within\nthe scope of its coverage, prohibits the exercise of, or is\nconditioned on the non-exercise of one or more of the rights that are\nspecifically granted under this License.  You may not convey a covered\nwork if you are a party to an arrangement with a third party that is\nin the business of distributing software, under which you make payment\nto the third party based on the extent of your activity of conveying\nthe work, and under which the third party grants, to any of the\nparties who would receive the covered work from you, a discriminatory\npatent license (a) in connection with copies of the covered work\nconveyed by you (or copies made from those copies), or (b) primarily\nfor and in connection with specific products or compilations that\ncontain the covered work, unless you entered into that arrangement,\nor that patent license was granted, prior to 28 March 2007.\n\n  Nothing in this License shall be construed as excluding or limiting\nany implied license or other defenses to infringement that may\notherwise be available to you under applicable patent law.\n\n  12. No Surrender of Others' Freedom.\n\n  If conditions are imposed on you (whether by court order, agreement or\notherwise) that contradict the conditions of this License, they do not\nexcuse you from the conditions of this License.  If you cannot convey a\ncovered work so as to satisfy simultaneously your obligations under this\nLicense and any other pertinent obligations, then as a consequence you may\nnot convey it at all.  For example, if you agree to terms that obligate you\nto collect a royalty for further conveying from those to whom you convey\nthe Program, the only way you could satisfy both those terms and this\nLicense would be to refrain entirely from conveying the Program.\n\n  13. Use with the GNU Affero General Public License.\n\n  Notwithstanding any other provision of this License, you have\npermission to link or combine any covered work with a work licensed\nunder version 3 of the GNU Affero General Public License into a single\ncombined work, and to convey the resulting work.  The terms of this\nLicense will continue to apply to the part which is the covered work,\nbut the special requirements of the GNU Affero General Public License,\nsection 13, concerning interaction through a network will apply to the\ncombination as such.\n\n  14. Revised Versions of this License.\n\n  The Free Software Foundation may publish revised and/or new versions of\nthe GNU General Public License from time to time.  Such new versions will\nbe similar in spirit to the present version, but may differ in detail to\naddress new problems or concerns.\n\n  Each version is given a distinguishing version number.  If the\nProgram specifies that a certain numbered version of the GNU General\nPublic License \"or any later version\" applies to it, you have the\noption of following the terms and conditions either of that numbered\nversion or of any later version published by the Free Software\nFoundation.  If the Program does not specify a version number of the\nGNU General Public License, you may choose any version ever published\nby the Free Software Foundation.\n\n  If the Program specifies that a proxy can decide which future\nversions of the GNU General Public License can be used, that proxy's\npublic statement of acceptance of a version permanently authorizes you\nto choose that version for the Program.\n\n  Later license versions may give you additional or different\npermissions.  However, no additional obligations are imposed on any\nauthor or copyright holder as a result of your choosing to follow a\nlater version.\n\n  15. Disclaimer of Warranty.\n\n  THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY\nAPPLICABLE LAW.  EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT\nHOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM \"AS IS\" WITHOUT WARRANTY\nOF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO,\nTHE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR\nPURPOSE.  THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM\nIS WITH YOU.  SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF\nALL NECESSARY SERVICING, REPAIR OR CORRECTION.\n\n  16. Limitation of Liability.\n\n  IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING\nWILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS\nTHE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY\nGENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE\nUSE OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF\nDATA OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD\nPARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS),\nEVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF\nSUCH DAMAGES.\n\n  17. Interpretation of Sections 15 and 16.\n\n  If the disclaimer of warranty and limitation of liability provided\nabove cannot be given local legal effect according to their terms,\nreviewing courts shall apply local law that most closely approximates\nan absolute waiver of all civil liability in connection with the\nProgram, unless a warranty or assumption of liability accompanies a\ncopy of the Program in return for a fee.\n\n                     END OF TERMS AND CONDITIONS\n\n            How to Apply These Terms to Your New Programs\n\n  If you develop a new program, and you want it to be of the greatest\npossible use to the public, the best way to achieve this is to make it\nfree software which everyone can redistribute and change under these terms.\n\n  To do so, attach the following notices to the program.  It is safest\nto attach them to the start of each source file to most effectively\nstate the exclusion of warranty; and each file should have at least\nthe \"copyright\" line and a pointer to where the full notice is found.\n\n    \u003cone line to give the program's name and a brief idea of what it does.>\n    Copyright (C) \u003cyear>  \u003cname of author>\n\n    This program is free software: you can redistribute it and/or modify\n    it under the terms of the GNU General Public License as published by\n    the Free Software Foundation, either version 3 of the License, or\n    (at your option) any later version.\n\n    This program is distributed in the hope that it will be useful,\n    but WITHOUT ANY WARRANTY; without even the implied warranty of\n    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n    GNU General Public License for more details.\n\n    You should have received a copy of the GNU General Public License\n    along with this program.  If not, see \u003chttps://www.gnu.org/licenses/>.\n\nAlso add information on how to contact you by electronic and paper mail.\n\n  If the program does terminal interaction, make it output a short\nnotice like this when it starts in an interactive mode:\n\n    \u003cprogram>  Copyright (C) \u003cyear>  \u003cname of author>\n    This program comes with ABSOLUTELY NO WARRANTY; for details type `show w'.\n    This is free software, and you are welcome to redistribute it\n    under certain conditions; type `show c' for details.\n\nThe hypothetical commands `show w' and `show c' should show the appropriate\nparts of the General Public License.  Of course, your program's commands\nmight be different; for a GUI interface, you would use an \"about box\".\n\n  You should also get your employer (if you work as a programmer) or school,\nif any, to sign a \"copyright disclaimer\" for the program, if necessary.\nFor more information on this, and how to apply and follow the GNU GPL, see\n\u003chttps://www.gnu.org/licenses/>.\n\n  The GNU General Public License does not permit incorporating your program\ninto proprietary programs.  If your program is a subroutine library, you\nmay consider it more useful to permit linking proprietary applications with\nthe library.  If this is what you want to do, use the GNU Lesser General\nPublic License instead of this License.  But first, please read\n\u003chttps://www.gnu.org/licenses/why-not-lgpl.html>.\n","demoRows":[{"slug":"clock","category":"Time & date","summary":"Analog hands and a digital clock in your local time.","version":"1.0.0","template_sha256":"89ebf94d3656176a243eaa4dce73cf2260c5649c380abdf76986ec1d20ee7539","sort_order":10,"published":true},{"slug":"greeting","category":"Personal","summary":"A hello by name and a button to wave back.","version":"1.0.0","template_sha256":"f00de44889e89c029a9d0b0f04d495636a3ece45b11f90ef9bc64cca3c9d5a2b","sort_order":20,"published":true},{"slug":"year","category":"Time & date","summary":"One dot for every percent of the year.","version":"1.0.0","template_sha256":"e552697d363972e713af575f83a955f67ac0963a36d52fcb3e6df124abc00a15","sort_order":30,"published":true},{"slug":"tally","category":"Productivity","summary":"Count a session, one click at a time.","version":"1.0.0","template_sha256":"c34ee6e2a3d26ef732d8cf1f6fcbf3063520fabf9dc3eeb93180ef0ec32baaed","sort_order":40,"published":true},{"slug":"week","category":"Time & date","summary":"Seven days with today in focus.","version":"1.0.0","template_sha256":"f494e3c828b9c018811aaf2aaea270eb55f4759bc1bd15083e0f8a98572948d7","sort_order":50,"published":true},{"slug":"pin","category":"Productivity","summary":"Keep a short reminder in sight.","version":"1.0.0","template_sha256":"a264a45be8fe3a8d669dbefc0a8e90e7927c80f70d9ecdc54650328c5e3d298a","sort_order":60,"published":true},{"slug":"checklist","category":"Productivity","summary":"Tick off up to four tasks. Checks reset at midnight or on reload.","version":"1.0.0","template_sha256":"fe963444ea24432c7ce80eecd26c3a2150073898c7a4ab33d146d7806ead732c","sort_order":70,"published":true},{"slug":"countdown","category":"Time & date","summary":"Count down to a date and time in your time zone.","version":"1.0.0","template_sha256":"7cf0209c72da62332180ef1083e7096483f59b97c3e7c236b198f2d739918174","sort_order":80,"published":true},{"slug":"links","category":"Productivity","summary":"Open up to three HTTPS bookmarks in your browser.","version":"1.0.0","template_sha256":"4e6df92bfaa4487a60330423eced4fc28c27fdc8daebf6c1d026861754027949","sort_order":90,"published":true}]};
+// This file is appended to the build's inline module after catalog.mjs and install.mjs.
+// Rendering is declarative DOM only; neither QML nor settings are evaluated as browser code.
+const $ = selector => document.querySelector(selector);
+function el(tag, cls, text) {
+  const x = document.createElement(tag);
+  if (cls) x.className = cls;
+  if (text !== undefined) x.textContent = text;
+  return x;
+}
+function icon(name) {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  const use = document.createElementNS(svg.namespaceURI, 'use');
+  use.setAttribute('href', '#' + name); svg.setAttribute('aria-hidden', 'true');
+  svg.append(use);
+  return svg;
+}
+function button(text, cls, action) {
+  const x = el('button', cls, text);
+  x.type = 'button'; x.onclick = action; return x;
+}
+
+let widgets = [], section = 'All', savedOnly = false, saved = new Set(), active = null;
+let inspected = null;
+const glyphs = {clock:'clock-glyph', greeting:'greet-glyph', year:'grid', tally:'tally-glyph', week:'week-glyph', pin:'pin-glyph',
+  checklist:'checklist-glyph', countdown:'countdown-glyph', links:'links-glyph'};
+const drafts = new Map(), editor = $('#editor'), help = $('#help');
+const key = 'pentad.catalog.saved.v1';
+try {
+  const data = JSON.parse(localStorage.getItem(key) || '[]');
+  if (Array.isArray(data)) saved = new Set(data.filter(x => Object.hasOwn(bundle.templates, x)));
+} catch { /* Bookmarks still work in this page if storage is unavailable. */ }
+$('.mode').hidden = bundle.config.mode !== 'demo';
+const staticCatalog = bundle.config.mode === 'static';
+if (staticCatalog) {
+  $('#folder-guide').hidden = true;
+  $('#folder-method').hidden = true;
+  if (!bundle.nativeSource) {
+    $('#guide').hidden = true;
+    $('#preview-only').hidden = false;
+  }
+}
+
+$('#guide').onclick = () => help.showModal();
+for (const modal of [editor, help, $('#install-dialog')]) {
+  const close = modal.querySelector('.close');
+  close.onclick = () => modal.close();
+  modal.addEventListener('click', event => {
+    if (event.target !== modal || close.disabled) return;
+    const rect = modal.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) modal.close();
+  });
+}
+
+function updateTab(onlySaved) {
+  savedOnly = onlySaved;
+  $('#favorites').setAttribute('aria-pressed', String(savedOnly));
+  $('#browse').setAttribute('aria-pressed', String(!savedOnly));
+  $('#page-title').textContent = onlySaved ? 'Saved widgets' : 'Widget catalog';
+  $('#page-detail').textContent = onlySaved
+    ? 'Your bookmarked widgets, saved in this browser.'
+    : staticCatalog && !bundle.nativeSource
+      ? 'Browse nine widgets for the left and right side panels. Browser previews are illustrative; installation is not available yet.'
+      : 'Small tools for your Hyprland desktop. Try one in your browser, set its defaults, then install it in Pentad.';
+  section = 'All'; $('#query').value = ''; drawCards();
+}
+$('#browse').onclick = () => updateTab(false);
+$('#favorites').onclick = () => updateTab(true);
+$('#query').oninput = () => drawCards();
+document.addEventListener('keydown', e => {
+  if (e.key === '/' && !editor.open && !help.open && e.target !== $('#query') && !e.altKey && !e.ctrlKey && !e.metaKey) {
+    e.preventDefault(); $('#query').focus();
+  }
+});
+
+function empty(title, detail, action, callback) {
+  $('#cards').replaceChildren();
+  inspect(null);
+  $('#empty').hidden = false;
+  $('#empty h2').textContent = title;
+  $('#empty p').textContent = detail;
+  $('#empty button').textContent = action;
+  $('#empty button').onclick = callback;
+}
+function inspect(widget) {
+  inspected = widget;
+  $('.inspector').hidden = !widget;
+  if (!widget) return;
+  const art = $('#inspector-art');
+  art.className = 'art ' + widget.slug;
+  preview(widget.slug, art, widget.manifest.defaults, null);
+  $('#inspector-title').textContent = widget.manifest.name;
+  $('#inspector-summary').textContent = widget.summary;
+  $('#inspector-category').textContent = widget.category;
+  $('#inspector-version').textContent = widget.manifest.version;
+  $('#inspector-edit').onclick = () => openWidget(widget);
+  document.querySelectorAll('.card').forEach(row => row.classList.toggle('inspected', row.dataset.slug === widget.slug));
+}
+function drawCards() {
+  if (!ready) return;
+  const query = $('#query').value.trim().toLowerCase();
+  const here = widgets.filter(w => !savedOnly || saved.has(w.slug));
+  const results = here.filter(w => (section === 'All' || w.category === section) &&
+    [w.manifest.name, w.category, w.summary, w.slug].join(' ').toLowerCase().includes(query));
+  $('#categories').replaceChildren(...Array.from(new Set(['All', ...widgets.map(w => w.category)])).map(name => {
+    const filter = button(name, 'filter', () => {
+      section = name; drawCards();
+      $('#categories [aria-pressed=true]')?.focus({ preventScroll: true });
+    });
+    filter.setAttribute('aria-pressed', String(section === name));
+    return filter;
+  }));
+  $('#result-count').textContent = results.length + (results.length === 1 ? ' widget' : ' widgets');
+  $('#shelf-title').textContent = section === 'All' ? (savedOnly ? 'Bookmarks' : 'Collection') : section;
+  const count = widgets.filter(w => saved.has(w.slug)).length;
+  $('#saved-count').textContent = count || '';
+  if (!widgets.length) return empty('No published widgets', 'This catalog is empty. Nothing is installed automatically.', 'Refresh', start);
+  if (!here.length) return empty('Save your favorites', 'Use the bookmark on a widget to keep it here in this browser.', 'Browse widgets', () => updateTab(false));
+  if (!results.length) return empty('No matching widgets', 'Try another search or clear the category filter.', 'Clear filters', () => updateTab(savedOnly));
+  $('#empty').hidden = true;
+  $('#cards').replaceChildren(...results.map(w => {
+    const card = el('article', 'card');
+    card.dataset.slug = w.slug;
+    const open = button('', 'open', () => openWidget(w));
+    open.setAttribute('aria-label', 'Customize ' + w.manifest.name);
+    open.onfocus = () => inspect(w);
+    open.onpointerenter = event => { if (event.pointerType === "mouse" && inspected !== w) inspect(w); };
+    const glyph = el('span', 'row-glyph ' + w.slug);
+    glyph.append(icon(glyphs[w.slug]));
+    const title = el('div', 'card-title');
+    title.append(el('h2', '', w.manifest.name));
+    const meta = el('div', 'card-meta', w.category);
+    const body = el('div', 'card-body');
+    body.append(title, el('p', '', w.summary));
+    open.append(glyph, body, meta);
+    const save = button('', 'circle save', () => {
+      if (saved.has(w.slug)) saved.delete(w.slug); else saved.add(w.slug);
+      try { localStorage.setItem(key, JSON.stringify([...saved])); } catch {}
+      if (savedOnly) drawCards();
+      else {
+        updateBookmark();
+        $('#saved-count').textContent = widgets.filter(i => saved.has(i.slug)).length || '';
+      }
+    });
+    function updateBookmark() {
+      save.setAttribute('aria-label', (saved.has(w.slug) ? 'Unsave ' : 'Save ') + w.manifest.name);
+      save.setAttribute('aria-pressed', String(saved.has(w.slug)));
+      save.title = save.getAttribute('aria-label');
+    }
+    updateBookmark(); save.append(icon('bookmark')); card.append(open, save);
+    return card;
+  }));
+  inspect(results.find(w => w.slug === inspected?.slug) ?? results[0]);
+}
+
+function checklistPreview(item, now, values, draft) {
+  const tasks = Object.entries(values).filter(([, label]) => label.trim());
+  const today = now.toDateString();
+  if (draft && draft.day !== today) {
+    draft.day = today;
+    draft.done = new Set();
+  }
+  item.dataset.day = today;
+  const heading = el('div', 'check-heading');
+  const progress = el('b');
+  progress.setAttribute('role', 'status');
+  heading.append(el('strong', '', now.toLocaleDateString('en-US', {weekday:'short', month:'short', day:'numeric'})), progress);
+  const track = el('div', 'track');
+  track.setAttribute('aria-hidden', 'true');
+  item.append(heading, track);
+  function paint() {
+    const count = draft?.done.size || 0;
+    progress.textContent = count + ' / ' + tasks.length;
+    Array.from(track.children).forEach((segment, i) => segment.classList.toggle('filled', i < count));
+  }
+  for (const [key, label] of tasks) {
+    track.append(el('i'));
+    const row = draft ? button('', 'task', () => {
+      if (draft.done.has(key)) draft.done.delete(key); else draft.done.add(key);
+      row.setAttribute('aria-checked', String(draft.done.has(key)));
+      paint();
+    }) : el('div', 'task');
+    const box = el('i');
+    box.append(icon('tick-glyph'));
+    row.append(el('span', '', label.trim()), box);
+    if (draft) {
+      row.setAttribute('role', 'checkbox');
+      row.setAttribute('aria-checked', String(draft.done.has(key)));
+    }
+    item.append(row);
+  }
+  if (!tasks.length) item.append(el('span', 'empty-tool', 'Add a task in settings.'));
+  paint();
+}
+
+function countdownPreview(item, now, values) {
+  const stamp = eventStamp(values.eventDate, values.eventTime, now.getFullYear());
+  item.append(el('strong', 'event-name', values.event.trim() || 'Event'));
+  if (!Number.isFinite(stamp)) {
+    item.append(el('span', 'empty-tool', 'Enter a valid local date and time.'));
+    return;
+  }
+  const remaining = Math.max(0, Math.ceil((stamp - now.getTime()) / 1000));
+  const days = Math.floor(remaining / 86400);
+  const clock = [Math.floor(remaining / 3600) % 24, Math.floor(remaining / 60) % 60, remaining % 60]
+    .map(n => String(n).padStart(2, '0')).join(':');
+  const ticket = el('div', 'ticket');
+  const digits = el('div', 'digits');
+  digits.setAttribute('role', 'timer');
+  const number = !remaining ? 'Reached' : days ? days + (days === 1 ? ' day' : ' days') : clock;
+  digits.append(el('strong', number.length > 8 ? 'long' : '', number));
+  if (remaining) digits.append(el('span', '', days ? clock : 'Time left'));
+  const date = new Date(stamp);
+  const stub = el('time', 'stub');
+  stub.dateTime = date.toISOString();
+  stub.title = date.toLocaleString();
+  stub.append(el('small', '', date.toLocaleDateString('en-US', {month:'short'})), el('b', '', String(date.getDate()).padStart(2, '0')));
+  ticket.append(digits, stub);
+  item.append(ticket);
+}
+
+function linksPreview(item, values, draft) {
+  // The catalog never navigates on render. The editor reveals the exact
+  // destination first; visiting it is a separate explicit action.
+  const detail = el('div', 'address');
+  detail.hidden = true;
+  const entries = Object.values(values).filter(Boolean).map(destination);
+  if (!entries.length) item.append(el('span', 'empty-tool', 'Add an HTTPS address in settings.'));
+  for (const entry of entries) {
+    const row = draft && entry ? button('', 'bookmark-row', () => {
+      const wasOpen = row.getAttribute('aria-expanded') === 'true';
+      for (const other of item.querySelectorAll('button')) other.setAttribute('aria-expanded', 'false');
+      detail.replaceChildren();
+      detail.hidden = wasOpen;
+      if (wasOpen) return;
+      row.setAttribute('aria-expanded', 'true');
+      const link = el('a', '', 'Open in new tab');
+      link.href = entry.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      detail.append(el('span', '', entry.url), link);
+      row.after(detail);
+    }) : el('div', 'bookmark-row');
+    const label = el('div');
+    label.append(el('b', '', entry ? entry.host : 'Check this link'), el('span', '', entry ? entry.path : 'Use an HTTPS address.'));
+    const arrow = el('i');
+    if (entry) arrow.append(icon('go')); else arrow.textContent = '!';
+    row.append(label, arrow);
+    if (entry && draft) {
+      row.title = entry.url;
+      row.setAttribute('aria-expanded', 'false');
+    }
+    item.append(row);
+  }
+}
+
+function preview(slug, container, values, draft) {
+  const now = new Date();
+  const item = el('div', 'device');
+  const action = (text, fn) => draft ? button(text, 'mini', () => {
+    fn(); preview(slug, container, values, draft);
+  }) : el('span', 'mini', text);
+  if (slug === 'clock') {
+    const face = el('div', 'dial');
+    const ns = 'http://www.w3.org/2000/svg';
+    const dial = document.createElementNS(ns, 'svg');
+    dial.setAttribute('viewBox', '0 0 100 100');
+    const line = (deg, end, size, cls) => {
+      const l = document.createElementNS(ns, 'line');
+      for (const [k,v] of Object.entries({x1:50,x2:50,y1:cls === 'tick' ? 8 : 50, y2:end,
+        'stroke-width':size, 'class':cls, transform:'rotate(' + deg + ' 50 50)'})) l.setAttribute(k, v);
+      dial.append(l);
+    };
+    for(let i=0; i<12; i++) line(i*30, 13, 2.5, 'tick');
+    line(now.getHours()*30 + now.getMinutes()/2, 29, 5, 'hour');
+    line(now.getMinutes()*6, 19, 3.5, 'minute');
+    face.append(dial);
+    const info = el('div', 'clock-info');
+    const hours = values.use24Hour ? String(now.getHours()).padStart(2, '0') : now.getHours()%12 || 12;
+    const digits = el('strong','', hours + ':' + String(now.getMinutes()).padStart(2, '0'));
+    if (!values.use24Hour) digits.append(el('small', '', now.getHours() >= 12 ? ' PM' : ' AM'));
+    info.append(digits);
+    if (values.showDate) info.append(el('span', '', now.toLocaleDateString('en-US', {weekday:'short', month:'short', day:'numeric'})));
+    item.append(face, info);
+  } else if (slug === 'greeting') {
+    const info = el('div');
+    info.append(el('strong', '', values.name ? 'Hello, ' + values.name : 'Hello'));
+    const times = draft?.taps || 0;
+    if (values.showCount) info.append(el('span', '', times === 0 ? 'No waves yet' : times + (times === 1 ? ' wave' : ' waves')));
+    const wave = action('Wave', () => draft.taps++);
+    wave.prepend(icon('wave'));
+    item.append(info, wave);
+  } else if (slug === 'year') {
+    const year = now.getFullYear(), start = new Date(year, 0, 1).getTime();
+    const passed = Math.floor(100 * (now.getTime() - start) / (new Date(year + 1, 0, 1).getTime() - start));
+    const amount = values.showRemaining ? 100 - passed : passed;
+    const dots = el('div', 'matrix');
+    for(let i=0; i<100; i++) dots.append(el('i', i < amount ? 'lit' : ''));
+    const info = el('div');
+    if (values.showYear) info.append(el('span', '', year));
+    info.append(el('strong', '', amount + '%'), el('span', '', values.showRemaining ? 'Remaining' : 'Elapsed'));
+    item.append(dots, info);
+  } else if (slug === 'tally') {
+    const heading = el('div');
+    heading.append(el('span', '', values.label), el('strong', '', draft?.taps || 0));
+    const actions = el('div', 'tally-controls');
+    actions.append(action('Add ' + values.step, () => { if (draft.taps <= 2147483647 - values.step) draft.taps += values.step; }),
+      action('Reset', () => draft.taps = 0));
+    item.append(heading, actions);
+  } else if (slug === 'week') {
+    if (values.showMonth) item.append(el('strong','',now.toLocaleDateString('en-US',{month:'long',year:'numeric'})));
+    const dates = el('div', 'dates');
+    const offset = (now.getDay() + (values.startSunday ? 0 : 6)) % 7;
+    for(let i = 0; i < 7; i++) {
+      const day = new Date(now.getFullYear(), now.getMonth(), now.getDate() - offset + i);
+      const one = el('div', i === offset ? 'today' : '');
+      one.append(el('span','',day.toLocaleDateString('en-US',{weekday:'narrow'})),el('b','',day.getDate()));
+      dates.append(one);
+    }
+    item.append(dates);
+  } else if (slug === 'checklist') {
+    checklistPreview(item, now, values, draft);
+  } else if (slug === 'countdown') {
+    countdownPreview(item, now, values);
+  } else if (slug === 'links') {
+    linksPreview(item, values, draft);
+  } else if (slug === 'pin') {
+    if (values.title) item.append(el('strong', values.useAccent ? 'accented' : '', values.title));
+    item.append(el('span', '', values.note || 'Empty note'));
+  }
+  container.replaceChildren(item);
+}
+const timed = new Set(['clock', 'week', 'year', 'checklist', 'countdown']);
+function refreshTime(secondsOnly = false) {
+  if (document.hidden) return;
+  const widget = editor.open ? active.widget : inspected;
+  if (!widget || !timed.has(widget.slug) || (secondsOnly === true && widget.slug !== 'countdown')) return;
+  const container = editor.open ? $('#preview') : $('#inspector-art');
+  if (widget.slug === 'checklist' && container.firstElementChild?.dataset.day === new Date().toDateString()) return;
+  preview(widget.slug, container, editor.open ? active.values : widget.manifest.defaults, editor.open ? active : null);
+}
+setInterval(() => refreshTime(true), 1000);
+setInterval(() => refreshTime(), 10000);
+document.addEventListener('visibilitychange', refreshTime);
+editor.addEventListener('close', refreshTime);
+
+function newDraft(widget) {
+  const suffix = Array.from(crypto.getRandomValues(new Uint8Array(4)), x => x.toString(16).padStart(2, '0')).join('');
+  return { widget, values: { ...widget.manifest.defaults }, id: 'local.' + widget.slug + '-' + suffix, taps: 0 };
+}
+function openWidget(widget) {
+  if (!drafts.has(widget.slug)) drafts.set(widget.slug, newDraft(widget));
+  active = drafts.get(widget.slug);
+  $('#widget-meta').textContent = widget.category + ' · V' + widget.manifest.version;
+  $('#widget-title').textContent = widget.manifest.name;
+  $('#description').textContent = widget.summary;
+  $('.showcase').className = 'showcase art ' + widget.slug;
+  $('#file-choice').replaceChildren(...['View.qml', 'manifest.json', ...(widget.german ? ['catalogs/de.json'] : []), 'ORIGIN.txt', 'LICENSE'].map(s => new Option(s,s)));
+  setFields(); setPane(false); updateEditor();
+  editor.showModal();
+  editor.scrollTop = 0; $('.controls').scrollTop = 0;
+}
+function setPane(source) {
+  $('#code').hidden = !source; $('#settings').hidden = source;
+  $('#customize').classList.toggle('selected', !source);
+  $('#source').classList.toggle('selected', source);
+  $('#customize').setAttribute('aria-pressed', String(!source));
+  $('#source').setAttribute('aria-pressed', String(source));
+  if (source) showFile();
+}
+function setFields() {
+  $('#widget-id').value = active.id;
+  $('#fields').replaceChildren(...active.widget.manifest.settingsFields.map(field => {
+    const label = el('label', 'field', field.label);
+    const input = el('input'); input.name = field.key;
+    input.autocomplete = 'off';
+    if (field.kind === 'boolean') {
+      input.type = 'checkbox'; input.checked = active.values[field.key];
+      label.classList.add('toggle');
+    } else {
+      input.type = field.kind === 'integer' ? 'number' : 'text';
+      if (field.key === 'eventDate') input.type = 'date';
+      if (field.key === 'eventTime') input.type = 'time';
+      if (active.widget.slug === 'links') {
+        input.type = 'url';
+        input.spellcheck = false;
+        input.placeholder = 'https://example.org/';
+      }
+      input.value = active.values[field.key];
+      if (field.kind === 'integer') {
+        input.min = field.min; input.max = field.max; input.step = 1;
+      } else input.maxLength = fieldLimit(field.key);
+    }
+    input.oninput = () => {
+      if (input.type === 'url') input.setAttribute('aria-invalid', String(!!input.value && !destination(input.value)));
+      active.values[field.key] = input.type === 'checkbox' ? input.checked : input.type === 'number' ? input.valueAsNumber : input.value;
+      if (active.widget.slug === 'checklist') active.done?.clear();
+      updateEditor();
+    };
+    label.append(input);
+    if (field.help && active.widget.slug === 'links') {
+      const hint = el('small', 'field-help', field.help);
+      hint.id = 'hint-' + field.key;
+      input.setAttribute('aria-describedby', hint.id);
+      label.append(hint);
+    }
+    return label;
+  }));
+  const hint = active.widget.slug === 'checklist' ? 'Leave a task blank to hide it.' :
+    active.widget.slug === 'countdown' ? 'Leave the date blank for the next January 1.' : '';
+  if (hint) {
+    const note = el('small', 'field-help', hint);
+    note.id = 'editor-hint';
+    $('#fields').append(note);
+    for (const input of document.querySelectorAll('#fields input[type=date], #fields input[name^=task]'))
+      input.setAttribute('aria-describedby', note.id);
+  }
+}
+function packageFiles() { return folderFiles(active.widget, active.id, active.values, bundle.license); }
+function showFile() {
+  try { $('#file-code').textContent = packageFiles()[$('#file-choice').value]; }
+  catch { $('#file-code').textContent = 'Fix the highlighted settings first.'; }
+}
+function updateEditor() {
+  const anchor = $('#install-native');
+  anchor.hidden = true;
+  anchor.removeAttribute('href');
+  $('#install').hidden = staticCatalog;
+  try {
+    configuredManifest(active.widget, active.id, active.values);
+    $('#invalid').hidden = true; $('#install').disabled = false;
+    preview(active.widget.slug, $('#preview'), active.values, active);
+    const uri = nativeDeepLink(bundle.nativeSource, active.widget.slug);
+    if (uri) {
+      anchor.href = uri;
+      anchor.hidden = false;
+      $('#install').hidden = true;
+    }
+  } catch (e) {
+    $('#invalid').hidden = false; $('#install').disabled = true;
+    $('#invalid').textContent = e.message;
+    if (['links','countdown'].includes(active.widget.slug)) preview(active.widget.slug, $('#preview'), active.values, active);
+  }
+}
+$('#widget-id').oninput = e => { active.id = e.target.value; updateEditor(); };
+$('#reset').onclick = () => {
+  active.values = { ...active.widget.manifest.defaults }; active.taps = 0;
+  active.done?.clear();
+  active.id = newDraft(active.widget).id;
+  setFields(); updateEditor();
+};
+$('#customize').onclick = () => setPane(false);
+$('#source').onclick = () => setPane(true);
+$('#file-choice').onchange = showFile;
+const installDialog = $('#install-dialog');
+const folderButton = $('#choose-plugins');
+const installResult = $('#install-result');
+let installing = false;
+let installTarget = null;
+
+function reportInstall(message, kind = 'notice') {
+  installResult.textContent = message;
+  installResult.dataset.kind = kind;
+  installResult.hidden = !message;
+}
+function showInstallOptions(handoff) {
+  $('#handoff-status').hidden = !handoff;
+  installTarget = { id: active.id, files: packageFiles() };
+  const url = nativeLink(bundle.nativeSource, active.widget.slug);
+  $('#install-title').textContent = active.widget.manifest.name;
+  $('#link-method').hidden = !url;
+  $('#no-install-link').hidden = !!url;
+  $('#install-link').value = url ?? '';
+  $('#copy-status').textContent = '';
+  reportInstall('');
+  const canPick = !staticCatalog && canPickDirectory();
+  folderButton.disabled = !canPick;
+  $('#folder-note').textContent = canPick ? 'The browser asks you to choose the folder and allow writing.' :
+    'Folder install needs desktop Chrome or Chromium on the Pentad machine, on HTTPS or localhost. This browser cannot do it.';
+  installDialog.showModal();
+}
+$('#install').onclick = () => showInstallOptions(false);
+// Keep the actual link as a user-initiated activation. The dialog offers a
+// fallback for an older Pentad or a canceled OS prompt; never infers success.
+$('#install-native').onclick = () => showInstallOptions(true);
+$('#copy-install-link').onclick = async () => {
+  const box = $('#install-link');
+  if (!box.value) return;
+  try {
+    await navigator.clipboard.writeText(box.value);
+    $('#copy-status').textContent = 'Link copied. Continue in Pentad. No files were installed by this site.';
+  } catch {
+    box.focus();
+    box.select();
+    $('#copy-status').textContent = 'Copy the selected link manually, then paste it in Pentad.';
+  }
+};
+installDialog.addEventListener('cancel', event => { if (installing) event.preventDefault(); });
+folderButton.onclick = async () => {
+  if (staticCatalog || installing || !canPickDirectory()) return;
+  installing = true;
+  folderButton.disabled = true;
+  installDialog.querySelector('.close').disabled = true;
+  let dir;
+  try {
+    // Call directly from the click; no await comes before the browser consent dialog.
+    dir = await window.showDirectoryPicker({ mode: 'readwrite', id: 'pentad-plugins' });
+  } catch (error) {
+    reportInstall(error.name === 'AbortError' ?
+      'Folder selection canceled or blocked by the browser. No files were written. Use the Pentad link for the default folder.' :
+      'Could not open the folder picker. No files were written. Open the catalog in desktop Chromium on HTTPS or localhost.', 'error');
+  }
+  if (dir) {
+    const { id, files } = installTarget;
+    reportInstall('Writing widget files…');
+    try {
+      const write = () => installFolder(dir, id, files);
+      // Serialize this app's writers across same-origin tabs where Web Locks are available.
+      if (navigator.locks) await navigator.locks.request('pentad-install:' + id, write);
+      else await write();
+      reportInstall('Installed “' + id + '”. Open Settings → Widgets in Pentad to add it to a menu.', 'success');
+    } catch (error) {
+      reportInstall(error instanceof InstallationError ? error.message :
+        'Could not write to this folder. Check its permissions and that it is your existing Pentad plugins folder.', 'error');
+    }
+  }
+  installing = false;
+  folderButton.disabled = false;
+  installDialog.querySelector('.close').disabled = false;
+};
+
+let ready = false;
+async function start() {
+  ready = false;
+  $('#empty').hidden = true;
+  $('#result-count').textContent = 'Loading…';
+  try {
+    const rows = await getRows(bundle.config, bundle.demoRows);
+    widgets = bindRows(rows, bundle.templates);
+    ready = true;
+    drawCards();
+  } catch (err) {
+    $('#result-count').textContent = 'Offline';
+    empty('Catalog unavailable', 'Could not load the reviewed widget list. ' + err.message, 'Try again', start);
+  }
+}
+start();
+</script>
+</body>
+</html>
